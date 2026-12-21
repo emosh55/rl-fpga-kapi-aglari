@@ -1,0 +1,38 @@
+DAgger kontrolu: Pendubot 6 Nm, esit guncellemeli BC (train/klasik.py --bc_esit) ile DAgger
+Her iki kolda 5 tur x 5000 guncelleme; en iyi tur secim kumesiyle (10000-10099) secilir, test 20000-20099.
+DAgger turunda 20 bolum ogrenci oynar, durumlari usta etiketler; BC'de veri ustanin 50.000 durumunda kalir.
+
+== 8 bit MLP 64 (960 MAC) ==
+tohum    kol | secim, tur 0..4                      | secilen   test >=0,90
+    0 DAgger |  0.265  0.473  0.650  0.974  0.968   |       3  0.966   evet
+    1 DAgger |  0.371  0.330  0.677  0.972  0.978   |       4  0.953   evet
+    2 DAgger |  0.446  0.276  0.792  0.939  0.990   |       4  0.989   evet
+    3 DAgger |  0.312  0.603  0.775  0.981  0.965   |       3  0.980   evet
+    4 DAgger |  0.243  0.576  0.538  0.919  0.984   |       4  0.989   evet
+    0     BC |  0.322  0.357  0.380  0.326  0.489   |       4  0.481  hayir
+    1     BC |  0.359  0.285  0.166  0.273  0.474   |       4  0.485  hayir
+    2     BC |  0.443  0.377  0.374  0.245  0.347   |       0  0.441  hayir
+    3     BC |  0.378  0.381  0.201  0.253  0.451   |       4  0.441  hayir
+    4     BC |  0.238  0.147  0.282  0.214  0.405   |       4  0.402  hayir
+  DAgger test ort 0.975 (en dusuk 0.953), gecen 5/5; secim ort tur basina 0.328 0.451 0.686 0.957 0.977
+  BC     test ort 0.450 (en dusuk 0.402), gecen 0/5; secim ort tur basina 0.348 0.309 0.281 0.262 0.433
+  tur 0 (ikisinde de ayni egitim) birebir ayni: 0/5 tohum
+  DAgger - BC (test ort): +0.525
+
+== float MLP 16 (240 MAC) ==
+tohum    kol | secim, tur 0..4                      | secilen   test >=0,90
+    0 DAgger |  0.189  0.299  0.580  0.948  0.973   |       4  0.974   evet
+    1 DAgger |  0.158  0.391  0.803  0.988  0.995   |       4  0.988   evet
+    2 DAgger |  0.126  0.522  0.648  0.938  0.938   |       4  0.945   evet
+    3 DAgger |  0.160  0.386  0.704  0.983  0.995   |       4  0.997   evet
+    4 DAgger |  0.158  0.345  0.630  0.954  1.001   |       4  0.989   evet
+    0     BC |  0.189  0.124  0.044  0.126  0.107   |       0  0.181  hayir
+    1     BC |  0.158  0.163  0.103  0.128  0.129   |       1  0.173  hayir
+    2     BC |  0.126  0.174  0.190  0.091  0.495   |       4  0.481  hayir
+    3     BC |  0.160  0.239  0.085  0.142  0.133   |       1  0.247  hayir
+    4     BC |  0.158  0.212  0.142  0.169  0.131   |       1  0.213  hayir
+  DAgger test ort 0.979 (en dusuk 0.945), gecen 5/5; secim ort tur basina 0.158 0.389 0.673 0.962 0.980
+  BC     test ort 0.259 (en dusuk 0.173), gecen 0/5; secim ort tur basina 0.158 0.183 0.113 0.131 0.199
+  tur 0 (ikisinde de ayni egitim) birebir ayni: 5/5 tohum
+  DAgger - BC (test ort): +0.720
+

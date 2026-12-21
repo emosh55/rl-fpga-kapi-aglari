@@ -1,0 +1,1091 @@
+=== CartPole-v1 --hidden  --bits 8 --seed 0 ===
+  "net_id": "K-lin_b8_s0",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden  --bits 8 --seed 1 ===
+  "net_id": "K-lin_b8_s1",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden  --bits 8 --seed 2 ===
+  "net_id": "K-lin_b8_s2",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden 4 --bits 8 --seed 0 ===
+  "net_id": "K-4_b8_s0",
+  "macs": 24,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== CartPole-v1 --hidden 4 --bits 8 --seed 1 ===
+  "net_id": "K-4_b8_s1",
+  "macs": 24,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== CartPole-v1 --hidden 4 --bits 8 --seed 2 ===
+  "net_id": "K-4_b8_s2",
+  "macs": 24,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== CartPole-v1 --hidden 8 --bits 8 --seed 0 ===
+  "net_id": "K-8_b8_s0",
+  "macs": 48,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== CartPole-v1 --hidden 8 --bits 8 --seed 1 ===
+  "net_id": "K-8_b8_s1",
+  "macs": 48,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== CartPole-v1 --hidden 8 --bits 8 --seed 2 ===
+  "net_id": "K-8_b8_s2",
+  "macs": 48,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== CartPole-v1 --hidden 16 --bits 8 --seed 0 ===
+  "net_id": "K-16_b8_s0",
+  "macs": 96,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== CartPole-v1 --hidden 16 --bits 8 --seed 1 ===
+  "net_id": "K-16_b8_s1",
+  "macs": 96,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== CartPole-v1 --hidden 16 --bits 8 --seed 2 ===
+  "net_id": "K-16_b8_s2",
+  "macs": 96,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== CartPole-v1 --hidden 8,8 --bits 8 --seed 0 ===
+  "net_id": "K-8x8_b8_s0",
+  "macs": 112,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.7
+=== CartPole-v1 --hidden 8,8 --bits 8 --seed 1 ===
+  "net_id": "K-8x8_b8_s1",
+  "macs": 112,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.7
+=== CartPole-v1 --hidden 8,8 --bits 8 --seed 2 ===
+  "net_id": "K-8x8_b8_s2",
+  "macs": 112,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.7
+=== CartPole-v1 --hidden 16,16 --bits 8 --seed 0 ===
+  "net_id": "K-16x16_b8_s0",
+  "macs": 352,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.8
+=== CartPole-v1 --hidden 16,16 --bits 8 --seed 1 ===
+  "net_id": "K-16x16_b8_s1",
+  "macs": 352,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.7
+=== CartPole-v1 --hidden 16,16 --bits 8 --seed 2 ===
+  "net_id": "K-16x16_b8_s2",
+  "macs": 352,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.7
+=== Acrobot-v1 --hidden  --bits 8 --seed 0 ===
+  "net_id": "K-lin_b8_s0",
+  "macs": 18,
+  "test_norm": 0.9876,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden  --bits 8 --seed 1 ===
+  "net_id": "K-lin_b8_s1",
+  "macs": 18,
+  "test_norm": 0.9891,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden  --bits 8 --seed 2 ===
+  "net_id": "K-lin_b8_s2",
+  "macs": 18,
+  "test_norm": 0.9856,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden 8 --bits 8 --seed 0 ===
+  "net_id": "K-8_b8_s0",
+  "macs": 72,
+  "test_norm": 0.9944,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== Acrobot-v1 --hidden 8 --bits 8 --seed 1 ===
+  "net_id": "K-8_b8_s1",
+  "macs": 72,
+  "test_norm": 0.9964,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== Acrobot-v1 --hidden 8 --bits 8 --seed 2 ===
+  "net_id": "K-8_b8_s2",
+  "macs": 72,
+  "test_norm": 0.994,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== Acrobot-v1 --hidden 16 --bits 8 --seed 0 ===
+  "net_id": "K-16_b8_s0",
+  "macs": 144,
+  "test_norm": 0.9988,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== Acrobot-v1 --hidden 16 --bits 8 --seed 1 ===
+  "net_id": "K-16_b8_s1",
+  "macs": 144,
+  "test_norm": 0.9985,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== Acrobot-v1 --hidden 16 --bits 8 --seed 2 ===
+  "net_id": "K-16_b8_s2",
+  "macs": 144,
+  "test_norm": 0.9972,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== Acrobot-v1 --hidden 32 --bits 8 --seed 0 ===
+  "net_id": "K-32_b8_s0",
+  "macs": 288,
+  "test_norm": 0.9994,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== Acrobot-v1 --hidden 32 --bits 8 --seed 1 ===
+  "net_id": "K-32_b8_s1",
+  "macs": 288,
+  "test_norm": 1.0001,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== Acrobot-v1 --hidden 32 --bits 8 --seed 2 ===
+  "net_id": "K-32_b8_s2",
+  "macs": 288,
+  "test_norm": 0.9988,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== Acrobot-v1 --hidden 16,16 --bits 8 --seed 0 ===
+  "net_id": "K-16x16_b8_s0",
+  "macs": 400,
+  "test_norm": 0.9982,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== Acrobot-v1 --hidden 16,16 --bits 8 --seed 1 ===
+  "net_id": "K-16x16_b8_s1",
+  "macs": 400,
+  "test_norm": 0.9991,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== Acrobot-v1 --hidden 16,16 --bits 8 --seed 2 ===
+  "net_id": "K-16x16_b8_s2",
+  "macs": 400,
+  "test_norm": 1.0009,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== LunarLander-v3 --hidden  --bits 8 --seed 0 ===
+  "net_id": "K-lin_b8_s0",
+  "macs": 32,
+  "test_norm": 1.0061,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden  --bits 8 --seed 1 ===
+  "net_id": "K-lin_b8_s1",
+  "macs": 32,
+  "test_norm": 0.9952,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden  --bits 8 --seed 2 ===
+  "net_id": "K-lin_b8_s2",
+  "macs": 32,
+  "test_norm": 1.0066,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 16 --bits 8 --seed 0 ===
+  "net_id": "K-16_b8_s0",
+  "macs": 192,
+  "test_norm": 0.9999,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== LunarLander-v3 --hidden 16 --bits 8 --seed 1 ===
+  "net_id": "K-16_b8_s1",
+  "macs": 192,
+  "test_norm": 1.0023,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== LunarLander-v3 --hidden 16 --bits 8 --seed 2 ===
+  "net_id": "K-16_b8_s2",
+  "macs": 192,
+  "test_norm": 1.0086,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== LunarLander-v3 --hidden 32 --bits 8 --seed 0 ===
+  "net_id": "K-32_b8_s0",
+  "macs": 384,
+  "test_norm": 1.0074,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== LunarLander-v3 --hidden 32 --bits 8 --seed 1 ===
+  "net_id": "K-32_b8_s1",
+  "macs": 384,
+  "test_norm": 1.0014,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== LunarLander-v3 --hidden 32 --bits 8 --seed 2 ===
+  "net_id": "K-32_b8_s2",
+  "macs": 384,
+  "test_norm": 1.005,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== LunarLander-v3 --hidden 64 --bits 8 --seed 0 ===
+  "net_id": "K-64_b8_s0",
+  "macs": 768,
+  "test_norm": 0.9982,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== LunarLander-v3 --hidden 64 --bits 8 --seed 1 ===
+  "net_id": "K-64_b8_s1",
+  "macs": 768,
+  "test_norm": 1.0051,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.6
+=== LunarLander-v3 --hidden 64 --bits 8 --seed 2 ===
+  "net_id": "K-64_b8_s2",
+  "macs": 768,
+  "test_norm": 0.9967,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 32,32 --bits 8 --seed 0 ===
+  "net_id": "K-32x32_b8_s0",
+  "macs": 1408,
+  "test_norm": 1.0013,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== LunarLander-v3 --hidden 32,32 --bits 8 --seed 1 ===
+  "net_id": "K-32x32_b8_s1",
+  "macs": 1408,
+  "test_norm": 1.0031,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== LunarLander-v3 --hidden 32,32 --bits 8 --seed 2 ===
+  "net_id": "K-32x32_b8_s2",
+  "macs": 1408,
+  "test_norm": 1.0014,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== LunarLander-v3 --hidden 64,64 --bits 8 --seed 0 ===
+  "net_id": "K-64x64_b8_s0",
+  "macs": 4864,
+  "test_norm": 1.0044,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== LunarLander-v3 --hidden 64,64 --bits 8 --seed 1 ===
+  "net_id": "K-64x64_b8_s1",
+  "macs": 4864,
+  "test_norm": 0.9955,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== LunarLander-v3 --hidden 64,64 --bits 8 --seed 2 ===
+  "net_id": "K-64x64_b8_s2",
+  "macs": 4864,
+  "test_norm": 0.9939,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== CartPole-v1 --hidden  --bits 4 --seed 0 ===
+  "net_id": "K-lin_b4_s0",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden  --bits 4 --seed 1 ===
+  "net_id": "K-lin_b4_s1",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden  --bits 4 --seed 2 ===
+  "net_id": "K-lin_b4_s2",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 4 --bits 4 --seed 0 ===
+  "net_id": "K-4_b4_s0",
+  "macs": 24,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden 4 --bits 4 --seed 1 ===
+  "net_id": "K-4_b4_s1",
+  "macs": 24,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden 4 --bits 4 --seed 2 ===
+  "net_id": "K-4_b4_s2",
+  "macs": 24,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden 8 --bits 4 --seed 0 ===
+  "net_id": "K-8_b4_s0",
+  "macs": 48,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden 8 --bits 4 --seed 1 ===
+  "net_id": "K-8_b4_s1",
+  "macs": 48,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden 8 --bits 4 --seed 2 ===
+  "net_id": "K-8_b4_s2",
+  "macs": 48,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden 16 --bits 4 --seed 0 ===
+  "net_id": "K-16_b4_s0",
+  "macs": 96,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden 16 --bits 4 --seed 1 ===
+  "net_id": "K-16_b4_s1",
+  "macs": 96,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden 16 --bits 4 --seed 2 ===
+  "net_id": "K-16_b4_s2",
+  "macs": 96,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== CartPole-v1 --hidden 8,8 --bits 4 --seed 0 ===
+  "net_id": "K-8x8_b4_s0",
+  "macs": 112,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== CartPole-v1 --hidden 8,8 --bits 4 --seed 1 ===
+  "net_id": "K-8x8_b4_s1",
+  "macs": 112,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== CartPole-v1 --hidden 8,8 --bits 4 --seed 2 ===
+  "net_id": "K-8x8_b4_s2",
+  "macs": 112,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== CartPole-v1 --hidden 16,16 --bits 4 --seed 0 ===
+  "net_id": "K-16x16_b4_s0",
+  "macs": 352,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== CartPole-v1 --hidden 16,16 --bits 4 --seed 1 ===
+  "net_id": "K-16x16_b4_s1",
+  "macs": 352,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== CartPole-v1 --hidden 16,16 --bits 4 --seed 2 ===
+  "net_id": "K-16x16_b4_s2",
+  "macs": 352,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== Acrobot-v1 --hidden  --bits 4 --seed 0 ===
+  "net_id": "K-lin_b4_s0",
+  "macs": 18,
+  "test_norm": 0.9742,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden  --bits 4 --seed 1 ===
+  "net_id": "K-lin_b4_s1",
+  "macs": 18,
+  "test_norm": 0.9837,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden  --bits 4 --seed 2 ===
+  "net_id": "K-lin_b4_s2",
+  "macs": 18,
+  "test_norm": 0.9837,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 8 --bits 4 --seed 0 ===
+  "net_id": "K-8_b4_s0",
+  "macs": 72,
+  "test_norm": 0.9866,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden 8 --bits 4 --seed 1 ===
+  "net_id": "K-8_b4_s1",
+  "macs": 72,
+  "test_norm": 0.9934,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden 8 --bits 4 --seed 2 ===
+  "net_id": "K-8_b4_s2",
+  "macs": 72,
+  "test_norm": 0.9799,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden 16 --bits 4 --seed 0 ===
+  "net_id": "K-16_b4_s0",
+  "macs": 144,
+  "test_norm": 0.9925,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden 16 --bits 4 --seed 1 ===
+  "net_id": "K-16_b4_s1",
+  "macs": 144,
+  "test_norm": 0.9935,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden 16 --bits 4 --seed 2 ===
+  "net_id": "K-16_b4_s2",
+  "macs": 144,
+  "test_norm": 0.9848,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden 32 --bits 4 --seed 0 ===
+  "net_id": "K-32_b4_s0",
+  "macs": 288,
+  "test_norm": 0.985,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden 32 --bits 4 --seed 1 ===
+  "net_id": "K-32_b4_s1",
+  "macs": 288,
+  "test_norm": 0.9911,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden 32 --bits 4 --seed 2 ===
+  "net_id": "K-32_b4_s2",
+  "macs": 288,
+  "test_norm": 0.9949,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== Acrobot-v1 --hidden 16,16 --bits 4 --seed 0 ===
+  "net_id": "K-16x16_b4_s0",
+  "macs": 400,
+  "test_norm": 0.9864,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== Acrobot-v1 --hidden 16,16 --bits 4 --seed 1 ===
+  "net_id": "K-16x16_b4_s1",
+  "macs": 400,
+  "test_norm": 0.9948,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== Acrobot-v1 --hidden 16,16 --bits 4 --seed 2 ===
+  "net_id": "K-16x16_b4_s2",
+  "macs": 400,
+  "test_norm": 0.9912,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden  --bits 4 --seed 0 ===
+  "net_id": "K-lin_b4_s0",
+  "macs": 32,
+  "test_norm": 0.9936,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden  --bits 4 --seed 1 ===
+  "net_id": "K-lin_b4_s1",
+  "macs": 32,
+  "test_norm": 1.0135,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden  --bits 4 --seed 2 ===
+  "net_id": "K-lin_b4_s2",
+  "macs": 32,
+  "test_norm": 0.9969,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden 16 --bits 4 --seed 0 ===
+  "net_id": "K-16_b4_s0",
+  "macs": 192,
+  "test_norm": 0.9981,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 16 --bits 4 --seed 1 ===
+  "net_id": "K-16_b4_s1",
+  "macs": 192,
+  "test_norm": 0.9985,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 16 --bits 4 --seed 2 ===
+  "net_id": "K-16_b4_s2",
+  "macs": 192,
+  "test_norm": 0.9976,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 32 --bits 4 --seed 0 ===
+  "net_id": "K-32_b4_s0",
+  "macs": 384,
+  "test_norm": 0.9988,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 32 --bits 4 --seed 1 ===
+  "net_id": "K-32_b4_s1",
+  "macs": 384,
+  "test_norm": 0.9967,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 32 --bits 4 --seed 2 ===
+  "net_id": "K-32_b4_s2",
+  "macs": 384,
+  "test_norm": 1.006,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 64 --bits 4 --seed 0 ===
+  "net_id": "K-64_b4_s0",
+  "macs": 768,
+  "test_norm": 0.9998,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 64 --bits 4 --seed 1 ===
+  "net_id": "K-64_b4_s1",
+  "macs": 768,
+  "test_norm": 1.0122,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 64 --bits 4 --seed 2 ===
+  "net_id": "K-64_b4_s2",
+  "macs": 768,
+  "test_norm": 0.9982,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 32,32 --bits 4 --seed 0 ===
+  "net_id": "K-32x32_b4_s0",
+  "macs": 1408,
+  "test_norm": 0.9934,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== LunarLander-v3 --hidden 32,32 --bits 4 --seed 1 ===
+  "net_id": "K-32x32_b4_s1",
+  "macs": 1408,
+  "test_norm": 1.0105,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== LunarLander-v3 --hidden 32,32 --bits 4 --seed 2 ===
+  "net_id": "K-32x32_b4_s2",
+  "macs": 1408,
+  "test_norm": 0.9992,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.4
+=== LunarLander-v3 --hidden 64,64 --bits 4 --seed 0 ===
+  "net_id": "K-64x64_b4_s0",
+  "macs": 4864,
+  "test_norm": 1.0069,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== LunarLander-v3 --hidden 64,64 --bits 4 --seed 1 ===
+  "net_id": "K-64x64_b4_s1",
+  "macs": 4864,
+  "test_norm": 0.9997,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== LunarLander-v3 --hidden 64,64 --bits 4 --seed 2 ===
+  "net_id": "K-64x64_b4_s2",
+  "macs": 4864,
+  "test_norm": 1.0162,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.5
+=== CartPole-v1 --hidden  --bits 0 --seed 0 ===
+  "net_id": "K-lin_b0_s0",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.1
+=== CartPole-v1 --hidden  --bits 0 --seed 1 ===
+  "net_id": "K-lin_b0_s1",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.1
+=== CartPole-v1 --hidden  --bits 0 --seed 2 ===
+  "net_id": "K-lin_b0_s2",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.1
+=== CartPole-v1 --hidden 4 --bits 0 --seed 0 ===
+  "net_id": "K-4_b0_s0",
+  "macs": 24,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 4 --bits 0 --seed 1 ===
+  "net_id": "K-4_b0_s1",
+  "macs": 24,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 4 --bits 0 --seed 2 ===
+  "net_id": "K-4_b0_s2",
+  "macs": 24,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 8 --bits 0 --seed 0 ===
+  "net_id": "K-8_b0_s0",
+  "macs": 48,
+  "test_norm": 0.9983,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 8 --bits 0 --seed 1 ===
+  "net_id": "K-8_b0_s1",
+  "macs": 48,
+  "test_norm": 0.9982,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 8 --bits 0 --seed 2 ===
+  "net_id": "K-8_b0_s2",
+  "macs": 48,
+  "test_norm": 0.9982,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 16 --bits 0 --seed 0 ===
+  "net_id": "K-16_b0_s0",
+  "macs": 96,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 16 --bits 0 --seed 1 ===
+  "net_id": "K-16_b0_s1",
+  "macs": 96,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 16 --bits 0 --seed 2 ===
+  "net_id": "K-16_b0_s2",
+  "macs": 96,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 8,8 --bits 0 --seed 0 ===
+  "net_id": "K-8x8_b0_s0",
+  "macs": 112,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 8,8 --bits 0 --seed 1 ===
+  "net_id": "K-8x8_b0_s1",
+  "macs": 112,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 8,8 --bits 0 --seed 2 ===
+  "net_id": "K-8x8_b0_s2",
+  "macs": 112,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 16,16 --bits 0 --seed 0 ===
+  "net_id": "K-16x16_b0_s0",
+  "macs": 352,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 16,16 --bits 0 --seed 1 ===
+  "net_id": "K-16x16_b0_s1",
+  "macs": 352,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden 16,16 --bits 0 --seed 2 ===
+  "net_id": "K-16x16_b0_s2",
+  "macs": 352,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden  --bits 0 --seed 0 ===
+  "net_id": "K-lin_b0_s0",
+  "macs": 18,
+  "test_norm": 0.9901,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.1
+=== Acrobot-v1 --hidden  --bits 0 --seed 1 ===
+  "net_id": "K-lin_b0_s1",
+  "macs": 18,
+  "test_norm": 0.9901,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.1
+=== Acrobot-v1 --hidden  --bits 0 --seed 2 ===
+  "net_id": "K-lin_b0_s2",
+  "macs": 18,
+  "test_norm": 0.9877,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.1
+=== Acrobot-v1 --hidden 8 --bits 0 --seed 0 ===
+  "net_id": "K-8_b0_s0",
+  "macs": 72,
+  "test_norm": 0.9951,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 8 --bits 0 --seed 1 ===
+  "net_id": "K-8_b0_s1",
+  "macs": 72,
+  "test_norm": 0.9964,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 8 --bits 0 --seed 2 ===
+  "net_id": "K-8_b0_s2",
+  "macs": 72,
+  "test_norm": 0.9972,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 16 --bits 0 --seed 0 ===
+  "net_id": "K-16_b0_s0",
+  "macs": 144,
+  "test_norm": 0.9977,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 16 --bits 0 --seed 1 ===
+  "net_id": "K-16_b0_s1",
+  "macs": 144,
+  "test_norm": 0.9948,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 16 --bits 0 --seed 2 ===
+  "net_id": "K-16_b0_s2",
+  "macs": 144,
+  "test_norm": 0.9957,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 32 --bits 0 --seed 0 ===
+  "net_id": "K-32_b0_s0",
+  "macs": 288,
+  "test_norm": 0.9992,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 32 --bits 0 --seed 1 ===
+  "net_id": "K-32_b0_s1",
+  "macs": 288,
+  "test_norm": 0.9989,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 32 --bits 0 --seed 2 ===
+  "net_id": "K-32_b0_s2",
+  "macs": 288,
+  "test_norm": 0.9977,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 16,16 --bits 0 --seed 0 ===
+  "net_id": "K-16x16_b0_s0",
+  "macs": 400,
+  "test_norm": 0.9977,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 16,16 --bits 0 --seed 1 ===
+  "net_id": "K-16x16_b0_s1",
+  "macs": 400,
+  "test_norm": 0.9983,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden 16,16 --bits 0 --seed 2 ===
+  "net_id": "K-16x16_b0_s2",
+  "macs": 400,
+  "test_norm": 0.9991,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden  --bits 0 --seed 0 ===
+  "net_id": "K-lin_b0_s0",
+  "macs": 32,
+  "test_norm": 1.0003,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden  --bits 0 --seed 1 ===
+  "net_id": "K-lin_b0_s1",
+  "macs": 32,
+  "test_norm": 0.9953,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden  --bits 0 --seed 2 ===
+  "net_id": "K-lin_b0_s2",
+  "macs": 32,
+  "test_norm": 1.0066,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden 16 --bits 0 --seed 0 ===
+  "net_id": "K-16_b0_s0",
+  "macs": 192,
+  "test_norm": 1.0061,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden 16 --bits 0 --seed 1 ===
+  "net_id": "K-16_b0_s1",
+  "macs": 192,
+  "test_norm": 0.9996,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden 16 --bits 0 --seed 2 ===
+  "net_id": "K-16_b0_s2",
+  "macs": 192,
+  "test_norm": 0.9942,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden 32 --bits 0 --seed 0 ===
+  "net_id": "K-32_b0_s0",
+  "macs": 384,
+  "test_norm": 1.0016,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden 32 --bits 0 --seed 1 ===
+  "net_id": "K-32_b0_s1",
+  "macs": 384,
+  "test_norm": 1.0057,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden 32 --bits 0 --seed 2 ===
+  "net_id": "K-32_b0_s2",
+  "macs": 384,
+  "test_norm": 0.9985,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden 64 --bits 0 --seed 0 ===
+  "net_id": "K-64_b0_s0",
+  "macs": 768,
+  "test_norm": 0.9991,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden 64 --bits 0 --seed 1 ===
+  "net_id": "K-64_b0_s1",
+  "macs": 768,
+  "test_norm": 0.9958,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden 64 --bits 0 --seed 2 ===
+  "net_id": "K-64_b0_s2",
+  "macs": 768,
+  "test_norm": 0.9986,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden 32,32 --bits 0 --seed 0 ===
+  "net_id": "K-32x32_b0_s0",
+  "macs": 1408,
+  "test_norm": 0.9997,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden 32,32 --bits 0 --seed 1 ===
+  "net_id": "K-32x32_b0_s1",
+  "macs": 1408,
+  "test_norm": 0.9986,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden 32,32 --bits 0 --seed 2 ===
+  "net_id": "K-32x32_b0_s2",
+  "macs": 1408,
+  "test_norm": 1.002,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden 64,64 --bits 0 --seed 0 ===
+  "net_id": "K-64x64_b0_s0",
+  "macs": 4864,
+  "test_norm": 0.9945,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden 64,64 --bits 0 --seed 1 ===
+  "net_id": "K-64x64_b0_s1",
+  "macs": 4864,
+  "test_norm": 0.9995,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden 64,64 --bits 0 --seed 2 ===
+  "net_id": "K-64x64_b0_s2",
+  "macs": 4864,
+  "test_norm": 0.9965,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+1. ASAMA BITTI
+Secilen (secim kumesinde 0.90'i gecen en kucuk):
+CartPole-v1 8 -
+CartPole-v1 4 -
+CartPole-v1 0 -
+Acrobot-v1 8 -
+Acrobot-v1 4 -
+Acrobot-v1 0 -
+LunarLander-v3 8 -
+LunarLander-v3 4 -
+LunarLander-v3 0 -
+=== CartPole-v1 --hidden  --bits 8 --seed 3 ===
+  "net_id": "K-lin_b8_s3",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden  --bits 8 --seed 4 ===
+  "net_id": "K-lin_b8_s4",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden  --bits 4 --seed 3 ===
+  "net_id": "K-lin_b4_s3",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden  --bits 4 --seed 4 ===
+  "net_id": "K-lin_b4_s4",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== CartPole-v1 --hidden  --bits 0 --seed 3 ===
+  "net_id": "K-lin_b0_s3",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.1
+=== CartPole-v1 --hidden  --bits 0 --seed 4 ===
+  "net_id": "K-lin_b0_s4",
+  "macs": 8,
+  "test_norm": 1.0,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.1
+=== Acrobot-v1 --hidden  --bits 8 --seed 3 ===
+  "net_id": "K-lin_b8_s3",
+  "macs": 18,
+  "test_norm": 0.9875,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden  --bits 8 --seed 4 ===
+  "net_id": "K-lin_b8_s4",
+  "macs": 18,
+  "test_norm": 0.9862,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden  --bits 4 --seed 3 ===
+  "net_id": "K-lin_b4_s3",
+  "macs": 18,
+  "test_norm": 0.9861,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden  --bits 4 --seed 4 ===
+  "net_id": "K-lin_b4_s4",
+  "macs": 18,
+  "test_norm": 0.9815,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== Acrobot-v1 --hidden  --bits 0 --seed 3 ===
+  "net_id": "K-lin_b0_s3",
+  "macs": 18,
+  "test_norm": 0.9886,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.1
+=== Acrobot-v1 --hidden  --bits 0 --seed 4 ===
+  "net_id": "K-lin_b0_s4",
+  "macs": 18,
+  "test_norm": 0.9901,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.1
+=== LunarLander-v3 --hidden  --bits 8 --seed 3 ===
+  "net_id": "K-lin_b8_s3",
+  "macs": 32,
+  "test_norm": 1.0036,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden  --bits 8 --seed 4 ===
+  "net_id": "K-lin_b8_s4",
+  "macs": 32,
+  "test_norm": 1.0023,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden  --bits 4 --seed 3 ===
+  "net_id": "K-lin_b4_s3",
+  "macs": 32,
+  "test_norm": 1.0052,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden  --bits 4 --seed 4 ===
+  "net_id": "K-lin_b4_s4",
+  "macs": 32,
+  "test_norm": 1.0119,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.3
+=== LunarLander-v3 --hidden  --bits 0 --seed 3 ===
+  "net_id": "K-lin_b0_s3",
+  "macs": 32,
+  "test_norm": 0.9826,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+=== LunarLander-v3 --hidden  --bits 0 --seed 4 ===
+  "net_id": "K-lin_b0_s4",
+  "macs": 32,
+  "test_norm": 0.9933,
+  "disa_aktarim_farki_2000": 0,
+  "sure_dk": 0.2
+gorev          ag       bit   MAC  secim(s0-2)  tohum  test ort   min    0.90'i gecen
+Acrobot-v1     lin        0    18  0.9931       5    0.9893   0.9877  5/5
+Acrobot-v1     8          0    72  0.9948       3    0.9962   0.9951  3/3
+Acrobot-v1     16         0   144  0.9955       3    0.9961   0.9948  3/3
+Acrobot-v1     32         0   288  0.9965       3    0.9986   0.9977  3/3
+Acrobot-v1     16x16      0   400  0.9971       3    0.9984   0.9977  3/3
+Acrobot-v1     lin        8    18  0.9902       5    0.9872   0.9856  5/5
+Acrobot-v1     8          8    72  0.9958       3    0.9949   0.9940  3/3
+Acrobot-v1     16         8   144  0.9953       3    0.9982   0.9972  3/3
+Acrobot-v1     32         8   288  0.9975       3    0.9994   0.9988  3/3
+Acrobot-v1     16x16      8   400  0.9964       3    0.9994   0.9982  3/3
+Acrobot-v1     lin        4    18  0.9845       5    0.9818   0.9742  5/5
+Acrobot-v1     8          4    72  0.9905       3    0.9866   0.9799  3/3
+Acrobot-v1     16         4   144  0.9938       3    0.9903   0.9848  3/3
+Acrobot-v1     32         4   288  0.9934       3    0.9903   0.9850  3/3
+Acrobot-v1     16x16      4   400  0.9933       3    0.9908   0.9864  3/3
+CartPole-v1    lin        0     8  1.0000       5    1.0000   1.0000  5/5
+CartPole-v1    4          0    24  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    8          0    48  1.0000       3    0.9982   0.9982  3/3
+CartPole-v1    16         0    96  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    8x8        0   112  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    16x16      0   352  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    lin        8     8  1.0000       5    1.0000   1.0000  5/5
+CartPole-v1    4          8    24  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    8          8    48  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    16         8    96  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    8x8        8   112  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    16x16      8   352  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    lin        4     8  1.0000       5    1.0000   1.0000  5/5
+CartPole-v1    4          4    24  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    8          4    48  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    16         4    96  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    8x8        4   112  1.0000       3    1.0000   1.0000  3/3
+CartPole-v1    16x16      4   352  1.0000       3    1.0000   1.0000  3/3
+LunarLander-v3 lin        0    32  0.9933       5    0.9956   0.9826  5/5
+LunarLander-v3 16         0   192  1.0027       3    1.0000   0.9942  3/3
+LunarLander-v3 32         0   384  1.0016       3    1.0019   0.9985  3/3
+LunarLander-v3 64         0   768  1.0014       3    0.9978   0.9958  3/3
+LunarLander-v3 32x32      0  1408  1.0032       3    1.0001   0.9986  3/3
+LunarLander-v3 64x64      0  4864  1.0012       3    0.9968   0.9945  3/3
+LunarLander-v3 lin        8    32  1.0009       5    1.0028   0.9952  5/5
+LunarLander-v3 16         8   192  1.0009       3    1.0036   0.9999  3/3
+LunarLander-v3 32         8   384  1.0024       3    1.0046   1.0014  3/3
+LunarLander-v3 64         8   768  1.0045       3    1.0000   0.9967  3/3
+LunarLander-v3 32x32      8  1408  1.0032       3    1.0019   1.0013  3/3
+LunarLander-v3 64x64      8  4864  1.0023       3    0.9979   0.9939  3/3
+LunarLander-v3 lin        4    32  1.0002       5    1.0042   0.9936  5/5
+LunarLander-v3 16         4   192  0.9964       3    0.9981   0.9976  3/3
+LunarLander-v3 32         4   384  1.0000       3    1.0005   0.9967  3/3
+LunarLander-v3 64         4   768  0.9965       3    1.0034   0.9982  3/3
+LunarLander-v3 32x32      4  1408  1.0035       3    1.0010   0.9934  3/3
+LunarLander-v3 64x64      4  4864  0.9992       3    1.0076   0.9997  3/3
+e963770 H3 1. adim: klasik ogrenci aglari (8/4 bit QAT, float, dogrusal), 3 gorev
+KLASIK TARAMA BITTI

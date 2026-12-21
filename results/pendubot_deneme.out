@@ -1,0 +1,479 @@
+PENDUBOT DENEME basladi 2026-11-25 09:53:14
+=== 0. model parametreleri ===
+double_pendulum klonlaniyor: ~/double_pendulum
+13 parametre dosyasi bulundu (paket 1e8544e)
+  leaderboard/pendubot/real_hardware_perturbed_v2/exp_parameters.py: dt = 0.002
+  leaderboard/pendubot/real_hardware_perturbed_v2/exp_parameters.py: t_final = 10.0
+  leaderboard/pendubot/real_hardware_v1/exp_parameters.py: dt = 0.002
+  leaderboard/pendubot/real_hardware_v1/exp_parameters.py: t_final = 10.0
+  leaderboard/pendubot/real_hardware_v2/exp_parameters.py: dt = 0.002
+  leaderboard/pendubot/real_hardware_v2/exp_parameters.py: t_final = 10.0
+  leaderboard/pendubot/robustness_v1/benchmark_controller.py: dt=dt,
+  leaderboard/pendubot/robustness_v1/benchmark_controller.py: t_final=t_final,
+  leaderboard/pendubot/robustness_v1/benchmark_controller.py: integrator=integrator,
+  leaderboard/pendubot/robustness_v1/con_dqn_lqr.py: torque_limit = [5.0, 0.0]
+  leaderboard/pendubot/robustness_v1/con_dqn_lqr.py: dt=dt,
+  leaderboard/pendubot/robustness_v1/con_dqn_lqr.py: integrator=integrator,
+  leaderboard/pendubot/robustness_v1/con_dqn_lqr.py: torque_limit=torque_limit,
+  leaderboard/pendubot/robustness_v1/con_dqn_lqr.py: dt=dt,
+  leaderboard/pendubot/robustness_v1/con_ilqr_ilqrmpc_lqr.py: dt=con_dt,
+  leaderboard/pendubot/robustness_v1/con_ilqr_ilqrmpc_lqr.py: integrator=integrator,
+  leaderboard/pendubot/robustness_v1/con_ilqr_riccati_lqr.py: torque_limit = [6.0, 0.0]
+  leaderboard/pendubot/robustness_v1/con_ilqrfree.py: torque_limit = [6.0, 0.0]
+  leaderboard/pendubot/robustness_v1/con_ilqrfree.py: dt=dt,
+  leaderboard/pendubot/robustness_v1/con_ilqrfree.py: integrator=integrator,
+  leaderboard/pendubot/robustness_v1/con_ilqrfree.py: dt=dt,
+  leaderboard/pendubot/robustness_v1/con_ilqrfree.py: integrator=integrator,
+  leaderboard/pendubot/robustness_v1/con_mcpilco.py: torque_limit = [0.0, 6.0]
+  leaderboard/pendubot/robustness_v1/con_pflcol_lqr.py: torque_limit = [3.0, 0.0]
+  leaderboard/pendubot/robustness_v1/con_sac_lqr.py: torque_limit = [5.0, 0.0]
+  leaderboard/pendubot/robustness_v1/con_sac_lqr.py: dt=dt,
+  leaderboard/pendubot/robustness_v1/con_sac_lqr.py: integrator=integrator,
+  leaderboard/pendubot/robustness_v1/con_sac_lqr.py: torque_limit=torque_limit,
+  leaderboard/pendubot/robustness_v1/con_sac_lqr.py: dt=dt,
+  leaderboard/pendubot/robustness_v1/sim_parameters.py: integrator = "runge_kutta"
+  leaderboard/pendubot/robustness_v1/sim_parameters.py: dt = 0.002
+  leaderboard/pendubot/robustness_v1/sim_parameters.py: t_final = 10.0
+  leaderboard/pendubot/robustness_v2/benchmark_controller.py: dt=dt,
+  leaderboard/pendubot/robustness_v2/benchmark_controller.py: t_final=t_final,
+  leaderboard/pendubot/robustness_v2/benchmark_controller.py: integrator=integrator,
+  leaderboard/pendubot/robustness_v2/con_evolsac.py: torque_limit = [max_torque, 0.0] if robot == "pendubot" else [0.0, max_torque]
+  leaderboard/pendubot/robustness_v2/con_evolsac.py: dt = 0.01
+  leaderboard/pendubot/robustness_v2/con_evolsac.py: dt=dt,
+  leaderboard/pendubot/robustness_v2/con_evolsac.py: integrator=integrator,
+  leaderboard/pendubot/robustness_v2/con_evolsac.py: torque_limit=torque_limit,
+  leaderboard/pendubot/robustness_v2/con_ilqr_ilqrmpc_lqr.py: dt=con_dt,
+  leaderboard/pendubot/robustness_v2/con_ilqr_ilqrmpc_lqr.py: integrator=integrator,
+  leaderboard/pendubot/robustness_v2/con_ilqr_riccati_lqr.py: torque_limit = [6.0, 0.0]
+  leaderboard/pendubot/robustness_v2/con_mcpilco.py: torque_limit = [6.0, 0.0]
+  leaderboard/pendubot/robustness_v2/sim_parameters.py: integrator = "runge_kutta"
+  leaderboard/pendubot/robustness_v2/sim_parameters.py: dt = 0.002
+  leaderboard/pendubot/robustness_v2/sim_parameters.py: t_final = 10.0
+  leaderboard/pendubot/simulation_v1/con_dqn_lqr.py: torque_limit = [5.0, 0.0]
+  leaderboard/pendubot/simulation_v1/con_dqn_lqr.py: dt=dt,
+  leaderboard/pendubot/simulation_v1/con_dqn_lqr.py: integrator=integrator,
+  leaderboard/pendubot/simulation_v1/con_dqn_lqr.py: torque_limit=torque_limit,
+  leaderboard/pendubot/simulation_v1/con_dqn_lqr.py: dt=dt,
+  leaderboard/pendubot/simulation_v1/con_ilqr_ilqrmpc_lqr.py: dt=con_dt,
+  leaderboard/pendubot/simulation_v1/con_ilqr_ilqrmpc_lqr.py: integrator=integrator,
+  leaderboard/pendubot/simulation_v1/con_ilqr_riccati_lqr.py: torque_limit = [6.0, 0.0]
+  leaderboard/pendubot/simulation_v1/con_ilqrfree.py: torque_limit = [6.0, 0.0]
+  leaderboard/pendubot/simulation_v1/con_ilqrfree.py: dt=dt,
+  leaderboard/pendubot/simulation_v1/con_ilqrfree.py: integrator=integrator,
+  leaderboard/pendubot/simulation_v1/con_ilqrfree.py: dt=dt,
+  leaderboard/pendubot/simulation_v1/con_ilqrfree.py: integrator=integrator,
+  leaderboard/pendubot/simulation_v1/con_mcpilco.py: torque_limit = [0.0, 6.0]
+  leaderboard/pendubot/simulation_v1/con_pflcol_lqr.py: torque_limit = [3.0, 0.0]
+  leaderboard/pendubot/simulation_v1/con_sac_lqr.py: torque_limit = [5.0, 0.0]
+  leaderboard/pendubot/simulation_v1/con_sac_lqr.py: dt=dt,
+  leaderboard/pendubot/simulation_v1/con_sac_lqr.py: integrator=integrator,
+  leaderboard/pendubot/simulation_v1/con_sac_lqr.py: torque_limit=torque_limit,
+  leaderboard/pendubot/simulation_v1/con_sac_lqr.py: dt=dt,
+  leaderboard/pendubot/simulation_v1/sim_controller.py: dt=dt,
+  leaderboard/pendubot/simulation_v1/sim_controller.py: integrator=integrator,
+  leaderboard/pendubot/simulation_v1/sim_parameters.py: integrator = "runge_kutta"
+  leaderboard/pendubot/simulation_v1/sim_parameters.py: dt = 0.002
+  leaderboard/pendubot/simulation_v1/sim_parameters.py: t_final = 10.0
+  leaderboard/pendubot/simulation_v2/con_evolsac.py: torque_limit = [max_torque, 0.0] if robot == "pendubot" else [0.0, max_torque]
+  leaderboard/pendubot/simulation_v2/con_evolsac.py: dt = 0.01
+  leaderboard/pendubot/simulation_v2/con_evolsac.py: dt=dt,
+  leaderboard/pendubot/simulation_v2/con_evolsac.py: integrator=integrator,
+  leaderboard/pendubot/simulation_v2/con_evolsac.py: torque_limit=torque_limit,
+  leaderboard/pendubot/simulation_v2/con_ilqr_ilqrmpc_lqr.py: dt=con_dt,
+  leaderboard/pendubot/simulation_v2/con_ilqr_ilqrmpc_lqr.py: integrator=integrator,
+  leaderboard/pendubot/simulation_v2/con_ilqr_riccati_lqr.py: torque_limit = [6.0, 0.0]
+  leaderboard/pendubot/simulation_v2/con_mcpilco.py: torque_limit = [6.0, 0.0]
+  leaderboard/pendubot/simulation_v2/sim_controller.py: dt=dt,
+  leaderboard/pendubot/simulation_v2/sim_controller.py: integrator=integrator,
+  leaderboard/pendubot/simulation_v2/sim_parameters.py: integrator = "runge_kutta"
+  leaderboard/pendubot/simulation_v2/sim_parameters.py: dt = 0.002
+  leaderboard/pendubot/simulation_v2/sim_parameters.py: t_final = 10.0
+  leaderboard/pendubot/simulation_v3/con_mcpilco.py: torque_limit = [6.0, 0.0]
+  leaderboard/pendubot/simulation_v3/con_vimppi.py: torque_limit = mpar.tl
+  leaderboard/pendubot/simulation_v3/sim_controller.py: dt=dt,
+  leaderboard/pendubot/simulation_v3/sim_controller.py: integrator=integrator,
+  leaderboard/pendubot/simulation_v3/sim_parameters.py: integrator = "runge_kutta"
+  leaderboard/pendubot/simulation_v3/sim_parameters.py: dt = 0.002
+  leaderboard/pendubot/simulation_v3/sim_parameters.py: t_final = 60.0
+leaderboard/pendubot tasarim/model sayimi: {('design_C.1', 'model_1.1'): 5, ('design_A.0', 'model_2.0'): 4, ('design_C.1', 'model_1.0'): 2}
+{
+ "m1": 0.5234602302310271,
+ "m2": 0.6255677234174437,
+ "l1": 0.2,
+ "l2": 0.3,
+ "r1": 0.2,
+ "r2": 0.25569305436052964,
+ "I1": 0.031887199591513114,
+ "I2": 0.05086984812807257,
+ "b1": 0.0,
+ "b2": 0.0,
+ "cf1": 0.0,
+ "cf2": 0.0,
+ "g": 9.81,
+ "Ir": 0.0,
+ "gr": 6.0,
+ "tmax": 10.0,
+ "kaynak": "double_pendulum 1e8544e: data/system_identification/identified_parameters/design_C.1/model_1.1/model_parameters.yml"
+}
+yazildi: data/pendubot_param.json
+parametreler: double_pendulum 1e8544e: data/system_identification/identified_parameters/design_C.1/model_1.1/model_parameters.yml tork siniri 10.0
+=== 1. usta ===
+~/anaconda/envs/fpga-rl/lib/python3.11/site-packages/gymnasium/envs/registration.py:732: UserWarning: [33mWARN: The environment is being initialised with render_mode='rgb_array' that is not in the possible render_modes ([]).[0m
+  logger.warn(
+Pendubot ustasi egitiliyor: 5000000 adim, 100k adimda bir satir
+  adim 100000/5000000  ort_odul 105.1  0.1 dk
+  adim 200000/5000000  ort_odul 243.5  0.2 dk
+  adim 300000/5000000  ort_odul 289.2  0.3 dk
+  adim 400000/5000000  ort_odul 340.3  0.4 dk
+  adim 500000/5000000  ort_odul 384.3  0.5 dk
+  adim 600000/5000000  ort_odul 395.4  0.6 dk
+  adim 700000/5000000  ort_odul 423.6  0.7 dk
+  adim 800000/5000000  ort_odul 442.5  0.8 dk
+  adim 900000/5000000  ort_odul 451.1  0.9 dk
+  adim 1000000/5000000  ort_odul 456.2  1.0 dk
+  adim 1100000/5000000  ort_odul 477.5  1.1 dk
+  adim 1200000/5000000  ort_odul 478.6  1.2 dk
+  adim 1300000/5000000  ort_odul 490.5  1.3 dk
+  adim 1400000/5000000  ort_odul 509.6  1.4 dk
+  adim 1500000/5000000  ort_odul 522.5  1.5 dk
+  adim 1600000/5000000  ort_odul 543.4  1.6 dk
+  adim 1700000/5000000  ort_odul 573.6  1.7 dk
+  adim 1800000/5000000  ort_odul 695.7  1.8 dk
+  adim 1900000/5000000  ort_odul 809.8  1.9 dk
+  adim 2000000/5000000  ort_odul 823.8  2.0 dk
+  adim 2100000/5000000  ort_odul 859.0  2.1 dk
+  adim 2200000/5000000  ort_odul 883.5  2.2 dk
+  adim 2300000/5000000  ort_odul 875.5  2.3 dk
+  adim 2400000/5000000  ort_odul 890.1  2.4 dk
+  adim 2500000/5000000  ort_odul 891.5  2.5 dk
+  adim 2600000/5000000  ort_odul 889.3  2.6 dk
+  adim 2700000/5000000  ort_odul 896.1  2.7 dk
+  adim 2800000/5000000  ort_odul 906.5  2.8 dk
+  adim 2900000/5000000  ort_odul 910.1  2.9 dk
+  adim 3000000/5000000  ort_odul 916.3  3.0 dk
+  adim 3100000/5000000  ort_odul 903.5  3.1 dk
+  adim 3200000/5000000  ort_odul 906.6  3.2 dk
+  adim 3300000/5000000  ort_odul 913.7  3.4 dk
+  adim 3400000/5000000  ort_odul 919.3  3.5 dk
+  adim 3500000/5000000  ort_odul 922.7  3.6 dk
+  adim 3600000/5000000  ort_odul 923.2  3.7 dk
+  adim 3700000/5000000  ort_odul 926.7  3.8 dk
+  adim 3800000/5000000  ort_odul 926.0  3.9 dk
+  adim 3900000/5000000  ort_odul 925.1  4.0 dk
+  adim 4000000/5000000  ort_odul 922.8  4.1 dk
+  adim 4100000/5000000  ort_odul 927.8  4.2 dk
+  adim 4200000/5000000  ort_odul 925.9  4.3 dk
+  adim 4300000/5000000  ort_odul 931.9  4.4 dk
+  adim 4400000/5000000  ort_odul 925.7  4.5 dk
+  adim 4500000/5000000  ort_odul 931.9  4.6 dk
+  adim 4600000/5000000  ort_odul 910.4  4.7 dk
+  adim 4700000/5000000  ort_odul 925.5  4.8 dk
+  adim 4800000/5000000  ort_odul 923.4  4.9 dk
+  adim 4900000/5000000  ort_odul 920.4  5.0 dk
+  adim 5000000/5000000  ort_odul 932.1  5.1 dk
+{
+  "task": "Pendubot-v0",
+  "seed": 0,
+  "commit": "9d78f20",
+  "R_usta": 938.5890635602905,
+  "R_usta_std": 1.2488427481059652,
+  "R_rastgele": 17.003981812240482,
+  "R_rastgele_std": 11.96507342444305,
+  "test_seeds": "20000-20099",
+  "sure_dk": 5.3
+}
+usta basari orani (son 2 s tepede, test 20000-20099): 1.00, R 938.6
+usta: R_usta 938.6 (std 1.2), R_rastgele 17.0, basari 1.00
+=== 2. usta durumlari ve esikler ===
+Pendubot-v0: 50000 durum, 50 bolum, 96 bit
+  boyut 0: aralik [-1.000, 1.000], farkli esik 16/16, sabit bit 0
+  boyut 1: aralik [-1.000, 0.633], farkli esik 16/16, sabit bit 0
+  boyut 2: aralik [-0.813, 1.000], farkli esik 16/16, sabit bit 0
+  boyut 3: aralik [-0.217, 1.000], farkli esik 16/16, sabit bit 0
+  boyut 4: aralik [-20.077, 9.648], farkli esik 16/16, sabit bit 0
+  boyut 5: aralik [-16.916, 14.715], farkli esik 16/16, sabit bit 0
+  ustanin eylem dagilimi: [0.0145  0.0072  0.0044  0.07856 0.87316 0.0012  0.00778 0.00214 0.01106]
+pendubot K=64u: boyut 0 [-0.969 .. 0.969]; boyut 1 [-0.969 .. 0.969]; boyut 2 [-0.969 .. 0.969]; boyut 3 [-0.969 .. 0.969]; boyut 4 [-15.640 .. 4.900]; boyut 5 [-12.165 .. 10.936]
+pendubot K=64m: boyut 0 [-1.000 .. 0.939]; boyut 1 [-0.939 .. 0.939]; boyut 2 [-0.939 .. 1.000]; boyut 3 [-0.939 .. 0.939]; boyut 4 [-15.323 .. 4.584]; boyut 5 [-11.810 .. 10.580]
+=== klasik --hidden  --bits 8 --seed 0 ===
+  "net_id": "K-lin_b8_s0",
+  "test_norm": 0.2244,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 4 --seed 0 ===
+  "net_id": "K-lin_b4_s0",
+  "test_norm": 0.1758,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 0 --seed 0 ===
+  "net_id": "K-lin_b0_s0",
+  "test_norm": 0.1996,
+  "sure_dk": 0.2
+=== klasik --hidden 16 --bits 8 --seed 0 ===
+  "net_id": "K-16_b8_s0",
+  "test_norm": 0.1551,
+  "sure_dk": 0.4
+=== klasik --hidden 32 --bits 8 --seed 0 ===
+  "net_id": "K-32_b8_s0",
+  "test_norm": 0.4045,
+  "sure_dk": 0.4
+=== klasik --hidden 64 --bits 8 --seed 0 ===
+  "net_id": "K-64_b8_s0",
+  "test_norm": 0.3345,
+  "sure_dk": 0.4
+=== klasik --hidden 32,32 --bits 8 --seed 0 ===
+  "net_id": "K-32x32_b8_s0",
+  "test_norm": 0.7901,
+  "sure_dk": 0.5
+=== klasik --hidden 64,64 --bits 8 --seed 0 ===
+  "net_id": "K-64x64_b8_s0",
+  "test_norm": 0.505,
+  "sure_dk": 0.5
+=== klasik --hidden 16 --bits 0 --seed 0 ===
+  "net_id": "K-16_b0_s0",
+  "test_norm": 0.9925,
+  "sure_dk": 0.2
+=== klasik --hidden 64 --bits 0 --seed 0 ===
+  "net_id": "K-64_b0_s0",
+  "test_norm": 0.9804,
+  "sure_dk": 0.2
+=== klasik --hidden 32,32 --bits 0 --seed 0 ===
+  "net_id": "K-32x32_b0_s0",
+  "test_norm": 0.999,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 8 --seed 1 ===
+  "net_id": "K-lin_b8_s1",
+  "test_norm": 0.2056,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 4 --seed 1 ===
+  "net_id": "K-lin_b4_s1",
+  "test_norm": 0.2219,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 0 --seed 1 ===
+  "net_id": "K-lin_b0_s1",
+  "test_norm": 0.1682,
+  "sure_dk": 0.2
+=== klasik --hidden 16 --bits 8 --seed 1 ===
+  "net_id": "K-16_b8_s1",
+  "test_norm": 0.2051,
+  "sure_dk": 0.4
+=== klasik --hidden 32 --bits 8 --seed 1 ===
+  "net_id": "K-32_b8_s1",
+  "test_norm": 0.1747,
+  "sure_dk": 0.4
+=== klasik --hidden 64 --bits 8 --seed 1 ===
+  "net_id": "K-64_b8_s1",
+  "test_norm": 0.1681,
+  "sure_dk": 0.4
+=== klasik --hidden 32,32 --bits 8 --seed 1 ===
+  "net_id": "K-32x32_b8_s1",
+  "test_norm": 0.2062,
+  "sure_dk": 0.5
+=== klasik --hidden 64,64 --bits 8 --seed 1 ===
+  "net_id": "K-64x64_b8_s1",
+  "test_norm": 0.7349,
+  "sure_dk": 0.5
+=== klasik --hidden 16 --bits 0 --seed 1 ===
+  "net_id": "K-16_b0_s1",
+  "test_norm": 0.99,
+  "sure_dk": 0.2
+=== klasik --hidden 64 --bits 0 --seed 1 ===
+  "net_id": "K-64_b0_s1",
+  "test_norm": 0.9968,
+  "sure_dk": 0.3
+=== klasik --hidden 32,32 --bits 0 --seed 1 ===
+  "net_id": "K-32x32_b0_s1",
+  "test_norm": 0.9996,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 8 --seed 2 ===
+  "net_id": "K-lin_b8_s2",
+  "test_norm": 0.2845,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 4 --seed 2 ===
+  "net_id": "K-lin_b4_s2",
+  "test_norm": 0.1538,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 0 --seed 2 ===
+  "net_id": "K-lin_b0_s2",
+  "test_norm": 0.1692,
+  "sure_dk": 0.2
+=== klasik --hidden 16 --bits 8 --seed 2 ===
+  "net_id": "K-16_b8_s2",
+  "test_norm": 0.2505,
+  "sure_dk": 0.4
+=== klasik --hidden 32 --bits 8 --seed 2 ===
+  "net_id": "K-32_b8_s2",
+  "test_norm": 0.2138,
+  "sure_dk": 0.4
+=== klasik --hidden 64 --bits 8 --seed 2 ===
+  "net_id": "K-64_b8_s2",
+  "test_norm": 0.1659,
+  "sure_dk": 0.4
+=== klasik --hidden 32,32 --bits 8 --seed 2 ===
+  "net_id": "K-32x32_b8_s2",
+  "test_norm": 0.2162,
+  "sure_dk": 0.5
+=== klasik --hidden 64,64 --bits 8 --seed 2 ===
+  "net_id": "K-64x64_b8_s2",
+  "test_norm": 0.6053,
+  "sure_dk": 0.5
+=== klasik --hidden 16 --bits 0 --seed 2 ===
+  "net_id": "K-16_b0_s2",
+  "test_norm": 0.9314,
+  "sure_dk": 0.2
+=== klasik --hidden 64 --bits 0 --seed 2 ===
+  "net_id": "K-64_b0_s2",
+  "test_norm": 0.9971,
+  "sure_dk": 0.2
+=== klasik --hidden 32,32 --bits 0 --seed 2 ===
+  "net_id": "K-32x32_b0_s2",
+  "test_norm": 1.0002,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 8 --seed 3 ===
+  "net_id": "K-lin_b8_s3",
+  "test_norm": 0.2139,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 4 --seed 3 ===
+  "net_id": "K-lin_b4_s3",
+  "test_norm": 0.1085,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 0 --seed 3 ===
+  "net_id": "K-lin_b0_s3",
+  "test_norm": 0.1607,
+  "sure_dk": 0.2
+=== klasik --hidden 16 --bits 8 --seed 3 ===
+  "net_id": "K-16_b8_s3",
+  "test_norm": 0.3105,
+  "sure_dk": 0.4
+=== klasik --hidden 32 --bits 8 --seed 3 ===
+  "net_id": "K-32_b8_s3",
+  "test_norm": 0.5113,
+  "sure_dk": 0.4
+=== klasik --hidden 64 --bits 8 --seed 3 ===
+  "net_id": "K-64_b8_s3",
+  "test_norm": 0.3702,
+  "sure_dk": 0.4
+=== klasik --hidden 32,32 --bits 8 --seed 3 ===
+  "net_id": "K-32x32_b8_s3",
+  "test_norm": 0.6272,
+  "sure_dk": 0.5
+=== klasik --hidden 64,64 --bits 8 --seed 3 ===
+  "net_id": "K-64x64_b8_s3",
+  "test_norm": 0.6787,
+  "sure_dk": 0.5
+=== klasik --hidden 16 --bits 0 --seed 3 ===
+  "net_id": "K-16_b0_s3",
+  "test_norm": 0.997,
+  "sure_dk": 0.2
+=== klasik --hidden 64 --bits 0 --seed 3 ===
+  "net_id": "K-64_b0_s3",
+  "test_norm": 0.9887,
+  "sure_dk": 0.2
+=== klasik --hidden 32,32 --bits 0 --seed 3 ===
+  "net_id": "K-32x32_b0_s3",
+  "test_norm": 0.9996,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 8 --seed 4 ===
+  "net_id": "K-lin_b8_s4",
+  "test_norm": 0.2132,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 4 --seed 4 ===
+  "net_id": "K-lin_b4_s4",
+  "test_norm": 0.1178,
+  "sure_dk": 0.3
+=== klasik --hidden  --bits 0 --seed 4 ===
+  "net_id": "K-lin_b0_s4",
+  "test_norm": 0.228,
+  "sure_dk": 0.2
+=== klasik --hidden 16 --bits 8 --seed 4 ===
+  "net_id": "K-16_b8_s4",
+  "test_norm": 0.3718,
+  "sure_dk": 0.4
+=== klasik --hidden 32 --bits 8 --seed 4 ===
+  "net_id": "K-32_b8_s4",
+  "test_norm": 0.482,
+  "sure_dk": 0.4
+=== klasik --hidden 64 --bits 8 --seed 4 ===
+  "net_id": "K-64_b8_s4",
+  "test_norm": 0.2326,
+  "sure_dk": 0.4
+=== klasik --hidden 32,32 --bits 8 --seed 4 ===
+  "net_id": "K-32x32_b8_s4",
+  "test_norm": 0.5404,
+  "sure_dk": 0.5
+=== klasik --hidden 64,64 --bits 8 --seed 4 ===
+  "net_id": "K-64x64_b8_s4",
+  "test_norm": 0.4126,
+  "sure_dk": 0.5
+=== klasik --hidden 16 --bits 0 --seed 4 ===
+  "net_id": "K-16_b0_s4",
+  "test_norm": 0.9722,
+  "sure_dk": 0.2
+=== klasik --hidden 64 --bits 0 --seed 4 ===
+  "net_id": "K-64_b0_s4",
+  "test_norm": 0.9967,
+  "sure_dk": 0.2
+=== klasik --hidden 32,32 --bits 0 --seed 4 ===
+  "net_id": "K-32x32_b0_s4",
+  "test_norm": 1.0011,
+  "sure_dk": 0.3
+3. KLASIK BITTI
+=== kapi 2x1024 tau 16 tohum 0 (K=64u) ===
+  "net_id": "G-2x1024_k64u_tau16_s0",
+  "test_norm": 0.1548,
+  "sure_dk": 0.4
+=== kapi 3x1024 tau 16 tohum 0 (K=64u) ===
+  "net_id": "G-3x1024_k64u_tau16_s0",
+  "test_norm": 0.2048,
+  "sure_dk": 0.5
+=== kapi 4x1024 tau 16 tohum 0 (K=64u) ===
+  "net_id": "G-4x1024_k64u_tau16_s0",
+  "test_norm": 0.2231,
+  "sure_dk": 0.6
+=== kapi 2x1024 tau 16 tohum 1 (K=64u) ===
+  "net_id": "G-2x1024_k64u_tau16_s1",
+  "test_norm": 0.1828,
+  "sure_dk": 0.4
+=== kapi 3x1024 tau 16 tohum 1 (K=64u) ===
+  "net_id": "G-3x1024_k64u_tau16_s1",
+  "test_norm": 0.2053,
+  "sure_dk": 0.5
+=== kapi 4x1024 tau 16 tohum 1 (K=64u) ===
+  "net_id": "G-4x1024_k64u_tau16_s1",
+  "test_norm": 0.2779,
+  "sure_dk": 0.6
+=== kapi 2x1024 tau 16 tohum 2 (K=64u) ===
+  "net_id": "G-2x1024_k64u_tau16_s2",
+  "test_norm": 0.1802,
+  "sure_dk": 0.4
+=== kapi 3x1024 tau 16 tohum 2 (K=64u) ===
+  "net_id": "G-3x1024_k64u_tau16_s2",
+  "test_norm": 0.2618,
+  "sure_dk": 0.5
+=== kapi 4x1024 tau 16 tohum 2 (K=64u) ===
+  "net_id": "G-4x1024_k64u_tau16_s2",
+  "test_norm": 0.2096,
+  "sure_dk": 0.6
+Pendubot (Pendubot-v0), parametreler: double_pendulum 1e8544e: data/system_identification/identified_parameters/design_C.1/model_1.1/model_parameters.yml, tork siniri 10.0 Nm
+usta R 938.6, rastgele 17.0, usta basari 1.00; test tohumlari 20000-20099
+
+Klasik ogrenciler (5 tohum):
+ag        bit   MAC   test ort   min    0.90'i gecen
+lin       8     54    0.2283   0.2056  0/5
+lin       4     54    0.1556   0.1085  0/5
+lin       float 54    0.1851   0.1607  0/5
+16        8     240   0.2586   0.1551  0/5
+16        float 240   0.9766   0.9314  5/5
+32        8     480   0.3573   0.1747  0/5
+64        8     960   0.2543   0.1659  0/5
+64        float 960   0.9919   0.9804  5/5
+32x32     8     1504  0.4760   0.2062  0/5
+32x32     float 1504  0.9999   0.9990  5/5
+64x64     8     5056  0.5873   0.4126  0/5
+
+Kapi aglari (K=64 esit aralikli, W=12, 3 tohum):
+2x1024   tau 16   test ort 0.1726  min 0.1548  0/3
+3x1024   tau 16   test ort 0.2240  min 0.2048  0/3
+4x1024   tau 16   test ort 0.2369  min 0.2096  0/3
+
+Dogrusal hic gecmez: EVET; 5/5 gecen float MLP: ['32x32', '64', '16']; 5/5 gecen 8 bit MLP: yok
+3e88587 Pendubot deneme kosusu: parametreler, usta, klasik ogrenciler (5 tohum), kapi aglari K64u; results/pendubot_deneme_ozet.txt
+PENDUBOT DENEME BITTI 2026-11-25 10:22:47

@@ -1,0 +1,11 @@
+Dayaniklilik puaninin sayisal gurultusu (train/pendubot_gurultu.py): m1 * (1 + j*1e-12), j = 0..7
+on ek pendubot_t6r; genel = robustness_v2; cev = j>0 olcumlerinde j=0'a gore sonucu degisen bolum orani
+
+== 100 Hz ==
+ag             tohum    j=0    ort    std    min    max    cev
+usta              s0  0.742  0.752  0.015  0.731  0.772  0.104
+
+== 500 Hz, olcume +8 ms ==
+ag             tohum    j=0    ort    std    min    max    cev
+usta              s0  0.782  0.771  0.012  0.747  0.782  0.074
+

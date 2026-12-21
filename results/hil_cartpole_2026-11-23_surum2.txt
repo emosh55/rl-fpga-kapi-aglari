@@ -1,0 +1,20 @@
+# Kart ciktisi, sw/hil_cartpole.c surum 2 (40ef65b), platform arty_gn (M2 bitstream), -O2, -lm, 2026-11-23 10:55 (TR saati).
+hil_cartpole surum 2 (CartPole kapali dongu: fizik ARM'da, karar FPGA'da, ag G-2x128_k16_tau8_s0)
+global timer kapaliydi, acildi
+derleyici iyilestirmesi acik (__OPTIMIZE__); seviye UserConfig'de
+cp 2x128 IP 0x10=0x00000000
+FPGA: 100 bolum, ortalama odul 476.82 (beklenen 476.82), beklenenden farkli bolum 0, adimda FPGA != ARM_eski 0, gecersiz okuma 0
+ARM: 100 bolum, ortalama odul 476.82 (beklenen 476.82), beklenenden farkli bolum 0
+ARM_eski: 100 bolum, ortalama odul 476.82 (beklenen 476.82), beklenenden farkli bolum 0
+kayit: 100 bolum, ortalama odul 476.82 (beklenen 476.82), beklenenden farkli bolum 0
+HIL GECTI: dort modda da 100 bolumun hepsi gymnasium ile ayni odulu aldi
+CSV_BASLA
+hil,mod,adim,ns_adim,en_cok_okuma
+hil,FPGA,47682,1361.0,1
+hil,ARM,47682,1404.4,0
+hil,ARM_eski,47682,1981.6,0
+hil,kayit,47682,523.9,0
+fizik,ns_adim
+fizik,594.8
+CSV_BITTI
+HIL BITTI

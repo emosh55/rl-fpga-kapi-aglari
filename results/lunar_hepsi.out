@@ -1,0 +1,336 @@
+LunarLander hazir: (8,) Discrete(4)
+LunarLander ustasi egitiliyor: 1000000 adim, 100k adimda bir satir
+  adim 100000/1000000  ort_odul -60.2  0.2 dk
+  adim 200000/1000000  ort_odul -6.0  0.6 dk
+  adim 300000/1000000  ort_odul 33.4  1.3 dk
+  adim 400000/1000000  ort_odul 89.7  2.1 dk
+  adim 500000/1000000  ort_odul 103.2  2.8 dk
+  adim 600000/1000000  ort_odul 123.6  3.5 dk
+  adim 700000/1000000  ort_odul 141.7  4.2 dk
+  adim 800000/1000000  ort_odul 150.2  4.9 dk
+  adim 900000/1000000  ort_odul 149.5  5.6 dk
+  adim 1000000/1000000  ort_odul 160.9  6.2 dk
+{
+  "task": "LunarLander-v3",
+  "seed": 0,
+  "commit": "00590b0",
+  "R_usta": 259.2167824613916,
+  "R_usta_std": 31.759792899712867,
+  "R_rastgele": -185.4745879646438,
+  "R_rastgele_std": 111.94737891691574,
+  "test_seeds": "20000-20099",
+  "sure_dk": 6.4
+}
+LunarLander-v3: 50000 durum, 152 bolum, 128 bit
+  boyut 0: aralik [-0.480, 0.422], farkli esik 16/16, sabit bit 0
+  boyut 1: aralik [-0.038, 1.527], farkli esik 16/16, sabit bit 0
+  boyut 2: aralik [-0.811, 0.800], farkli esik 16/16, sabit bit 0
+  boyut 3: aralik [-0.638, 0.509], farkli esik 16/16, sabit bit 0
+  boyut 4: aralik [-0.376, 0.492], farkli esik 16/16, sabit bit 0
+  boyut 5: aralik [-1.001, 1.094], farkli esik 16/16, sabit bit 0
+  boyut 6: aralik [0.000, 1.000], farkli esik 2/16, sabit bit 3
+  boyut 7: aralik [0.000, 1.000], farkli esik 2/16, sabit bit 4
+  ustanin eylem dagilimi: [0.33078 0.12366 0.40508 0.14048]
+LUNAR KURULUM BITTI
+R_usta 259.2167824613916 R_rastgele -185.4745879646438
+=== LunarLander-v3 --width 64 --tau 2 --seed 0 ===
+  "net_id": "G-2x64_k16_tau2_s0",
+  "secilen_tur": 4,
+  "test_norm": 0.6195,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 64 --tau 2 --seed 1 ===
+  "net_id": "G-2x64_k16_tau2_s1",
+  "secilen_tur": 2,
+  "test_norm": 0.7734,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 64 --tau 2 --seed 2 ===
+  "net_id": "G-2x64_k16_tau2_s2",
+  "secilen_tur": 1,
+  "test_norm": 0.6715,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 64 --tau 4 --seed 0 ===
+  "net_id": "G-2x64_k16_tau4_s0",
+  "secilen_tur": 4,
+  "test_norm": 0.6818,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 64 --tau 4 --seed 1 ===
+  "net_id": "G-2x64_k16_tau4_s1",
+  "secilen_tur": 3,
+  "test_norm": 0.8241,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 64 --tau 4 --seed 2 ===
+  "net_id": "G-2x64_k16_tau4_s2",
+  "secilen_tur": 4,
+  "test_norm": 0.686,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 64 --tau 8 --seed 0 ===
+  "net_id": "G-2x64_k16_tau8_s0",
+  "secilen_tur": 2,
+  "test_norm": 0.5097,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 64 --tau 8 --seed 1 ===
+  "net_id": "G-2x64_k16_tau8_s1",
+  "secilen_tur": 0,
+  "test_norm": 0.5387,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 64 --tau 8 --seed 2 ===
+  "net_id": "G-2x64_k16_tau8_s2",
+  "secilen_tur": 1,
+  "test_norm": 0.6461,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 128 --tau 2 --seed 0 ===
+  "net_id": "G-2x128_k16_tau2_s0",
+  "secilen_tur": 3,
+  "test_norm": 0.8493,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 128 --tau 2 --seed 1 ===
+  "net_id": "G-2x128_k16_tau2_s1",
+  "secilen_tur": 3,
+  "test_norm": 0.8652,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 128 --tau 2 --seed 2 ===
+  "net_id": "G-2x128_k16_tau2_s2",
+  "secilen_tur": 4,
+  "test_norm": 0.9199,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 128 --tau 4 --seed 0 ===
+  "net_id": "G-2x128_k16_tau4_s0",
+  "secilen_tur": 4,
+  "test_norm": 0.8517,
+  "sure_dk": 0.5
+=== LunarLander-v3 --width 128 --tau 4 --seed 1 ===
+  "net_id": "G-2x128_k16_tau4_s1",
+  "secilen_tur": 4,
+  "test_norm": 0.8638,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 128 --tau 4 --seed 2 ===
+  "net_id": "G-2x128_k16_tau4_s2",
+  "secilen_tur": 4,
+  "test_norm": 0.8839,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 128 --tau 8 --seed 0 ===
+  "net_id": "G-2x128_k16_tau8_s0",
+  "secilen_tur": 2,
+  "test_norm": 0.9039,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 128 --tau 8 --seed 1 ===
+  "net_id": "G-2x128_k16_tau8_s1",
+  "secilen_tur": 3,
+  "test_norm": 0.7966,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 128 --tau 8 --seed 2 ===
+  "net_id": "G-2x128_k16_tau8_s2",
+  "secilen_tur": 4,
+  "test_norm": 0.895,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 2 --seed 0 ===
+  "net_id": "G-2x256_k16_tau2_s0",
+  "secilen_tur": 4,
+  "test_norm": 0.6192,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 2 --seed 1 ===
+  "net_id": "G-2x256_k16_tau2_s1",
+  "secilen_tur": 4,
+  "test_norm": 0.6612,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 2 --seed 2 ===
+  "net_id": "G-2x256_k16_tau2_s2",
+  "secilen_tur": 2,
+  "test_norm": 0.5869,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 4 --seed 0 ===
+  "net_id": "G-2x256_k16_tau4_s0",
+  "secilen_tur": 4,
+  "test_norm": 0.9211,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 4 --seed 1 ===
+  "net_id": "G-2x256_k16_tau4_s1",
+  "secilen_tur": 4,
+  "test_norm": 0.8334,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 4 --seed 2 ===
+  "net_id": "G-2x256_k16_tau4_s2",
+  "secilen_tur": 4,
+  "test_norm": 0.8666,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 8 --seed 0 ===
+  "net_id": "G-2x256_k16_tau8_s0",
+  "secilen_tur": 4,
+  "test_norm": 0.9437,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 8 --seed 1 ===
+  "net_id": "G-2x256_k16_tau8_s1",
+  "secilen_tur": 3,
+  "test_norm": 0.9153,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 8 --seed 2 ===
+  "net_id": "G-2x256_k16_tau8_s2",
+  "secilen_tur": 0,
+  "test_norm": 0.935,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 2 --seed 0 ===
+  "net_id": "G-2x512_k16_tau2_s0",
+  "secilen_tur": 4,
+  "test_norm": 0.5323,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 2 --seed 1 ===
+  "net_id": "G-2x512_k16_tau2_s1",
+  "secilen_tur": 3,
+  "test_norm": 0.55,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 2 --seed 2 ===
+  "net_id": "G-2x512_k16_tau2_s2",
+  "secilen_tur": 2,
+  "test_norm": 0.6446,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 4 --seed 0 ===
+  "net_id": "G-2x512_k16_tau4_s0",
+  "secilen_tur": 4,
+  "test_norm": 0.8438,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 4 --seed 1 ===
+  "net_id": "G-2x512_k16_tau4_s1",
+  "secilen_tur": 3,
+  "test_norm": 0.6853,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 4 --seed 2 ===
+  "net_id": "G-2x512_k16_tau4_s2",
+  "secilen_tur": 4,
+  "test_norm": 0.7902,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 8 --seed 0 ===
+  "net_id": "G-2x512_k16_tau8_s0",
+  "secilen_tur": 2,
+  "test_norm": 0.8805,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 8 --seed 1 ===
+  "net_id": "G-2x512_k16_tau8_s1",
+  "secilen_tur": 4,
+  "test_norm": 0.9369,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 8 --seed 2 ===
+  "net_id": "G-2x512_k16_tau8_s2",
+  "secilen_tur": 2,
+  "test_norm": 0.9382,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 1024 --tau 2 --seed 0 ===
+  "net_id": "G-2x1024_k16_tau2_s0",
+  "secilen_tur": 3,
+  "test_norm": 0.7108,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 1024 --tau 2 --seed 1 ===
+  "net_id": "G-2x1024_k16_tau2_s1",
+  "secilen_tur": 1,
+  "test_norm": 0.8317,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 1024 --tau 2 --seed 2 ===
+  "net_id": "G-2x1024_k16_tau2_s2",
+  "secilen_tur": 2,
+  "test_norm": 0.6049,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 1024 --tau 4 --seed 0 ===
+  "net_id": "G-2x1024_k16_tau4_s0",
+  "secilen_tur": 1,
+  "test_norm": 0.8927,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 1024 --tau 4 --seed 1 ===
+  "net_id": "G-2x1024_k16_tau4_s1",
+  "secilen_tur": 4,
+  "test_norm": 0.8573,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 1024 --tau 4 --seed 2 ===
+  "net_id": "G-2x1024_k16_tau4_s2",
+  "secilen_tur": 3,
+  "test_norm": 0.6911,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 1024 --tau 8 --seed 0 ===
+  "net_id": "G-2x1024_k16_tau8_s0",
+  "secilen_tur": 4,
+  "test_norm": 0.9537,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 1024 --tau 8 --seed 1 ===
+  "net_id": "G-2x1024_k16_tau8_s1",
+  "secilen_tur": 2,
+  "test_norm": 0.9687,
+  "sure_dk": 0.5
+=== LunarLander-v3 --width 1024 --tau 8 --seed 2 ===
+  "net_id": "G-2x1024_k16_tau8_s2",
+  "secilen_tur": 4,
+  "test_norm": 0.9338,
+  "sure_dk": 0.4
+1. ASAMA BITTI
+LunarLander-v3 lunarlander 64 4
+LunarLander-v3 lunarlander 128 4
+LunarLander-v3 lunarlander 256 8
+LunarLander-v3 lunarlander 512 8
+LunarLander-v3 lunarlander 1024 8
+=== LunarLander-v3 --width 64 --tau 4 --seed 3 ===
+  "net_id": "G-2x64_k16_tau4_s3",
+  "secilen_tur": 2,
+  "test_norm": 0.6539,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 64 --tau 4 --seed 4 ===
+  "net_id": "G-2x64_k16_tau4_s4",
+  "secilen_tur": 4,
+  "test_norm": 0.6634,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 128 --tau 4 --seed 3 ===
+  "net_id": "G-2x128_k16_tau4_s3",
+  "secilen_tur": 4,
+  "test_norm": 0.7735,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 128 --tau 4 --seed 4 ===
+  "net_id": "G-2x128_k16_tau4_s4",
+  "secilen_tur": 3,
+  "test_norm": 0.8965,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 8 --seed 3 ===
+  "net_id": "G-2x256_k16_tau8_s3",
+  "secilen_tur": 1,
+  "test_norm": 0.9238,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 256 --tau 8 --seed 4 ===
+  "net_id": "G-2x256_k16_tau8_s4",
+  "secilen_tur": 4,
+  "test_norm": 0.9524,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 8 --seed 3 ===
+  "net_id": "G-2x512_k16_tau8_s3",
+  "secilen_tur": 3,
+  "test_norm": 0.954,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 512 --tau 8 --seed 4 ===
+  "net_id": "G-2x512_k16_tau8_s4",
+  "secilen_tur": 3,
+  "test_norm": 0.9499,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 1024 --tau 8 --seed 3 ===
+  "net_id": "G-2x1024_k16_tau8_s3",
+  "secilen_tur": 4,
+  "test_norm": 0.9377,
+  "sure_dk": 0.4
+=== LunarLander-v3 --width 1024 --tau 8 --seed 4 ===
+  "net_id": "G-2x1024_k16_tau8_s4",
+  "secilen_tur": 3,
+  "test_norm": 0.9382,
+  "sure_dk": 0.4
+gorev     boyut  tau  secim(s0-2)  tohum  test ort   std    min   0.90'i gecen  secildi
+LunarLander 2x64      2   0.6696      3    0.6881  0.0783  0.6195   0/3
+LunarLander 2x64      4   0.7113      5    0.7018  0.0696  0.6539   0/5  <==
+LunarLander 2x64      8   0.5846      3    0.5648  0.0719  0.5097   0/3
+LunarLander 2x128     2   0.8615      3    0.8781  0.0370  0.8493   1/3
+LunarLander 2x128     4   0.8791      5    0.8539  0.0482  0.7735   0/5  <==
+LunarLander 2x128     8   0.8494      3    0.8652  0.0595  0.7966   1/3
+LunarLander 2x256     2   0.6941      3    0.6224  0.0373  0.5869   0/3
+LunarLander 2x256     4   0.8928      3    0.8737  0.0443  0.8334   1/3
+LunarLander 2x256     8   0.9175      5    0.9340  0.0149  0.9153   5/5  <==
+LunarLander 2x512     2   0.6420      3    0.5756  0.0604  0.5323   0/3
+LunarLander 2x512     4   0.7800      3    0.7731  0.0806  0.6853   0/3
+LunarLander 2x512     8   0.9444      5    0.9319  0.0297  0.8805   4/5  <==
+LunarLander 2x1024    2   0.6938      3    0.7158  0.1135  0.6049   0/3
+LunarLander 2x1024    4   0.8347      3    0.8137  0.1076  0.6911   0/3
+LunarLander 2x1024    8   0.9362      5    0.9464  0.0146  0.9338   5/5  <==
+SONUC: 55 ag, GECTI
+SONUC: GECTI
+43fe73a LunarLander: boyut ve tau taramasi, secilen tau 5 tohum
+LUNAR TARAMASI BITTI

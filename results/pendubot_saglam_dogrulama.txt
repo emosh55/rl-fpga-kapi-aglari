@@ -1,0 +1,14 @@
+train/pendubot_saglam.py --dogrula (bulut, 2026-11-26): paketin kendi benzetimcisi (double_pendulum 1e8544e) ile ayni denetleyici
+Rastgelesiz bolumler: model 210 + tork tepkisi 21 + gecikme 21; paket akisli: olcum gurultusu 6, tork gurultusu 6, darbe 6
+
+parametreler paketle ayni (model_1.0, Ir/b/cf sifir)
+darbe dizisi paketle birebir ayni (3 tohum)
+
+K-64_b8_m_s0 100 Hz: 270 bolum (252 rastgelesiz + 18 paket akisli), basari ayni 270/270, son durum birebir ayni 270, en buyuk fark 0, medyan 0 (227 s)
+  paket basari 170/270, biz 170/270
+
+parametreler paketle ayni (model_1.0, Ir/b/cf sifir)
+darbe dizisi paketle birebir ayni (3 tohum)
+
+K-64_b8_m_s0 500 Hz: 270 bolum (252 rastgelesiz + 18 paket akisli), basari ayni 270/270, son durum birebir ayni 270, en buyuk fark 0, medyan 0 (275 s)
+  paket basari 181/270, biz 181/270

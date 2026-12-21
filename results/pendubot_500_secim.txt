@@ -1,0 +1,7 @@
+Pendubot 500 Hz gurbuz usta, 2. deneme: ogrenme hizi varyantlari (dogrulama = belirlenimci politika,
+20 bozulmali bolum, tohum 30000-30019; secim test tohumlarini kullanmaz)
+  lr 1e-4: durdu False, dogrulama baslangic 711.5, son 776.8, en iyi 837.3 (adim 12500000), 30.6 dk
+     0M:712 2.5M:695 5M:692 7.5M:711 10M:768 12.5M:837 15M:747 17.5M:648 20M:758 22.5M:640 25M:783 27.5M:652 30M:767 32.5M:735 35M:738 37.5M:769 40M:768 40.0179M:777
+  lr 3e-4: durdu False, dogrulama baslangic 711.5, son 697.8, en iyi 776.9 (adim 15000000), 30.4 dk
+     0M:712 2.5M:771 5M:684 7.5M:711 10M:697 12.5M:674 15M:777 17.5M:683 20M:647 22.5M:721 25M:638 27.5M:616 30M:737 32.5M:644 35M:705 37.5M:758 40M:681 40.0179M:698
+SECIM: lr 1e-4 (dogrulama en iyi 837.3, adim 12500000)

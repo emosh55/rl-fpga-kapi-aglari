@@ -1,0 +1,176 @@
+== A. every translation_table.S / boot.S copy in the platform
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\ARMv8\32bit\gcc\boot.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\ARMv8\32bit\platform\ZynqMP\translation_table.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\ARMv8\64bit\armclang\boot.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\ARMv8\64bit\gcc\boot.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\ARMv8\64bit\platform\versal\armclang\translation_table.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\ARMv8\64bit\platform\versal\gcc\translation_table.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\ARMv8\64bit\platform\ZynqMP\armclang\translation_table.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\ARMv8\64bit\platform\ZynqMP\gcc\translation_table.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexa9\armcc\boot.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexa9\armcc\translation_table.s
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexa9\gcc\boot.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexa9\gcc\translation_table.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexa9\iccarm\boot.s
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexa9\iccarm\translation_table.s
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexr5\armclang\boot.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexr5\gcc\boot.S
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexr5\iccarm\boot.s
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\riscv\boot.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\ARMv8\32bit\gcc\boot.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\ARMv8\32bit\platform\ZynqMP\translation_table.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\ARMv8\64bit\armclang\boot.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\ARMv8\64bit\gcc\boot.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\ARMv8\64bit\platform\versal\armclang\translation_table.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\ARMv8\64bit\platform\versal\gcc\translation_table.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\ARMv8\64bit\platform\ZynqMP\armclang\translation_table.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\ARMv8\64bit\platform\ZynqMP\gcc\translation_table.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\cortexa9\armcc\boot.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\cortexa9\armcc\translation_table.s
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\cortexa9\gcc\boot.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\cortexa9\gcc\translation_table.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\cortexa9\iccarm\boot.s
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\cortexa9\iccarm\translation_table.s
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\cortexr5\armclang\boot.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\cortexr5\gcc\boot.S
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\arm\cortexr5\iccarm\boot.s
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\standalone\src\riscv\boot.S
+== B. which ones the BSP build compiled
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\build_configs\gen_bsp\build.ninja: build libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/translation_table.S.obj: ASM_COMPILER__xilstandalone_ C$:/fpga/vitis_ws/arty_ps/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/standalone/src/arm/cortexa9/gcc/translation_table.S || cmake_object_order_depends_target_xilst
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\build_configs\gen_bsp\build.ninja: DEP_FILE = libsrc\standalone\src\CMakeFiles\xilstandalone.dir\arm\cortexa9\gcc\translation_table.S.obj.d
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\build_configs\gen_bsp\build.ninja: build libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/boot.S.obj: ASM_COMPILER__xilstandalone_ C$:/fpga/vitis_ws/arty_ps/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/standalone/src/arm/cortexa9/gcc/boot.S || cmake_object_order_depends_target_xilstandalone
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\build_configs\gen_bsp\compile_commands.json: "command": "C:\\Xilinx\\Vitis\\2024.1\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -IC:/fpga/vitis_ws/arty_ps/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/include -isystem C:/fpga/vitis_ws/arty_ps/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/include  
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\build_configs\gen_bsp\compile_commands.json: "file": "C:\\fpga\\vitis_ws\\arty_ps\\ps7_cortexa9_0\\standalone_ps7_cortexa9_0\\bsp\\libsrc\\standalone\\src\\arm\\cortexa9\\gcc\\translation_table.S"
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\build_configs\gen_bsp\compile_commands.json: "command": "C:\\Xilinx\\Vitis\\2024.1\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -IC:/fpga/vitis_ws/arty_ps/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/include -isystem C:/fpga/vitis_ws/arty_ps/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/include  
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\compile_commands.json: "command": "C:\\Xilinx\\Vitis\\2024.1\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -IC:/fpga/vitis_ws/arty_ps/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/include -isystem C:/fpga/vitis_ws/arty_ps/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/include  
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\compile_commands.json: "file": "C:\\fpga\\vitis_ws\\arty_ps\\ps7_cortexa9_0\\standalone_ps7_cortexa9_0\\bsp\\libsrc\\standalone\\src\\arm\\cortexa9\\gcc\\translation_table.S"
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\compile_commands.json: "command": "C:\\Xilinx\\Vitis\\2024.1\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -IC:/fpga/vitis_ws/arty_ps/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp/include -isystem C:/fpga/vitis_ws/arty_ps/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/include  
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\build_configs\gen_bsp\build.ninja: build libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/translation_table.S.obj: ASM_COMPILER__xilstandalone_ C$:/fpga/vitis_ws/arty_ps/zynq_fsbl/zynq_fsbl_bsp/libsrc/standalone/src/arm/cortexa9/gcc/translation_table.S || cmake_object_order_depends_target_xilstandalone
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\build_configs\gen_bsp\build.ninja: DEP_FILE = libsrc\standalone\src\CMakeFiles\xilstandalone.dir\arm\cortexa9\gcc\translation_table.S.obj.d
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\build_configs\gen_bsp\build.ninja: build libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/boot.S.obj: ASM_COMPILER__xilstandalone_ C$:/fpga/vitis_ws/arty_ps/zynq_fsbl/zynq_fsbl_bsp/libsrc/standalone/src/arm/cortexa9/gcc/boot.S || cmake_object_order_depends_target_xilstandalone
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\build_configs\gen_bsp\compile_commands.json: "command": "C:\\Xilinx\\Vitis\\2024.1\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -IC:/fpga/vitis_ws/arty_ps/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include -isystem C:/fpga/vitis_ws/arty_ps/zynq_fsbl/zynq_fsbl_bsp/include  -O2 -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfl
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\build_configs\gen_bsp\compile_commands.json: "file": "C:\\fpga\\vitis_ws\\arty_ps\\zynq_fsbl\\zynq_fsbl_bsp\\libsrc\\standalone\\src\\arm\\cortexa9\\gcc\\translation_table.S"
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\build_configs\gen_bsp\compile_commands.json: "command": "C:\\Xilinx\\Vitis\\2024.1\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -IC:/fpga/vitis_ws/arty_ps/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include -isystem C:/fpga/vitis_ws/arty_ps/zynq_fsbl/zynq_fsbl_bsp/include  -O2 -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfl
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\compile_commands.json: "command": "C:\\Xilinx\\Vitis\\2024.1\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -IC:/fpga/vitis_ws/arty_ps/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include -isystem C:/fpga/vitis_ws/arty_ps/zynq_fsbl/zynq_fsbl_bsp/include  -O2 -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfl
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\compile_commands.json: "file": "C:\\fpga\\vitis_ws\\arty_ps\\zynq_fsbl\\zynq_fsbl_bsp\\libsrc\\standalone\\src\\arm\\cortexa9\\gcc\\translation_table.S"
+C:\fpga\vitis_ws\arty_ps\zynq_fsbl\zynq_fsbl_bsp\libsrc\compile_commands.json: "command": "C:\\Xilinx\\Vitis\\2024.1\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -IC:/fpga/vitis_ws/arty_ps/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include -isystem C:/fpga/vitis_ws/arty_ps/zynq_fsbl/zynq_fsbl_bsp/include  -O2 -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfl
+== C. Cortex-A9 translation_table.S: every .rept row + its .word
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexa9\gcc\translation_table.S
+113: .rept	DDR_REG			/*  (DDR Cacheable) */
+      .word	SECT + 0x15de6		/* S=b1 TEX=b101 AP=b11, Domain=b1111, C=b0, B=b1 */
+118: .rept	UNDEF_REG			/*  (unassigned/reserved).
+      * Generates a translation fault if accessed */
+125: .rept	0x0400			/* 0x40000000 - 0x7fffffff (FPGA slave0) */
+      .word	SECT + 0xc02		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b0 */
+130: .rept	0x0400			/* 0x80000000 - 0xbfffffff (FPGA slave1) */
+      .word	SECT + 0xc02		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b0 */
+135: .rept	0x0200			/* 0xc0000000 - 0xdfffffff (unassigned/reserved).
+      * Generates a translation fault if accessed */
+141: .rept	0x003			/* 0xe0000000 - 0xe02fffff (Memory mapped devices)
+      * UART/USB/IIC/SPI/CAN/GEM/GPIO/QSPI/SD/NAND */
+147: .rept	0x0D			/* 0xe0300000 - 0xe0ffffff (unassigned/reserved).
+      * Generates a translation fault if accessed */
+153: .rept	0x0010			/* 0xe1000000 - 0xe1ffffff (NAND) */
+      .word	SECT + 0xc06		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+158: .rept	0x0020			/* 0xe2000000 - 0xe3ffffff (NOR) */
+      .word	SECT + 0xc06		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+163: .rept	0x0020			/* 0xe4000000 - 0xe5ffffff (SRAM) */
+      .word	SECT + 0xc0e		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b1, B=b1 */
+168: .rept	0x0120			/* 0xe6000000 - 0xf7ffffff (unassigned/reserved).
+      * Generates a translation fault if accessed */
+178: .rept	0x0010			/* 0xf8000000 - 0xf8ffffff (AMBA APB Peripherals) */
+      
+184: .rept	0x0030			/* 0xf9000000 - 0xfbffffff (unassigned/reserved).
+      * Generates a translation fault if accessed */
+190: .rept	0x0020			/* 0xfc000000 - 0xfdffffff (Linear QSPI - XIP) */
+      .word	SECT + 0xc0a		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b1, B=b0 */
+195: .rept	0x001F			/* 0xfe000000 - 0xffefffff (unassigned/reserved).
+      * Generates a translation fault if accessed */
+== D. Cortex-A9 boot.S: cache / L2 / MMU / AMP lines
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\cortexa9\gcc\boot.S
+19: * 2. Invalidate instruction cache, data cache and TLBs
+22: * 4. Configure MMU with short descriptor translation table format and program
+24: * 5. Enable data cache, instruction cache and MMU
+36: * 3.06a sgd     05/15/12 Updated L2CC Auxiliary and Tag RAM Latency control
+38: * 3.06a asa 	06/17/12 Modified the TTBR settings and L2 Cache auxiliary
+40: * 3.07a asa     07/16/12 Modified the L2 Cache controller settings to improve
+43: * 3.07a sgd     08/21/12 Modified the L2 Cache controller and cp15 Aux Control
+45: * 3.09a sgd     02/06/13 Updated SLCR l2c Ram Control register to a
+51: *			 MMU is enabled
+53: *			 caches and TLB, enable MMU and caches, then enable SMP
+54: *			 bit in ACTLR. L2Cache invalidation and enabling of L2Cache
+63: *                        skipping it when USE_AMP is set to 1. It fixes CR#1109723
+85: .globl MMUTable
+96: .set PSS_L2CC_BASE_ADDR, 0xF8F02000
+100: .set TblBase ,		MMUTable
+102: .set L2CCWay,		(PSS_L2CC_BASE_ADDR + 0x077C)	/*(PSS_L2CC_BASE_ADDR + PSS_L2CC_CACHE_INVLD_WAY_OFFSET)*/
+103: .set L2CCSync,		(PSS_L2CC_BASE_ADDR + 0x0730)	/*(PSS_L2CC_BASE_ADDR + PSS_L2CC_CACHE_SYNC_OFFSET)*/
+104: .set L2CCCrtl,		(PSS_L2CC_BASE_ADDR + 0x0100)	/*(PSS_L2CC_BASE_ADDR + PSS_L2CC_CNTRL_OFFSET)*/
+105: .set L2CCAuxCrtl,	(PSS_L2CC_BASE_ADDR + 0x0104)	/*(PSS_L2CC_BASE_ADDR + XPSS_L2CC_AUX_CNTRL_OFFSET)*/
+106: .set L2CCTAGLatReg,	(PSS_L2CC_BASE_ADDR + 0x0108)	/*(PSS_L2CC_BASE_ADDR + XPSS_L2CC_TAG_RAM_CNTRL_OFFSET)*/
+107: .set L2CCDataLatReg,	(PSS_L2CC_BASE_ADDR + 0x010C)	/*(PSS_L2CC_BASE_ADDR + XPSS_L2CC_DATA_RAM_CNTRL_OFFSET)*/
+108: .set L2CCIntClear,	(PSS_L2CC_BASE_ADDR + 0x0220)	/*(PSS_L2CC_BASE_ADDR + XPSS_L2CC_IAR_OFFSET)*/
+109: .set L2CCIntRaw,	(PSS_L2CC_BASE_ADDR + 0x021C)	/*(PSS_L2CC_BASE_ADDR + XPSS_L2CC_ISR_OFFSET)*/
+113: .set SLCRL2cRamReg,     (PSS_SLCR_BASE_ADDR + 0xA1C) /*(PSS_SLCR_BASE_ADDR + XPSS_SLCR_L2C_RAM_OFFSET)*/
+117: /* workaround for simulation not working when L1 D and I caches,MMU and  L2 cache enabled - DT568997 */
+119: .set CRValMmuCac,	0b00000000000000	/* Disable IDC, and MMU */
+121: .set CRValMmuCac,	0b01000000000101	/* Enable IDC, and MMU */
+126: .set L2CCAuxControl,	0x72360000		/* Enable all prefetching, Cache replacement policy, Parity enable,
+128: .set L2CCControl,	0x01			/* Enable L2CC */
+129: .set L2CCTAGLatency,	0x0111			/* latency for TAG RAM */
+130: .set L2CCDataLatency,	0x0121			/* latency for DATA RAM */
+134: .set SLCRL2cRamConfig,      0x00020202      /* SLCR L2C ram configuration */
+193: #if USE_AMP!=1
+199: /* Invalidate caches and TLBs */
+202: mcr	p15, 0, r0, c7, c5, 0		/* invalidate icache */
+204: bl	invalidate_dcache		/* invalidate dcache */
+206: /* Disable MMU, if enabled */
+214: ldr	r0, =TblBase			/* MMU Table address in memory */
+217: str	r2, [r0]			/* write the entry to MMU table */
+282: /* enable MMU and cache */
+284: ldr	r0,=TblBase			/* Load MMU translation table base */
+285: orr	r0, r0, #0x5B			/* Outer-cacheable, WB */
+288: mvn	r0,#0				/* Load MMU domains -- all ones=manager */
+291: /* Enable mmu, icahce and dcache */
+292: ldr	r0,=CRValMmuCac
+293: mcr	p15,0,r0,c1,c0,0		/* Enable cache and MMU */
+294: dsb					/* dsb	allow the MMU to start up */
+300: orr	r0, r0, #(0x01 )		/* Cache/TLB maintenance broadcast */
+303: /* Invalidate L2 Cache and enable L2 Cache*/
+304: /* For AMP, assume running on CPU1. Don't initialize L2 Cache (up to Linux) */
+305: #if USE_AMP!=1
+306: ldr	r0,=L2CCCrtl			/* Load L2CC base address base + control register */
+308: str	r1, [r0]			/* disable the L2 Caches */
+310: ldr	r0,=L2CCAuxCrtl			/* Load L2CC base address base + Aux control register */
+312: ldr	r2,=L2CCAuxControl		/* set the default bits */
+316: ldr	r0,=L2CCTAGLatReg		/* Load L2CC base address base + TAG Latency address */
+317: ldr	r1,=L2CCTAGLatency		/* set the latencies for the TAG*/
+320: ldr	r0,=L2CCDataLatReg		/* Load L2CC base address base + Data Latency address */
+321: ldr	r1,=L2CCDataLatency		/* set the latencies for the Data*/
+324: ldr	r0,=L2CCWay			/* Load L2CC base address base + way register*/
+== E. xtime_l.h: how COUNTS_PER_SECOND is defined
+NOT FOUND
+== F. ps7_init.h: PS clock settings from the XSA
+C:\fpga\vitis_ws\arty_ps\export\arty_ps\hw\sdt\ps7_init.h
+#define APU_FREQ  650000000
+#define DDR_FREQ  525000000
+#define DCI_FREQ  10096154
+#define QSPI_FREQ  200000000
+#define SMC_FREQ  10000000
+#define ENET0_FREQ  125000000
+#define ENET1_FREQ  10000000
+#define USB0_FREQ  60000000
+#define USB1_FREQ  60000000
+#define SDIO_FREQ  50000000
+#define UART_FREQ  100000000
+#define SPI_FREQ  10000000
+#define I2C_FREQ  108333336
+#define WDT_FREQ  108333336
+#define TTC_FREQ  50000000
+#define CAN_FREQ  10000000
+#define PCAP_FREQ  200000000
+#define TPIU_FREQ  200000000
+#define FPGA0_FREQ  100000000
+#define FPGA1_FREQ  10000000
+#define FPGA2_FREQ  10000000
+#define FPGA3_FREQ  10000000

@@ -1,0 +1,11 @@
+{
+  "task": "LunarLander-v3",
+  "seed": 0,
+  "commit": "00590b0",
+  "R_usta": 259.2167824613916,
+  "R_usta_std": 31.759792899712867,
+  "R_rastgele": -185.4745879646438,
+  "R_rastgele_std": 111.94737891691574,
+  "test_seeds": "20000-20099",
+  "sure_dk": 6.4
+}

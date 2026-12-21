@@ -1,0 +1,17 @@
+termo,task,D,eski_ns,tamsayi_ns,sayim_ns
+termo,cartpole,4,853.8,886.7,283.0
+termo,acrobot,6,1240.9,1292.8,407.6
+task,net_id,W,fpga_net_ns,arm_net_ns,fpga_karar_sayim_ns,arm_karar_sayim_ns,en_cok_okuma
+cartpole,G-2x128_k16_tau8_s0,2,630.7,642.2,900.2,917.0,1
+acrobot,G-2x128_k16_tau8_s0,3,840.7,539.1,1224.0,940.6,1
+cartpole,G-2x1024_k16_tau23_s0,2,630.7,5499.9,900.2,5780.4,1
+acrobot,G-2x1024_k16_tau18_s0,3,840.7,5827.6,1223.8,6242.2,1
+arm_task,net_id,kapi,arm_net_ns,arm_karar_sayim_ns,fpga_karar_sayim_ns,fpga_bolu_arm
+cartpole,G-2x32_k16_tau3_s0,63,187.5,457.0,900.2,1.97
+cartpole,G-2x64_k16_tau3_s0,122,301.8,570.5,900.2,1.58
+cartpole,G-2x128_k16_tau2_s0,248,661.2,919.0,900.2,0.98
+cartpole,G-2x512_k16_tau8_s0,996,2953.0,3229.2,900.2,0.28
+acrobot,G-2x48_k16_tau3_s0,92,196.2,594.9,1224.0,2.06
+acrobot,G-2x64_k16_tau2_s0,126,310.3,700.7,1224.0,1.75
+acrobot,G-2x128_k16_tau2_s0,252,768.3,1152.8,1224.0,1.06
+acrobot,G-2x512_k16_tau6_s0,1008,3186.1,3568.9,1224.0,0.34

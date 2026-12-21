@@ -1,0 +1,134 @@
+PENDUBOT SAGLAM basladi 2026-11-26 12:24:43; ayni anda 12 is, yalnizca islemci
+K-lin_b8_m_s4        100 Hz  genel 0.010  nominal H  (3.8 s, toplam 4 s)
+K-lin_b8_m_s0        100 Hz  genel 0.022  nominal H  (3.8 s, toplam 4 s)
+K-lin_b8_m_s1        100 Hz  genel 0.006  nominal H  (3.8 s, toplam 4 s)
+K-16_b8_m_s0         100 Hz  genel 0.102  nominal H  (3.9 s, toplam 4 s)
+K-32_b8_m_s0         100 Hz  genel 0.627  nominal E  (4.1 s, toplam 4 s)
+usta                 100 Hz  genel 0.708  nominal E  (5.8 s, toplam 6 s)
+K-16_b8_m_s3         100 Hz  genel 0.644  nominal E  (6.5 s, toplam 7 s)
+K-16_b8_m_s4         100 Hz  genel 0.614  nominal E  (7.5 s, toplam 7 s)
+K-lin_b8_m_s2        100 Hz  genel 0.005  nominal H  (7.8 s, toplam 8 s)
+K-lin_b8_m_s3        100 Hz  genel 0.045  nominal H  (7.8 s, toplam 8 s)
+K-32_b8_m_s1         100 Hz  genel 0.568  nominal E  (4.1 s, toplam 8 s)
+K-16_b8_m_s1         100 Hz  genel 0.130  nominal E  (8.0 s, toplam 8 s)
+K-16_b8_m_s2         100 Hz  genel 0.148  nominal H  (8.0 s, toplam 8 s)
+K-32_b8_m_s3         100 Hz  genel 0.675  nominal E  (4.1 s, toplam 8 s)
+K-32_b8_m_s2         100 Hz  genel 0.223  nominal H  (4.2 s, toplam 8 s)
+K-64_b8_m_s0         100 Hz  genel 0.633  nominal E  (4.3 s, toplam 8 s)
+K-32_b8_m_s4         100 Hz  genel 0.600  nominal E  (4.5 s, toplam 8 s)
+K-64_b8_m_s1         100 Hz  genel 0.615  nominal H  (5.4 s, toplam 11 s)
+K-16x16_b8_m_s1      100 Hz  genel 0.502  nominal E  (4.3 s, toplam 12 s)
+K-64_b8_m_s2         100 Hz  genel 0.672  nominal E  (6.0 s, toplam 13 s)
+K-32x32_b8_m_s0      100 Hz  genel 0.663  nominal E  (4.6 s, toplam 13 s)
+K-32x32_b8_m_s1      100 Hz  genel 0.682  nominal E  (4.5 s, toplam 13 s)
+K-64_b8_m_s4         100 Hz  genel 0.637  nominal E  (5.4 s, toplam 13 s)
+K-32x32_b8_m_s2      100 Hz  genel 0.641  nominal E  (4.8 s, toplam 13 s)
+K-16x16_b8_m_s4      100 Hz  genel 0.598  nominal E  (5.8 s, toplam 14 s)
+K-64_b8_m_s3         100 Hz  genel 0.640  nominal E  (8.2 s, toplam 16 s)
+K-32x32_b8_m_s3      100 Hz  genel 0.669  nominal E  (4.6 s, toplam 16 s)
+K-16x16_b8_m_s0      100 Hz  genel 0.176  nominal H  (8.3 s, toplam 16 s)
+K-16x16_b8_m_s2      100 Hz  genel 0.541  nominal E  (8.3 s, toplam 16 s)
+K-16x16_b8_m_s3      100 Hz  genel 0.532  nominal E  (8.3 s, toplam 16 s)
+K-32x32_b8_m_s4      100 Hz  genel 0.582  nominal E  (4.5 s, toplam 17 s)
+K-64x64_b8_m_s1      100 Hz  genel 0.677  nominal E  (5.6 s, toplam 18 s)
+K-64x64_b8_m_s2      100 Hz  genel 0.669  nominal E  (5.5 s, toplam 18 s)
+K-16_b0_s0           100 Hz  genel 0.678  nominal E  (5.4 s, toplam 19 s)
+K-64x64_b8_m_s3      100 Hz  genel 0.629  nominal E  (6.2 s, toplam 19 s)
+K-64x64_b8_m_s4      100 Hz  genel 0.686  nominal E  (6.4 s, toplam 20 s)
+K-16_b0_s2           100 Hz  genel 0.691  nominal E  (4.4 s, toplam 20 s)
+K-64x64_b8_m_s0      100 Hz  genel 0.643  nominal E  (8.9 s, toplam 21 s)
+K-64_b0_s1           100 Hz  genel 0.698  nominal E  (4.8 s, toplam 22 s)
+K-64_b0_s3           100 Hz  genel 0.714  nominal E  (4.8 s, toplam 23 s)
+K-16_b0_s1           100 Hz  genel 0.694  nominal E  (7.8 s, toplam 23 s)
+K-64_b0_s2           100 Hz  genel 0.671  nominal E  (5.6 s, toplam 24 s)
+K-64_b0_s4           100 Hz  genel 0.699  nominal E  (4.9 s, toplam 24 s)
+K-16_b0_s3           100 Hz  genel 0.650  nominal E  (8.4 s, toplam 25 s)
+K-32x32_b0_s1        100 Hz  genel 0.612  nominal E  (5.0 s, toplam 25 s)
+K-16_b0_s4           100 Hz  genel 0.677  nominal E  (8.5 s, toplam 25 s)
+K-32x32_b0_s2        100 Hz  genel 0.729  nominal E  (5.6 s, toplam 26 s)
+K-64_b0_s0           100 Hz  genel 0.716  nominal E  (9.5 s, toplam 26 s)
+K-32x32_b0_s4        100 Hz  genel 0.657  nominal E  (5.1 s, toplam 27 s)
+K-32x32_b0_s3        100 Hz  genel 0.579  nominal E  (5.2 s, toplam 27 s)
+K-lin_b8_m_s1        500 Hz  genel 0.070  nominal H  (4.6 s, toplam 28 s)
+K-lin_b8_m_s2        500 Hz  genel 0.028  nominal H  (4.5 s, toplam 29 s)
+K-32x32_b0_s0        100 Hz  genel 0.673  nominal E  (9.6 s, toplam 29 s)
+K-lin_b8_m_s4        500 Hz  genel 0.020  nominal H  (4.9 s, toplam 30 s)
+usta                 500 Hz  genel 0.773  nominal E  (8.1 s, toplam 31 s)
+K-16_b8_m_s3         500 Hz  genel 0.686  nominal E  (4.9 s, toplam 32 s)
+K-lin_b8_m_s0        500 Hz  genel 0.003  nominal H  (8.4 s, toplam 32 s)
+K-16_b8_m_s1         500 Hz  genel 0.077  nominal H  (6.5 s, toplam 32 s)
+K-16_b8_m_s4         500 Hz  genel 0.660  nominal E  (6.1 s, toplam 33 s)
+K-lin_b8_m_s3        500 Hz  genel 0.008  nominal H  (8.7 s, toplam 33 s)
+K-32_b8_m_s0         500 Hz  genel 0.718  nominal E  (5.4 s, toplam 34 s)
+K-32_b8_m_s1         500 Hz  genel 0.689  nominal E  (5.3 s, toplam 34 s)
+K-16_b8_m_s0         500 Hz  genel 0.094  nominal H  (9.7 s, toplam 34 s)
+K-32_b8_m_s3         500 Hz  genel 0.688  nominal E  (5.4 s, toplam 35 s)
+K-16_b8_m_s2         500 Hz  genel 0.454  nominal E  (9.7 s, toplam 35 s)
+K-32_b8_m_s4         500 Hz  genel 0.645  nominal E  (5.4 s, toplam 37 s)
+K-64_b8_m_s0         500 Hz  genel 0.716  nominal E  (6.2 s, toplam 38 s)
+K-64_b8_m_s3         500 Hz  genel 0.680  nominal E  (6.2 s, toplam 39 s)
+K-32_b8_m_s2         500 Hz  genel 0.258  nominal H  (10.4 s, toplam 39 s)
+K-16x16_b8_m_s1      500 Hz  genel 0.528  nominal E  (5.5 s, toplam 39 s)
+K-16x16_b8_m_s0      500 Hz  genel 0.105  nominal H  (5.8 s, toplam 39 s)
+K-16x16_b8_m_s3      500 Hz  genel 0.560  nominal E  (5.4 s, toplam 40 s)
+K-64_b8_m_s2         500 Hz  genel 0.659  nominal E  (9.1 s, toplam 41 s)
+K-64_b8_m_s1         500 Hz  genel 0.724  nominal E  (11.0 s, toplam 43 s)
+K-32x32_b8_m_s0      500 Hz  genel 0.678  nominal E  (7.4 s, toplam 44 s)
+K-32x32_b8_m_s1      500 Hz  genel 0.220  nominal H  (6.8 s, toplam 45 s)
+K-16x16_b8_m_s2      500 Hz  genel 0.554  nominal E  (10.7 s, toplam 45 s)
+K-64_b8_m_s4         500 Hz  genel 0.748  nominal E  (12.0 s, toplam 45 s)
+K-32x32_b8_m_s2      500 Hz  genel 0.715  nominal E  (6.8 s, toplam 46 s)
+K-16x16_b8_m_s4      500 Hz  genel 0.559  nominal E  (10.5 s, toplam 46 s)
+K-32x32_b8_m_s4      500 Hz  genel 0.662  nominal E  (6.7 s, toplam 46 s)
+K-16_b0_s0           500 Hz  genel 0.716  nominal E  (5.5 s, toplam 50 s)
+K-16_b0_s3           500 Hz  genel 0.705  nominal E  (5.4 s, toplam 51 s)
+K-64x64_b8_m_s0      500 Hz  genel 0.720  nominal E  (12.0 s, toplam 51 s)
+K-32x32_b8_m_s3      500 Hz  genel 0.640  nominal E  (13.0 s, toplam 52 s)
+K-64x64_b8_m_s1      500 Hz  genel 0.762  nominal E  (13.6 s, toplam 54 s)
+K-64_b0_s0           500 Hz  genel 0.733  nominal E  (8.0 s, toplam 54 s)
+K-64x64_b8_m_s2      500 Hz  genel 0.727  nominal E  (13.6 s, toplam 55 s)
+K-64x64_b8_m_s4      500 Hz  genel 0.630  nominal E  (11.3 s, toplam 56 s)
+K-16_b0_s1           500 Hz  genel 0.740  nominal E  (10.7 s, toplam 56 s)
+K-16_b0_s2           500 Hz  genel 0.679  nominal E  (10.8 s, toplam 56 s)
+K-16_b0_s4           500 Hz  genel 0.678  nominal E  (10.9 s, toplam 57 s)
+K-64_b0_s1           500 Hz  genel 0.715  nominal E  (8.0 s, toplam 58 s)
+K-64_b0_s3           500 Hz  genel 0.738  nominal E  (8.8 s, toplam 60 s)
+K-64_b0_s2           500 Hz  genel 0.704  nominal E  (9.3 s, toplam 60 s)
+K-64x64_b8_m_s3      500 Hz  genel 0.747  nominal E  (18.0 s, toplam 61 s)
+K-32x32_b0_s0        500 Hz  genel 0.723  nominal E  (8.9 s, toplam 63 s)
+K-32x32_b0_s1        500 Hz  genel 0.636  nominal E  (8.9 s, toplam 63 s)
+K-64_b0_s4           500 Hz  genel 0.546  nominal H  (11.7 s, toplam 64 s)
+K-32x32_b0_s2        500 Hz  genel 0.759  nominal E  (9.2 s, toplam 64 s)
+K-32x32_b0_s3        500 Hz  genel 0.648  nominal E  (8.9 s, toplam 64 s)
+K-32x32_b0_s4        500 Hz  genel 0.727  nominal E  (10.5 s, toplam 66 s)
+Pendubot 6 Nm dayaniklilik (train/pendubot_saglam.py): RealAIGym robustness_v2 olcutleri ve puani
+Her hucre tohum ortalamasi (usta: tek); genel = 6 olcutun ortalamasi; nominal = bozulmasiz x0 = 0 bolumu basarili
+
+Kontrol 100 Hz (egitim ve kart hizi)
+ag             tohum  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+usta               1     1/1      0.695     0.286     1.000     1.000     0.429     0.840   0.708  0.708
+K-lin_b8_m         5     0/5      0.021     0.000     0.000     0.029     0.019     0.036   0.017  0.005
+K-16_b8_m          5     3/5      0.341     0.114     0.410     0.505     0.200     0.396   0.328  0.102
+K-32_b8_m          5     4/5      0.564     0.181     0.867     0.790     0.286     0.544   0.539  0.223
+K-64_b8_m          5     4/5      0.622     0.248     0.990     0.933     0.343     0.700   0.639  0.615
+K-16x16_b8_m       5     4/5      0.437     0.171     0.724     0.686     0.295     0.504   0.470  0.176
+K-32x32_b8_m       5     5/5      0.611     0.305     1.000     0.924     0.381     0.664   0.647  0.582
+K-64x64_b8_m       5     5/5      0.629     0.286     1.000     0.933     0.400     0.716   0.661  0.629
+K-16_b0            5     5/5      0.667     0.267     1.000     0.990     0.400     0.744   0.678  0.650
+K-64_b0            5     5/5      0.677     0.305     1.000     1.000     0.448     0.768   0.700  0.671
+K-32x32_b0         5     5/5      0.674     0.286     1.000     0.990     0.390     0.560   0.650  0.579
+
+Kontrol 500 Hz (paket gibi her benzetim adiminda cagri)
+ag             tohum  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+usta               1     1/1      0.690     0.476     1.000     1.000     0.714     0.760   0.773  0.773
+K-lin_b8_m         5     0/5      0.031     0.000     0.010     0.048     0.010     0.056   0.026  0.003
+K-16_b8_m          5     3/5      0.376     0.200     0.629     0.514     0.257     0.388   0.394  0.077
+K-32_b8_m          5     4/5      0.564     0.286     0.829     0.886     0.457     0.576   0.599  0.258
+K-64_b8_m          5     5/5      0.647     0.371     1.000     0.971     0.552     0.692   0.706  0.659
+K-16x16_b8_m       5     4/5      0.390     0.276     0.743     0.667     0.371     0.320   0.461  0.105
+K-32x32_b8_m       5     4/5      0.476     0.419     0.790     0.752     0.524     0.536   0.583  0.220
+K-64x64_b8_m       5     5/5      0.622     0.438     1.000     0.914     0.610     0.720   0.717  0.630
+K-16_b0            5     5/5      0.672     0.410     1.000     1.000     0.514     0.624   0.703  0.678
+K-64_b0            5     4/5      0.601     0.429     0.990     0.905     0.514     0.684   0.687  0.546
+K-32x32_b0         5     5/5      0.700     0.419     1.000     0.990     0.514     0.568   0.699  0.636
+

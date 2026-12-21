@@ -1,0 +1,61 @@
+{
+  "task": "PendubotT6-v0",
+  "net_id": "H-64_k256t_s0",
+  "commit": "192effb",
+  "args": {
+    "task": "PendubotT6-v0",
+    "hidden": "64",
+    "k": 256,
+    "esik": "t",
+    "seed": 0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.003,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "giris_bit": 1536,
+  "secilen_tur": 4,
+  "test_R": 824.0251866769296,
+  "test_norm": 0.9431,
+  "turlar": [
+    {
+      "tur": 0,
+      "veri": 50000,
+      "kayip": 0.2581,
+      "secim": 343.11170211449377,
+      "secim_norm": 0.3799
+    },
+    {
+      "tur": 1,
+      "veri": 70000,
+      "kayip": 0.3304,
+      "secim": 317.83245308835535,
+      "secim_norm": 0.3503
+    },
+    {
+      "tur": 2,
+      "veri": 90000,
+      "kayip": 0.3653,
+      "secim": 303.671310695299,
+      "secim_norm": 0.3337
+    },
+    {
+      "tur": 3,
+      "veri": 110000,
+      "kayip": 0.4158,
+      "secim": 593.4785313706266,
+      "secim_norm": 0.6731
+    },
+    {
+      "tur": 4,
+      "veri": 130000,
+      "kayip": 0.4871,
+      "secim": 835.2813595415187,
+      "secim_norm": 0.9562
+    }
+  ],
+  "sure_dk": 0.2
+}

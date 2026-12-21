@@ -1,0 +1,37 @@
+cartpole ('temel',) bitti (8 s)
+cartpole ('gurultu', 0.05) bitti (14 s)
+cartpole ('gurultu', 0.1) bitti (21 s)
+cartpole ('gurultu', 0.2) bitti (27 s)
+cartpole ('gurultu', 0.3) bitti (33 s)
+cartpole ('kayma', 'length', 0.5) bitti (38 s)
+cartpole ('kayma', 'length', 2.0) bitti (43 s)
+cartpole ('kayma', 'masspole', 3.0) bitti (50 s)
+cartpole ('kayma', 'force_mag', 0.6) bitti (57 s)
+acrobot ('temel',) bitti (61 s)
+acrobot ('gurultu', 0.05) bitti (66 s)
+acrobot ('gurultu', 0.1) bitti (71 s)
+acrobot ('gurultu', 0.2) bitti (77 s)
+acrobot ('gurultu', 0.3) bitti (84 s)
+acrobot ('kayma', 'LINK_MASS_2', 0.5) bitti (88 s)
+acrobot ('kayma', 'LINK_MASS_2', 1.5) bitti (94 s)
+acrobot ('kayma', 'LINK_LENGTH_1', 0.8) bitti (98 s)
+acrobot ('kayma', 'LINK_LENGTH_1', 1.2) bitti (104 s)
+yazildi: results/h2_dayaniklilik.csv
+
+cartpole: normalize puan, tohum ortalamasi (boyut 0 = usta)
+boyut           temel   gurultu_0.05    gurultu_0.1    gurultu_0.2    gurultu_0.3 kayma_length_0 kayma_length_2 kayma_masspole kayma_force_ma
+0               1.000          1.000          1.000          1.000          0.900          1.000         -0.019          1.000          1.000
+32              0.998          0.997          0.985          0.917          0.786          0.900          0.997          0.999          1.000
+64              0.993          0.996          0.986          0.914          0.744          0.860          0.888          0.994          1.000
+128             0.996          0.994          0.990          0.966          0.827          0.899          0.655          0.995          0.994
+512             0.978          0.962          0.880          0.727          0.524          0.693          0.359          0.981          1.000
+1024            0.993          0.995          0.984          0.929          0.763          0.867          0.770          0.998          1.000
+
+acrobot: normalize puan, tohum ortalamasi (boyut 0 = usta)
+boyut           temel   gurultu_0.05    gurultu_0.1    gurultu_0.2    gurultu_0.3 kayma_LINK_MAS kayma_LINK_MAS kayma_LINK_LEN kayma_LINK_LEN
+0               0.995          0.953          0.945          0.918          0.860          1.014          0.937          0.990          0.941
+48              0.971          0.956          0.945          0.913          0.874          1.006          0.919          0.971          0.917
+64              0.971          0.963          0.951          0.914          0.871          1.017          0.925          0.977          0.926
+128             0.994          0.971          0.945          0.913          0.877          1.021          0.931          0.986          0.942
+512             0.992          0.970          0.948          0.919          0.868          1.022          0.932          0.988          0.938
+1024            0.990          0.974          0.952          0.925          0.878          1.020          0.935          0.963          0.935

@@ -1,0 +1,21 @@
+D6 loopback_test
+global timer was off, enabled it
+CPU=650000000 Hz  3.077 ns/tick  MMU descriptor 0x43C00000=0x43c00c02
+lb_w2 0x10=0x00000000  lb_w3 0x10=0x00000000
+W=2 dogruluk, 10000 tur: geri okuma hatasi=0 erken gecerli=0 cikis hatasi=0 sayac hatasi=0 zaman asimi=0 en cok okuma=1 -> GECTI
+W=3 dogruluk, 10000 tur: geri okuma hatasi=0 erken gecerli=0 cikis hatasi=0 sayac hatasi=0 zaman asimi=0 en cok okuma=1 -> GECTI
+Tek okuma, 100'luk grup ticks: min=5866 med=5868 p99=5873 max=5873 | ns: min=18049.2 med=18055.4 p99=18070.8 max=18070.8
+Bir AXI okumasi = 180.6 ns (grup medyani / 100)
+W=2 tek islem (zamanlayici yuku dahil) ticks: min=205 med=211 p99=223 max=233 | ns: min=630.8 med=649.2 p99=686.2 max=716.9
+W=2 okuma sayisi: en cok=1, 1'den fazla okunan islem=0
+W=2 100'luk grup ticks: min=20239 med=20252 p99=20307 max=20307 | ns: min=62273.8 med=62313.8 p99=62483.1 max=62483.1
+W=2 grup medyani / 100 = 623.1 ns bir islem
+CSV_BASLA W=2  (10000 satir: results/loopback_W2.csv)
+CSV_BITTI W=2
+W=3 tek islem (zamanlayici yuku dahil) ticks: min=272 med=276 p99=293 max=299 | ns: min=836.9 med=849.2 p99=901.5 max=920.0
+W=3 okuma sayisi: en cok=1, 1'den fazla okunan islem=0
+W=3 100'luk grup ticks: min=27138 med=27150 p99=27178 max=27178 | ns: min=83501.5 med=83538.5 p99=83624.6 max=83624.6
+W=3 grup medyani / 100 = 835.4 ns bir islem
+CSV_BASLA W=3  (10000 satir: results/loopback_W3.csv)
+CSV_BITTI W=3
+D6 BITTI

@@ -1,0 +1,44 @@
+Pendubot gurbuz egitim ozeti (train/pendubot_gurbuz_ozet.py)
+egitim: nominal = PendubotT6-v0, bozulmali = PendubotT6R-v0 (train/pendubot_dr.py); usta tek, ogrenciler tohum ortalamasi
+gurbuz usta bozulmali ortamda R 575.4 (rastgele 15.8); nominal usta nominal ortamda R 872.7 (rastgele 18.7)
+
+1. Test puani, 100 test tohumu (normalize; nominal ortam nominal ustaya, bozulmali ortam gurbuz ustaya gore)
+ag             egitim      nominal ortam  0.90 gecen  bozulmali ortam
+usta           nominal             1.000        1/1             0.776
+usta           bozulmali           1.020        1/1             1.000
+K-64_b8_m      nominal             0.975        5/5             0.687
+K-64_b8_m      bozulmali           0.900        2/5             0.925
+K-32x32_b8_m   nominal             0.978        5/5             0.719
+K-32x32_b8_m   bozulmali           0.959        5/5             0.983
+K-64x64_b8_m   nominal             0.987        5/5             0.744
+K-64x64_b8_m   bozulmali           0.992        5/5             0.975
+K-64_b0        nominal             0.998        5/5             0.714
+K-64_b0        bozulmali           1.011        5/5             1.003
+
+2. Yarisma dayaniklilik puani, 100 Hz (tohum ortalamasi)
+ag             egitim         model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel
+usta           nominal        0.695     0.286     1.000     1.000     0.429     0.840   0.708
+usta           bozulmali      0.676     0.476     1.000     1.000     0.619     0.780   0.759
+K-64_b8_m      nominal        0.622     0.248     0.990     0.933     0.343     0.700   0.639
+K-64_b8_m      bozulmali      0.365     0.295     0.581     0.524     0.514     0.516   0.466
+K-32x32_b8_m   nominal        0.611     0.305     1.000     0.924     0.381     0.664   0.647
+K-32x32_b8_m   bozulmali      0.509     0.429     0.848     0.648     0.495     0.632   0.593
+K-64x64_b8_m   nominal        0.629     0.286     1.000     0.933     0.400     0.716   0.661
+K-64x64_b8_m   bozulmali      0.590     0.486     0.981     0.876     0.533     0.680   0.691
+K-64_b0        nominal        0.677     0.305     1.000     1.000     0.448     0.768   0.700
+K-64_b0        bozulmali      0.646     0.419     1.000     0.981     0.600     0.768   0.736
+
+2. Yarisma dayaniklilik puani, 500 Hz (tohum ortalamasi)
+ag             egitim         model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel
+usta           nominal        0.690     0.476     1.000     1.000     0.714     0.760   0.773
+usta           bozulmali      0.214     0.571     0.571     0.429     0.619     0.300   0.451
+K-64_b8_m      nominal        0.647     0.371     1.000     0.971     0.552     0.692   0.706
+K-64_b8_m      bozulmali      0.065     0.086     0.019     0.048     0.533     0.092   0.140
+K-32x32_b8_m   nominal        0.476     0.419     0.790     0.752     0.524     0.536   0.583
+K-32x32_b8_m   bozulmali      0.149     0.362     0.095     0.210     0.619     0.184   0.270
+K-64x64_b8_m   nominal        0.622     0.438     1.000     0.914     0.610     0.720   0.717
+K-64x64_b8_m   bozulmali      0.202     0.448     0.190     0.295     0.533     0.204   0.312
+K-64_b0        nominal        0.601     0.429     0.990     0.905     0.514     0.684   0.687
+K-64_b0        bozulmali      0.110     0.457     0.057     0.095     0.571     0.056   0.224
+
+Lider tablosu (robustness_v2, genel): AR-EAPO .913, EvolSAC .786, History SAC .770, TVLQR .767, iLQR MPC .674, MC-PILCO .614, iLQR Riccati .255

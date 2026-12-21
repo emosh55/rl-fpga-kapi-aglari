@@ -1,0 +1,11 @@
+{
+  "task": "CartPole-v1",
+  "seed": 0,
+  "commit": "b1aa9ab",
+  "R_usta": 500.0,
+  "R_usta_std": 0.0,
+  "R_rastgele": 21.76,
+  "R_rastgele_std": 12.055803581677996,
+  "test_seeds": "20000-20099",
+  "sure_dk": 0.4
+}

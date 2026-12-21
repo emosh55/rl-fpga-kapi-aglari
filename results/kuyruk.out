@@ -1,0 +1,168 @@
+### 1. tau=1 kenar denemesi
+secilen tau: acrobot 2x64 -> 2
+secilen tau: acrobot 2x128 -> 2
+secilen tau: cartpole 2x128 -> 2
+gorev     boyut  tau  secim(s0-2)  tohum  test ort   std    min   0.90'i gecen  secildi
+Acrobot   2x64      1   0.9689      3    0.9695  0.0085  0.9604   3/3
+Acrobot   2x64      2   0.9764      5    0.9777  0.0061  0.9691   5/5  <==
+Acrobot   2x64      3   0.9700      3    0.9824  0.0007  0.9817   3/3
+Acrobot   2x64      5   0.9693      5    0.9735  0.0077  0.9654   5/5
+Acrobot   2x128     1   0.9856      3    0.9782  0.0057  0.9727   3/3
+Acrobot   2x128     2   0.9988      5    0.9932  0.0068  0.9829   5/5  <==
+Acrobot   2x128     3   0.9919      3    0.9846  0.0040  0.9809   3/3
+Acrobot   2x128     4   0.9824      3    0.9875  0.0028  0.9854   3/3
+Acrobot   2x128     5   0.9875      3    0.9898  0.0068  0.9823   3/3
+Acrobot   2x128     7   0.9650      5    0.9620  0.0081  0.9514   5/5
+Acrobot   2x128     8   0.9651      1    0.9504  0.0000  0.9504   1/1
+CartPole  2x128     1   0.9819      3    0.9688  0.0376  0.9271   3/3
+CartPole  2x128     2   0.9963      5    0.9978  0.0030  0.9945   5/5  <==
+CartPole  2x128     3   0.9107      3    0.9220  0.0177  0.9016   3/3
+CartPole  2x128     4   0.9716      3    0.9855  0.0145  0.9711   3/3
+CartPole  2x128     6   0.9935      3    0.9925  0.0031  0.9889   3/3
+CartPole  2x128     8   0.9750      5    0.9656  0.0154  0.9503   5/5
+SONUC: 9 ag, GECTI
+SONUC: GECTI
+2f0fac2 tau=1 kenar denemesi: CartPole 2x128, Acrobot 2x64 ve 2x128 (secim kumesiyle)
+### 1b. DAgger ogrenme orani denemesi (CartPole, lr 0.001)
+CartPole DAgger: secim kumesi normu, tur basina tohum 0-2 ortalamasi (tur 0 = davranis klonlama)
+ag      tau  lr      tur0    tur1    tur2    tur3    tur4    DAgger-BC(son)  en iyi-BC  secilen turlar  test ort
+2x32    t3   0.01   0.369  0.999  0.354  0.508  0.433   +0.064          +0.630     [1, 1, 1]       0.9996
+2x32    t3   0.001  0.435  0.897  0.624  0.484  0.539   +0.104          +0.462     [1, 1, 1]       0.8973
+2x128   t2   0.01   0.996  0.849  0.650  0.706  0.674   -0.323          -0.122     [0, 0, 0]       0.9982
+2x128   t2   0.001  0.997  0.676  0.735  0.729  0.151   -0.846          -0.103     [0, 0, 0]       0.9949
+SONUC: 6 ag, GECTI
+SONUC: GECTI
+8ba4fe5 DAgger ogrenme orani denemesi: CartPole 2x32/2x128 lr 0.001, tur basina secim puani
+### 2. LunarLander 3x128 t6 ve 2x192 t8: ogrenme orani ve adim cesitleri
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 0 --lr 0.005 ===
+  "net_id": "G-3x128_k16_tau6_s0_lr0.005",
+  "test_norm": 0.8981,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 1 --lr 0.005 ===
+  "net_id": "G-3x128_k16_tau6_s1_lr0.005",
+  "test_norm": 0.9167,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 2 --lr 0.005 ===
+  "net_id": "G-3x128_k16_tau6_s2_lr0.005",
+  "test_norm": 0.9305,
+  "sure_dk": 0.6
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 3 --lr 0.005 ===
+  "net_id": "G-3x128_k16_tau6_s3_lr0.005",
+  "test_norm": 0.878,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 4 --lr 0.005 ===
+  "net_id": "G-3x128_k16_tau6_s4_lr0.005",
+  "test_norm": 0.848,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 0 --lr 0.02 ===
+  "net_id": "G-3x128_k16_tau6_s0_lr0.02",
+  "test_norm": 0.8178,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 1 --lr 0.02 ===
+  "net_id": "G-3x128_k16_tau6_s1_lr0.02",
+  "test_norm": 0.8733,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 2 --lr 0.02 ===
+  "net_id": "G-3x128_k16_tau6_s2_lr0.02",
+  "test_norm": 0.8918,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 3 --lr 0.02 ===
+  "net_id": "G-3x128_k16_tau6_s3_lr0.02",
+  "test_norm": 0.8816,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 4 --lr 0.02 ===
+  "net_id": "G-3x128_k16_tau6_s4_lr0.02",
+  "test_norm": 0.8568,
+  "sure_dk": 0.6
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 0 --steps 20000 ===
+  "net_id": "G-3x128_k16_tau6_s0_st20000",
+  "test_norm": 0.9126,
+  "sure_dk": 1.6
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 1 --steps 20000 ===
+  "net_id": "G-3x128_k16_tau6_s1_st20000",
+  "test_norm": 0.8915,
+  "sure_dk": 1.7
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 2 --steps 20000 ===
+  "net_id": "G-3x128_k16_tau6_s2_st20000",
+  "test_norm": 0.8551,
+  "sure_dk": 1.6
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 3 --steps 20000 ===
+  "net_id": "G-3x128_k16_tau6_s3_st20000",
+  "test_norm": 0.826,
+  "sure_dk": 1.6
+=== LunarLander-v3 --layers 3 --width 128 --tau 6 --seed 4 --steps 20000 ===
+  "net_id": "G-3x128_k16_tau6_s4_st20000",
+  "test_norm": 0.9474,
+  "sure_dk": 1.6
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 0 --lr 0.005 ===
+  "net_id": "G-2x192_k16_tau8_s0_lr0.005",
+  "test_norm": 0.9148,
+  "sure_dk": 0.4
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 1 --lr 0.005 ===
+  "net_id": "G-2x192_k16_tau8_s1_lr0.005",
+  "test_norm": 0.8949,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 2 --lr 0.005 ===
+  "net_id": "G-2x192_k16_tau8_s2_lr0.005",
+  "test_norm": 0.9007,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 3 --lr 0.005 ===
+  "net_id": "G-2x192_k16_tau8_s3_lr0.005",
+  "test_norm": 0.9571,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 4 --lr 0.005 ===
+  "net_id": "G-2x192_k16_tau8_s4_lr0.005",
+  "test_norm": 0.9417,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 0 --lr 0.02 ===
+  "net_id": "G-2x192_k16_tau8_s0_lr0.02",
+  "test_norm": 0.8971,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 1 --lr 0.02 ===
+  "net_id": "G-2x192_k16_tau8_s1_lr0.02",
+  "test_norm": 0.9322,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 2 --lr 0.02 ===
+  "net_id": "G-2x192_k16_tau8_s2_lr0.02",
+  "test_norm": 0.9047,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 3 --lr 0.02 ===
+  "net_id": "G-2x192_k16_tau8_s3_lr0.02",
+  "test_norm": 0.934,
+  "sure_dk": 0.5
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 4 --lr 0.02 ===
+  "net_id": "G-2x192_k16_tau8_s4_lr0.02",
+  "test_norm": 0.9325,
+  "sure_dk": 0.4
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 0 --steps 20000 ===
+  "net_id": "G-2x192_k16_tau8_s0_st20000",
+  "test_norm": 0.9354,
+  "sure_dk": 1.4
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 1 --steps 20000 ===
+  "net_id": "G-2x192_k16_tau8_s1_st20000",
+  "test_norm": 0.9382,
+  "sure_dk": 1.4
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 2 --steps 20000 ===
+  "net_id": "G-2x192_k16_tau8_s2_st20000",
+  "test_norm": 0.9477,
+  "sure_dk": 1.5
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 3 --steps 20000 ===
+  "net_id": "G-2x192_k16_tau8_s3_st20000",
+  "test_norm": 0.9128,
+  "sure_dk": 1.4
+=== LunarLander-v3 --layers 2 --width 192 --tau 8 --seed 4 --steps 20000 ===
+  "net_id": "G-2x192_k16_tau8_s4_st20000",
+  "test_norm": 0.9166,
+  "sure_dk": 1.5
+ag      tau  cesit       secim(5)    test ort  min     gecen  kapi
+3x128  t6   varsayilan  0.9220      0.9044   0.8325  4/5     370  <== secildi
+3x128  t6   lr0.005     0.8981      0.8943   0.8480  2/5     368
+3x128  t6   lr0.02      0.8939      0.8643   0.8178  0/5     376
+3x128  t6   st20000     0.9022      0.8865   0.8260  2/5     369
+2x192  t8   varsayilan  0.9410      0.9289   0.8949  4/5     380
+2x192  t8   lr0.005     0.9421      0.9218   0.8949  4/5     379  <== secildi
+2x192  t8   lr0.02      0.9410      0.9201   0.8971  4/5     382
+2x192  t8   st20000     0.9420      0.9301   0.9128  5/5     381
+2x256  t8   varsayilan  0.9091      0.9340   0.9153  5/5     504  <== secildi
+SONUC: 30 ag, GECTI
+SONUC: GECTI

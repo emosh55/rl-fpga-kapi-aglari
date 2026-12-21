@@ -1,0 +1,1076 @@
+<meta charset="utf-8">
+<title>Politikadan Devreye</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Yerlesim: tek kolon, bolumler yukaridan asagi (hat -> canli benzetim -> karar yolu -> kesisim -> sonuc -> pendubot -> yol).
+   ARM her yerde mavi, FPGA bakir turuncusu; gorevlerin kendi renkleri yalnizca kesisim grafiginde. */
+:root {
+  --bg: #eef1f5; --panel: #ffffff; --ink: #14202b; --muted: #5a6876; --line: #d4dbe3; --soft: #e6ebf1;
+  --arm: #2a6fd6; --fpga: #d4602a; --ok: #2e8a57; --bad: #b8432f; --on: #d99a12; --mlp: #8a4fc4;
+  --cp: #1f8a7e; --ac: #7656c7; --ll: #9c6f12; --pb: #c03f78;
+  --f-head: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-text: "Inter", "Segoe UI", system-ui, sans-serif;
+  --f-data: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f151b; --panel: #161f28; --ink: #e5ecf2; --muted: #98a6b3; --line: #2b3742; --soft: #1f2a35;
+    --arm: #64a3ee; --fpga: #f0814d; --ok: #55c088; --bad: #e8735e; --on: #f5c450; --mlp: #b994f0;
+    --cp: #4cbcae; --ac: #a68ef2; --ll: #dcae4c; --pb: #e874a8;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f151b; --panel: #161f28; --ink: #e5ecf2; --muted: #98a6b3; --line: #2b3742; --soft: #1f2a35;
+  --arm: #64a3ee; --fpga: #f0814d; --ok: #55c088; --bad: #e8735e; --on: #f5c450; --mlp: #b994f0;
+  --cp: #4cbcae; --ac: #a68ef2; --ll: #dcae4c; --pb: #e874a8;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--f-text); font-size: 15px; line-height: 1.55; margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 56px;
+}
+.wrap { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px; }
+h1, h2, h3 { font-family: var(--f-head); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(32px, 6vw, 48px); font-weight: 700; line-height: 1.05; }
+h2 { font-size: 24px; font-weight: 700; }
+h3 { font-size: 16px; font-weight: 700; }
+p { margin: 0; max-width: 70ch; }
+.muted { color: var(--muted); }
+.num { font-family: var(--f-data); font-variant-numeric: tabular-nums; }
+.eyebrow { font-family: var(--f-data); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+section { display: flex; flex-direction: column; gap: 16px; }
+.sec-head { display: flex; flex-direction: column; gap: 6px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; min-width: 0; }
+.arm { color: var(--arm); } .fpga { color: var(--fpga); }
+button, select {
+  font: 500 14px var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line);
+  border-radius: 7px; padding: 7px 12px; cursor: pointer;
+}
+button:hover, select:hover { border-color: var(--muted); }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--arm); outline-offset: 2px; }
+button.ana { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; flex-wrap: wrap; }
+.seg button { border: 0; border-radius: 0; background: transparent; padding: 7px 12px; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--panel); }
+
+/* baslik */
+header { display: flex; flex-direction: column; gap: 14px; }
+.lede { font-size: 17px; max-width: 64ch; }
+.tez { border-left: 3px solid var(--fpga); padding: 4px 0 4px 14px; max-width: 70ch; }
+
+/* hat */
+.hat { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; position: relative; }
+.adim { display: flex; flex-direction: column; gap: 8px; }
+.adim .no { font-family: var(--f-data); font-size: 12px; color: var(--muted); }
+.adim h3 { font-size: 18px; }
+.adim ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.kart-sema { display: flex; flex-direction: column; gap: 6px; font-size: 13px; }
+.kart-sema div { border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; }
+.kart-sema .bus { border-style: dashed; text-align: center; color: var(--muted); font-family: var(--f-data); font-size: 12px; }
+@media (max-width: 860px) { .hat { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .hat { grid-template-columns: minmax(0, 1fr); } }
+
+/* canli */
+.sekmeler { display: flex; gap: 4px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.sekmeler button { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: transparent; padding: 8px 12px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+.sekmeler button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.canli { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 860px) { .canli { grid-template-columns: minmax(0, 1fr); } }
+.sahne { display: flex; flex-direction: column; gap: 10px; }
+.sahne canvas, .agview canvas { width: 100%; display: block; border-radius: 8px; background: var(--soft); }
+.sahne canvas { aspect-ratio: 4 / 3; }
+.agview canvas { aspect-ratio: 5 / 4; }
+.kontrol { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.durum { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); }
+.durum b { color: var(--ink); font-weight: 600; }
+.rozet { display: inline-block; font: 600 12px var(--f-text); padding: 2px 9px; border-radius: 99px; border: 1px solid var(--line); }
+.rozet.ok { color: var(--ok); border-color: var(--ok); } .rozet.bad { color: var(--bad); border-color: var(--bad); }
+.agview { display: flex; flex-direction: column; gap: 10px; }
+.secim { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.sure { display: flex; flex-direction: column; gap: 6px; }
+.sure .sat { display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 6.5em; gap: 8px; align-items: center; font-size: 13px; }
+.sure .bar { height: 10px; border-radius: 3px; background: var(--soft); overflow: hidden; }
+.sure .bar i { display: block; height: 100%; border-radius: 3px; }
+.sure .v { text-align: right; }
+.not { font-size: 13px; color: var(--muted); }
+label.kay { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; }
+input[type="range"] { accent-color: var(--fpga); }
+.ll { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.ll div { display: flex; flex-direction: column; gap: 2px; }
+.ll .b { font-family: var(--f-data); font-size: 22px; }
+@media (max-width: 600px) { .ll { grid-template-columns: minmax(0, 1fr); } }
+
+/* karar yolu */
+.yol { display: flex; flex-direction: column; gap: 14px; }
+.serit { display: grid; grid-template-columns: 84px minmax(0, 1fr) 96px; gap: 10px; align-items: center; }
+.serit .ad { font-weight: 600; font-size: 14px; }
+.serit .iz { position: relative; height: 34px; background: var(--soft); border-radius: 6px; overflow: hidden; }
+.parca { position: absolute; top: 0; bottom: 0; display: flex; align-items: center; padding: 0 6px; font-size: 11px; white-space: nowrap; overflow: hidden; border-right: 1px solid var(--panel); }
+.parca span { position: relative; z-index: 1; }
+.parca .dol { position: absolute; inset: 0; transform-origin: left; transform: scaleX(1); }
+.serit .top { text-align: right; font-family: var(--f-data); font-size: 14px; }
+.eksen { position: relative; height: 18px; margin-left: 94px; margin-right: 106px; font-family: var(--f-data); font-size: 11px; color: var(--muted); }
+.eksen span { position: absolute; transform: translateX(-50%); }
+.imlec { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); left: 0; display: none; }
+.sonuc-yol { font-size: 15px; min-height: 1.5em; }
+@media (max-width: 560px) { .serit { grid-template-columns: minmax(0, 1fr); gap: 4px; } .serit .top { text-align: left; } .eksen { margin: 0; } }
+
+/* cirak */
+.lejant .el { width: 9px; height: 9px; transform: rotate(45deg); }
+.lejant .fk { width: 0; height: 12px; border-left: 1.5px dashed var(--fpga); margin: 0 9px; }
+.cir-ozet { font-size: 15px; max-width: 68ch; }
+.kartkutu { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+.kartkutu table { min-width: 0; font-size: 13px; }
+.kartkutu th, .kartkutu td { padding: 6px 8px; }
+details.tum summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+details.tum[open] summary { margin-bottom: 8px; }
+details.tum table { font-size: 13px; }
+details.tum th, details.tum td { padding: 6px 8px; }
+.karne { display: flex; flex-direction: column; gap: 4px; font-size: 13px; padding-bottom: 6px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+.karne div { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 8px; }
+.karne .k { color: var(--muted); }
+/* kesisim */
+.grafik { width: 100%; overflow-x: auto; }
+.grafik svg { width: 100%; height: auto; display: block; }
+.lejant { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 12px; color: var(--muted); }
+.lejant span { display: inline-flex; align-items: center; gap: 6px; }
+.lejant i { display: inline-block; flex: none; }
+.lejant .cz { width: 20px; height: 2px; }
+.lejant .kc { width: 0; height: 12px; border-left: 1.5px dashed var(--muted); margin: 0 9px; }
+.lejant .es { width: 20px; height: 0; border-top: 1.5px dashed var(--ok); }
+.lejant .nk { width: 9px; height: 9px; border-radius: 50%; }
+.lejant .hn { width: 8px; height: 8px; border-radius: 50%; border: 1.6px solid var(--muted); }
+.lejant .ks { width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid var(--ink); }
+.lejant .kr { width: 9px; height: 9px; }
+.okuma { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; font-size: 13px; }
+.okuma div { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; }
+@media (max-width: 600px) { .okuma { grid-template-columns: minmax(0, 1fr); } }
+
+/* tablo */
+.tablo { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+@media (max-width: 640px) {
+  thead { display: none; }
+  table, tbody, tr, td { display: block; }
+  tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  td { border: 0; padding: 3px 0; display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 8px; }
+  td::before { content: attr(data-l); font: 600 11px var(--f-data); letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  td .alt { grid-column: 2; }
+  td:first-child { display: block; font-size: 15px; }
+  td:first-child::before { content: none; }
+}
+th, td { text-align: left; padding: 10px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 600 12px var(--f-data); letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+td .alt { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+td.kaz { font-weight: 600; }
+
+/* zaman cizelgesi */
+ol.zc { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+ol.zc li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 14px; padding: 10px 0; border-top: 1px solid var(--line); }
+ol.zc li:first-child { border-top: 0; }
+ol.zc .t { font-family: var(--f-data); font-size: 13px; color: var(--muted); padding-top: 1px; }
+footer { font-size: 13px; color: var(--muted); display: flex; flex-direction: column; gap: 6px; }
+a { color: var(--arm); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">FPGA-RL · Arty Z7-10 (Zynq-7010) · 19 Ekim – 3 Aralık 2026</span>
+    <h1>Politikadan Devreye</h1>
+    <p class="lede">Pekiştirmeli öğrenmeyle eğitilen kontrol politikalarını küçük ağlara damıttık ve aynı kartta iki yoldan koşturduk: ARM işlemcide ve FPGA'da. Aşağıdaki benzetimlerde ağlar tarayıcıda koşuyor ve karttaki C koduyla bit bit aynı kararı veriyor. Süreler kartta ölçüldü.</p>
+    <p class="tez"><b>Ana bulgu.</b> FPGA'nın kazanıp kazanmadığını üç şey belirliyor: görevin ihtiyaç duyduğu en küçük ağ, her kararda ARM ile FPGA arasındaki gidiş-dönüş (0,63–1,05 µs) ve nicemlemenin bedeli. Küçük ağın yettiği görevlerde ARM önde. Pendubot'ta FPGA aynı 8 bit ağın NEON'undan 1,73 kat hızlı, ama ARM'da float koşan daha küçük bir ağ (16 nöron) da yetiyor ve FPGA'yla başa baş. Swing-up'ta ARM 2,02 kat önde.</p>
+  </header>
+
+  <section aria-labelledby="h-hat">
+    <div class="sec-head">
+      <h2 id="h-hat">Hat: ustadan karta</h2>
+      <p class="muted">Her görev bu dört adımdan geçti. Üretilen her kod altın vektörlerle bit bit denetlendi.</p>
+    </div>
+    <div class="hat">
+      <div class="panel adim">
+        <span class="no">1 · Usta</span>
+        <h3>PPO ile eğitilen sinir ağı</h3>
+        <p class="not">Büyük, kayan noktalı ağ. GPU makinesinde eğitildi.</p>
+        <ul class="num" style="font-size:13px">
+          <li>CartPole 500</li><li>Acrobot −69,6</li><li>LunarLander 259</li><li>Pendubot (6 Nm) 873</li>
+        </ul>
+      </div>
+      <div class="panel adim">
+        <span class="no">2 · Öğrenci</span>
+        <h3>DAgger ile damıtılan küçük ağ</h3>
+        <ul>
+          <li><b>Kapı ağı.</b> Gözlem termometre bitlerine çevrilir, iki girişli mantık kapıları karar verir.</li>
+          <li><b>Tamsayı MLP.</b> 8 ya da 4 bit ağırlık, sabit noktalı aritmetik.</li>
+          <li><b>Doğrusal.</b> Tek katman, birkaç çarpma.</li>
+        </ul>
+      </div>
+      <div class="panel adim">
+        <span class="no">3 · Kod</span>
+        <h3>Ağdan devreye</h3>
+        <ul>
+          <li>ARM için C, NEON için vektör C</li>
+          <li>Kapı ağları için VHDL IP</li>
+          <li>Pendubot MLP'si için elle tasarlanmış Verilog çekirdek (66–68 DSP)</li>
+        </ul>
+        <p class="not">hls4ml denendi, Pendubot ağı karta sığmadı.</p>
+      </div>
+      <div class="panel adim">
+        <span class="no">4 · Kart</span>
+        <h3>İki yol, tek yonga</h3>
+        <div class="kart-sema">
+          <div><b class="arm">ARM Cortex-A9</b> · 650 MHz<br><span class="muted">skaler ya da NEON</span></div>
+          <div class="bus">AXI-Lite · kelime başına ~212 ns yazma, ~181 ns okuma</div>
+          <div><b class="fpga">FPGA (PL)</b> · 100 MHz<br><span class="muted">17.600 LUT · 80 DSP</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-canli">
+    <div class="sec-head">
+      <h2 id="h-canli">Canlı: dört görev</h2>
+      <p class="muted">Ağı değiştir, it, kontrol hızını değiştir. Sağdaki pencere ağın o anki kararını içeriden gösteriyor.</p>
+    </div>
+    <div class="sekmeler" role="tablist">
+      <button role="tab" id="t-cp" aria-selected="true" data-g="cp">CartPole</button>
+      <button role="tab" id="t-ac" aria-selected="false" data-g="ac">Acrobot</button>
+      <button role="tab" id="t-pb" aria-selected="false" data-g="pb">Pendubot</button>
+      <button role="tab" id="t-ll" aria-selected="false" data-g="ll">LunarLander</button>
+    </div>
+    <div class="canli" id="canli">
+      <div class="panel sahne">
+        <p id="gtanim" class="not"></p>
+        <canvas id="sahne" width="640" height="480" aria-label="Görev benzetimi"></canvas>
+        <div class="durum" id="durum"></div>
+        <div class="kontrol" id="kontrol"></div>
+      </div>
+      <div class="panel agview">
+        <div class="secim"><span class="eyebrow">Öğrenci</span><span class="seg" id="agsec"></span></div>
+        <canvas id="agc" width="640" height="512" aria-label="Ağın içi"></canvas>
+        <p class="not" id="agnot"></p>
+        <div class="karne" id="karne"></div>
+        <div class="sure" id="sure"></div>
+      </div>
+    </div>
+    <div class="panel" id="llpanel" hidden>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <p>LunarLander'ın fiziği (Box2D) tarayıcıya taşınmadı, bu yüzden canlı benzetim yok. Kart ölçümleri:</p>
+        <div class="ll">
+          <div><span class="eyebrow">Kapı ağı 2x256 · 503 kapı</span><span class="b"><span class="fpga">1.562</span> / <span class="arm">2.050</span> ns</span><span class="not">FPGA / ARM. Kapı ağlarında FPGA'nın öne geçtiği ilk görev.</span></div>
+          <div><span class="eyebrow">4 bit doğrusal · 32 çarpma</span><span class="b arm">894 ns</span><span class="not">ARM. Ustayla aynı puan (1,004).</span></div>
+          <div><span class="eyebrow">Float doğrusal · NEON</span><span class="b arm">533 ns</span><span class="not">ARM. Bu görevin en hızlı yeterli politikası.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-cirak">
+    <div class="sec-head">
+      <h2 id="h-cirak">Çırak ustaya ne kadar yaklaştı</h2>
+      <p class="muted">Her nokta bir çırak (öğrenci) türü. Yükseklik test puanı: usta 1, rastgele politika 0; 100 test bölümü, nokta tohumların ortalaması, çubuk en kötü ve en iyi tohum. Yatay konum aynı ağın kartta ARM'da ölçülen karar süresi (gözlemden eyleme, logaritmik eksen).</p>
+    </div>
+    <div class="panel" style="display:flex;flex-direction:column;gap:14px">
+      <span class="seg" id="cirsec" role="group" aria-label="Görev"></span>
+      <div class="lejant" aria-hidden="true">
+        <span><i class="nk" style="background:var(--on)"></i>kapı ağı</span>
+        <span><i class="kr" style="background:var(--ink)"></i>doğrusal</span>
+        <span><i class="el" style="background:var(--mlp)"></i>küçük MLP</span>
+        <span><i class="cz" style="background:var(--ink)"></i>usta</span>
+        <span><i class="es"></i>eşik 0,90</span>
+        <span><i class="fk"></i>FPGA veri yolu tabanı</span>
+      </div>
+      <div class="grafik" id="cirgrafik"></div>
+      <p class="cir-ozet" id="cirozet"></p>
+      <div id="cirkart"></div>
+      <details class="tum">
+        <summary>Bütün sayılar</summary>
+        <div class="tablo" id="cirtablo"></div>
+      </details>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-yol">
+    <div class="sec-head">
+      <h2 id="h-yol">Bir karar, iki yol</h2>
+      <p class="muted">Gözlem gelir, eylem çıkar. ARM'da ağ işlemcide koşar; FPGA'da önce veri yolundan geçmesi gerekir. Animasyon bir mikrosaniyeyi bir saniyeye uzatıyor.</p>
+    </div>
+    <div class="panel yol">
+      <div class="kontrol">
+        <span class="seg" id="yolsec"></span>
+        <button class="ana" id="yoloynat">Oynat</button>
+      </div>
+      <div class="serit"><span class="ad arm" id="yol-arm-ad">ARM</span><div class="iz" id="iz-arm"><div class="imlec" id="im-arm"></div></div><span class="top" id="top-arm"></span></div>
+      <div class="serit"><span class="ad fpga">FPGA</span><div class="iz" id="iz-fpga"><div class="imlec" id="im-fpga"></div></div><span class="top" id="top-fpga"></span></div>
+      <div class="eksen" id="yoleksen"></div>
+      <p class="sonuc-yol" id="yolsonuc"></p>
+      <p class="not" id="yolnot"></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-kes">
+    <div class="sec-head">
+      <h2 id="h-kes">Kesişim: ağ büyüdükçe</h2>
+      <p class="muted">ARM'da kapı ağının süresi kapı sayısıyla doğrusal büyüyor (kapı başına ~2,7–3,2 ns). FPGA'da ağ tek çevrimde değil ama sabit sürede biter; süreyi veri yolu belirler. Noktalar kartta ölçüldü, çizgiler FPGA'nın ölçülen gidiş-dönüşü.</p>
+    </div>
+    <div class="panel" style="display:flex;flex-direction:column;gap:14px">
+      <div class="lejant" aria-hidden="true">
+        <span><i class="cz" style="background:var(--cp)"></i>FPGA, CartPole (2 kelime) 631 ns</span>
+        <span><i class="cz" style="background:var(--ac)"></i>FPGA, Acrobot (3 kelime) 841 ns</span>
+        <span><i class="cz" style="background:var(--ll)"></i>FPGA, LunarLander (4 kelime) 1.051 ns</span>
+        <span><i class="nk" style="background:var(--muted)"></i>ARM, eğitilmiş ağ</span>
+        <span><i class="hn"></i>ARM, rastgele ağ</span>
+        <span><i class="ks"></i>kesişim</span>
+        <span><i class="kc"></i>yeten en küçük ağ</span>
+      </div>
+      <div class="grafik" id="kesgrafik"></div>
+      <label class="kay" for="kapikay">Ağ boyu: <b class="num" id="kapideger">300</b> kapı <input type="range" id="kapikay" min="20" max="2100" step="10" value="300" style="flex:1;min-width:120px"></label>
+      <div class="okuma" id="kesokuma"></div>
+      <p class="not">Termometre kodlaması iki yolda da ARM'da ve aynı süreyi alıyor, bu grafiğe katılmadı. Kesikli dikey çizgiler her görevin 5 tohumda 0,90 eşiğini geçen en küçük kapı ağı.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-sonuc">
+    <div class="sec-head">
+      <h2 id="h-sonuc">Hangi yol kazanıyor</h2>
+      <p class="muted">Her görevde yeten en küçük öğrenci, karttaki gözlemden eyleme süresi.</p>
+    </div>
+    <div class="panel tablo">
+      <table>
+        <thead><tr><th>Görev</th><th>Yeten en küçük öğrenci</th><th class="arm">ARM</th><th class="fpga">FPGA</th><th>Sonuç</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Görev"><b>CartPole</b></td><td data-l="Öğrenci">4 bit doğrusal, 8 çarpma<span class="alt">kapı ağı 2x32: 63 kapı</span></td><td data-l="ARM" class="num">331 ns<span class="alt">float 124 · kapı 457</span></td><td data-l="FPGA" class="num">≥ 631 ns<span class="alt">gidiş-dönüş · kapı 900</span></td><td data-l="Sonuç" class="kaz arm">ARM<span class="alt">FPGA'nın veri yolu tek başına daha uzun</span></td></tr>
+          <tr><td data-l="Görev"><b>Acrobot</b></td><td data-l="Öğrenci">4 bit doğrusal, 18 çarpma<span class="alt">kapı ağı 2x48: 92 kapı</span></td><td data-l="ARM" class="num">647 ns<span class="alt">float 458 · kapı 595</span></td><td data-l="FPGA" class="num">≥ 841 ns<span class="alt">gidiş-dönüş · kapı 1.224</span></td><td data-l="Sonuç" class="kaz arm">ARM</td></tr>
+          <tr><td data-l="Görev"><b>LunarLander</b></td><td data-l="Öğrenci">4 bit doğrusal, 32 çarpma<span class="alt">kapı ağı 2x256: 503 kapı</span></td><td data-l="ARM" class="num">894 ns<span class="alt">NEON float 533 · kapı 2.050</span></td><td data-l="FPGA" class="num">≥ 1.051 ns<span class="alt">gidiş-dönüş · kapı 1.562</span></td><td data-l="Sonuç" class="kaz arm">ARM<span class="alt">kapı ağları arasında FPGA önde</span></td></tr>
+          <tr><td data-l="Görev"><b>Pendubot</b></td><td data-l="Öğrenci">float MLP 16, 240 çarpma<span class="alt">8 bit ağda en küçüğü 64 (960 çarpma); doğrusal ve kapı ağları yetmedi</span></td><td data-l="ARM" class="num">1.350 ns<span class="alt">NEON float 16 · 8 bit 64: 2.136</span></td><td data-l="FPGA" class="num">1.441 ns<span class="alt">elle yazılmış çekirdek, 8 bit 64</span></td><td data-l="Sonuç" class="kaz">başa baş<span class="alt">aynı 8 bit ağa karşı FPGA 1,46× · gürbüz hedefte ARM 1,69×</span></td></tr>
+          <tr><td data-l="Görev"><b>Swing-up</b></td><td data-l="Öğrenci">float MLP 8, 56 çarpma<span class="alt">8 bit ağda en küçüğü 16 (112 çarpma)</span></td><td data-l="ARM" class="num">575 ns<span class="alt">NEON float 8</span></td><td data-l="FPGA" class="num">1.163 ns<span class="alt">elle yazılmış çekirdek, 8 bit 16</span></td><td data-l="Sonuç" class="kaz arm">ARM 2,02×</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-pb">
+    <div class="sec-head">
+      <h2 id="h-pb">Pendubot: süre ve gürbüzlük</h2>
+      <p class="muted">Yarışmanın dayanıklılık testi: model hatası, gürültü, gecikme ve itmelerle 722 bölüm. Puan kaotik olduğu için her ağ 8 kez, fizik 10⁻¹² oranında oynatılarak ölçüldü; nokta 5 tohumun ortalaması, çubuk en kötü ve en iyi tohum.</p>
+    </div>
+    <div class="panel" style="display:flex;flex-direction:column;gap:12px">
+      <div class="lejant" aria-hidden="true">
+        <span><i class="nk" style="background:var(--arm)"></i>ARM NEON: 5 tohum ortalaması, çubuk en kötü ve en iyi tohum</span>
+        <span><i class="kr" style="background:var(--fpga)"></i>aynı ağ FPGA'da</span>
+        <span><i class="es"></i>eşik 0,652</span>
+      </div>
+      <div class="grafik" id="gurgrafik"></div>
+      <p class="not">Eşik 0,652: gürbüz ustanın 0,10 altı. 8 bit ağlardan yalnızca 64x32 ve 64x64 geçiyor; 64x32 FPGA'da 2,28 µs'de karar veriyor. Gürbüz eğitilmemiş float 16 da geçiyor (0,681, 5 tohumun 5'i) ve ARM NEON'da 1,35 µs'de karar veriyor: bu hedefte ARM 1,69 kat önde. 500 Hz'de çalıştırmak gerekirse ölçüme 8 ms gecikme eklemek 500 Hz'de yeniden eğitmekten iyi (64x32: 0,710'a karşı 0,548).</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-zc">
+    <div class="sec-head"><h2 id="h-zc">Yol</h2></div>
+    <div class="panel">
+      <ol class="zc">
+        <li><span class="t">19 Eki</span><span>Konu: RL politikalarını mantık kapısı ağlarına damıtıp Zynq FPGA'da koşturmak. Literatür taraması (79 çalışma): karar başına ARM–FPGA iletişim süresini ölçen yok.</span></li>
+        <li><span class="t">22 Eki</span><span>1. hafta pilotu: ustalar CartPole 500, Acrobot −69,6; 2x128 kapı ağı iki görevde de normalize 0,95.</span></li>
+        <li><span class="t">16 Kas</span><span>Kartta ilk programlar. AXI-Lite loopback 0 hata; karar başına iletişim 623 ns (2 kelime) ve 835 ns (3 kelime).</span></li>
+        <li><span class="t">19–20 Kas</span><span>Kapı ağları ARM'da C olarak; boyut taraması ve kesişim. Kapı ağı IP'leri kartta (M2, M3) 0 hata. Klasik öğrenciler: 4 bit doğrusal politika üç görevde de yetiyor.</span></li>
+        <li><span class="t">23–24 Kas</span><span>Kartta HIL döngüsü, NEON, hls4ml. Kart üstü döngü: fizik ve ağ FPGA'da, adım 372 ns.</span></li>
+        <li><span class="t">25–27 Kas</span><span>Zor görev Pendubot: doğrusal ve kapı ağları yetmiyor, 8 bit MLP yetiyor. Gürbüz eğitim. hls4ml sığmayınca Verilog çekirdeği elle yazıldı.</span></li>
+        <li><span class="t">29 Kas</span><span>Pendubot çekirdekleri kartta: FPGA aynı ağın NEON'undan 1,46× (64) ve 1,73× (64x32) hızlı.</span></li>
+        <li><span class="t">30 Kas</span><span>500 Hz eğitimi kapandı (8 ms gecikme daha iyi). Demo kart kaydı: <a href="../pendubot/index.html">İki Pendubot</a>.</span></li>
+        <li><span class="t">2 Ara</span><span>Dış değerlendirmenin istediği ölçümler kartta: Pendubot'ta float 16 NEON 1,35 µs, FPGA 1,44 µs (başa baş); swing-up'ta ARM 2,02× önde. FPGA'nın üstünlüğünü nicemlemenin getirdiği fazla çarpma siliyor.</span></li>
+        <li><span class="t">3 Ara</span><span>DAgger kontrolü: aynı sayıda güncellemeyle düz taklit (BC) 5 tohumun 0'ında yetti, DAgger 5'inde.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <span>Kaynak: emosh55/fpga-rl. Tarayıcıdaki 6 ağ, 2.000'er gözlemde Python referansıyla aynı eylemi veriyor (gen/check_proje_motor.py). Fizik tarayıcının matematik kütüphanesiyle hesaplanıyor; sin ve cos'un son bitindeki farklar kaotik bölümlerde yolu değiştirebilir.</span>
+  </footer>
+</div>
+
+<script src="motor.js"></script>
+<script>
+(function () {
+  "use strict";
+  var M = window.Motor, V = null;
+  function $(id) { return document.getElementById(id); }
+  function renk(ad) { return getComputedStyle(document.documentElement).getPropertyValue("--" + ad).trim(); }
+  function fmt(x, d) { return x.toLocaleString("tr-TR", { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); }
+  function hazirla(cv) {
+    var dpr = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
+    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+    var c = cv.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0); return { c: c, w: w, h: h };
+  }
+  var AZALT = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ================= gorevler ================= */
+  var GOREV = {
+    cp: {
+      tanim: "Arabayı sağa ya da sola iterek direği dik tutmak. 50 Hz, en çok 500 adım. Usta 500 / 500.",
+      aglar: [["cp_kapi", "Kapı ağı 2x32 · 63 kapı"], ["cp_lin", "4 bit doğrusal · 8 çarpma"]],
+      giris: ["x", "ẋ", "θ", "θ̇"], eylem: ["sola", "sağa"]
+    },
+    ac: {
+      tanim: "Yalnız dirsekteki motorla (−1, 0, +1 Nm) iki kollu sarkacı çizginin üstüne savurmak. 5 Hz; ne kadar az adım, o kadar iyi. Usta −69,6.",
+      aglar: [["ac_kapi", "Kapı ağı 2x48 · 92 kapı"], ["ac_lin", "4 bit doğrusal · 18 çarpma"]],
+      giris: ["cos θ₁", "sin θ₁", "cos θ₂", "sin θ₂", "θ̇₁", "θ̇₂"], eylem: ["−1 Nm", "0", "+1 Nm"]
+    },
+    pb: {
+      tanim: "Yalnız omuzdaki motorla (±6 Nm, 9 düzey) aşağıdan kaldırıp tepede tutmak. Yarışma benzetimi: fizik 500 Hz, karar 100 Hz. Başarı: 10. saniyede iki kol tepede ve yavaş.",
+      aglar: [["pb_64", "8 bit MLP 64 · 960 çarpma"], ["pb_6432", "8 bit MLP 64x32 · 2.720 çarpma"]],
+      giris: ["cos q₁", "sin q₁", "cos q₂", "sin q₂", "q̇₁", "q̇₂"], eylem: ["−6", "−4,5", "−3", "−1,5", "0", "1,5", "3", "4,5", "6"]
+    }
+  };
+  var AGNOT = {
+    cp_kapi: "64 termometre biti (4 gözlem × 16 eşik) → 32 kapı → 32 kapı → 2 grup. Her grubun 1'leri sayılır, büyük olan kazanır. Yanan noktalar 1.",
+    cp_lin: "4 gözlem 8 bitlik sabit noktaya çevrilir, 4 bitlik ağırlıklarla çarpılır. Çizgi kalınlığı ağırlığın büyüklüğü, rengi işareti.",
+    ac_kapi: "96 termometre biti (6 gözlem × 16 eşik) → 48 kapı → 48 kapı → 3 grup.",
+    ac_lin: "6 gözlem, 3 eylem, 18 çarpma. Kart üzerinde 647 ns.",
+    pb_64: "6 gözlem → 64 nöron (ReLU) → 9 tork düzeyi. Ağırlıklar ve ara değerler 8 bit.",
+    pb_6432: "6 gözlem → 64 → 32 nöron → 9 tork düzeyi. Gürbüzlük eşiğini geçen en küçük 8 bit ağ."
+  };
+
+  var aktif = "cp", secili = { cp: "cp_kapi", ac: "ac_kapi", pb: "pb_6432" }, S = {}, sonKarar = null;
+
+  function sureCiz() {
+    karneCiz();
+    var ad = secili[aktif], s = V.sure[ad], sat = [];
+    if (ad === "cp_lin" || ad === "ac_lin") {
+      sat = [["ARM, 4 bit", s.arm, "arm"], ["ARM, float", s.arm_float, "arm"]];
+    } else if (ad.indexOf("pb") === 0) {
+      sat = [["FPGA çekirdeği", s.fpga, "fpga"], ["ARM NEON", s.neon, "arm"], ["ARM skaler", s.skaler, "muted"]];
+    } else {
+      sat = [["ARM", s.arm, "arm"], ["FPGA", s.fpga, "fpga"]];
+    }
+    var en = Math.max.apply(null, sat.map(function (r) { return r[1]; }));
+    $("sure").innerHTML = '<span class="eyebrow">Bu karar kartta (gözlemden eyleme)</span>' + sat.map(function (r) {
+      return '<div class="sat"><span>' + r[0] + '</span><span class="bar"><i style="width:' + (100 * r[1] / en) + '%;background:var(--' + r[2] + ')"></i></span><span class="v num">' + fmt(r[1]) + ' ns</span></div>';
+    }).join("") + (ad === "cp_lin" || ad === "ac_lin" ? '<span class="not">FPGA yolu yok: veri yolunun gidiş-dönüşü tek başına ' + (ad === "cp_lin" ? "631" : "841") + ' ns.</span>' : "");
+  }
+
+  /* ---------- canli karne ---------- */
+  var KARNE = {};
+  var CIRAK_AD = { cp_kapi: ["cartpole", "kapı 2x32"], cp_lin: ["cartpole", "doğrusal 4 bit"], ac_kapi: ["acrobot", "kapı 2x48"], ac_lin: ["acrobot", "doğrusal 4 bit"] };
+  var PB_KART = { pb_64: ["64_b8_m", "100/100", "100/100"], pb_6432: ["64x32_b8_m", "99/100", "100/100"] };  // docs/pb_gurbuz_arm_sonuc.md
+  function karneAnahtar() { return aktif === "pb" ? secili.pb + "|" + S.pb.hiz + "|" + Math.round(S.pb.kutle * 100) : secili[aktif]; }
+  function kaydet(v) { var k = karneAnahtar(); (KARNE[k] = KARNE[k] || []).push(v); karneCiz(); }
+  function karneSatir(a, b) { return '<div><span class="k">' + a + '</span><span>' + b + '</span></div>'; }
+  function karneCiz() {
+    var ad = secili[aktif], L = KARNE[karneAnahtar()] || [], h = '<span class="eyebrow">Karne</span>';
+    if (!V.cirak) return;
+    if (CIRAK_AD[ad]) {
+      var g = CIRAK_AD[ad][0], C = V.cirak[g], o = C.ogrenci.filter(function (x) { return x.ad === CIRAK_AD[ad][1]; })[0];
+      h += karneSatir("Test, 100 bölüm", "puan " + fmt(ort(o.puan), 3) + " (" + o.puan.length + " tohum) · ödül " + fmt(o.R0, 1) + ", usta " + fmt(C.usta, 1));
+      var kr = C.kart ? C.kart.filter(function (x) { return x.ad === o.ad; })[0] : null;
+      h += kr ? karneSatir("Kartta, 100 bölüm", "ödül " + fmt(kr.kart, 2) + " (Python " + fmt(kr.py, 2) + "), karar ARM'da")
+              : karneSatir("Kartta", "test gözlemlerinde Python'la aynı eylem (0 hata)");
+      h += karneSatir("Bu sayfada", L.length ? L.length + " bölüm, ortalama ödül " + fmt(ort(L), g === "cartpole" ? 0 : 1) + (g === "cartpole" ? " (itmeler dahil)" : "") : "ilk bölüm sürüyor");
+    } else {
+      var P = PB_KART[ad], gu = V.gurbuzluk.filter(function (x) { return x.ag === P[0]; })[0];
+      h += karneSatir("Gürbüzlük puanı", fmt(gu.puan, 3) + " (usta 0,752, eşik 0,652)");
+      h += karneSatir("Kartta, 100 bölüm", "bozulmasız ortamda " + P[1] + " başarılı (Python " + P[2] + ")");
+      var ok = L.filter(function (v) { return v; }).length;
+      h += karneSatir("Bu sayfada", L.length ? ok + "/" + L.length + " başarılı, bu hız ve kütleyle (itmeler dahil)" : "ilk bölüm sürüyor");
+    }
+    $("karne").innerHTML = h;
+  }
+
+  function agSecimCiz() {
+    var g = GOREV[aktif];
+    $("agsec").innerHTML = g.aglar.map(function (a) {
+      return '<button type="button" data-ag="' + a[0] + '" aria-pressed="' + (secili[aktif] === a[0]) + '">' + a[1] + '</button>';
+    }).join("");
+    Array.prototype.forEach.call($("agsec").querySelectorAll("button"), function (b) {
+      b.addEventListener("click", function () { secili[aktif] = b.dataset.ag; agSecimCiz(); sureCiz(); $("agnot").textContent = AGNOT[secili[aktif]]; if (aktif === "pb") S.pb.bastan(); });
+    });
+    $("agnot").textContent = AGNOT[secili[aktif]];
+  }
+
+  /* ---------- CartPole ---------- */
+  function rastgele(a) { return (Math.random() * 2 - 1) * a; }
+  S.cp = {
+    bastan: function () { this.s = [rastgele(0.05), rastgele(0.05), rastgele(0.05), rastgele(0.05)]; this.n = 0; this.biriken = 0; this.bekle = 0; this.itme = 0; this.itmeN = 0; this.sonuc = null; this.karar(); },
+    karar: function () { sonKarar = M.ileri(V.ag[secili.cp], M.cpGozlem(this.s)); },
+    ilerle: function (dt) {
+      if (this.bekle > 0) { this.bekle -= dt; if (this.bekle <= 0) this.bastan(); return; }
+      this.biriken += dt;
+      while (this.biriken >= M.CP.tau) {
+        this.biriken -= M.CP.tau;
+        this.karar();
+        var it = this.itmeN > 0 ? this.itme : 0; if (this.itmeN > 0) this.itmeN--;
+        var r = M.cpAdim(this.s, sonKarar.eylem, it); this.s = r.s; this.n++;
+        if (r.bitti || this.n >= 500) { this.sonuc = r.bitti ? "düştü" : "tamam"; this.bekle = 1.6; kaydet(this.n); break; }
+      }
+    },
+    it: function (yon) { this.itme = 18 * yon; this.itmeN = 6; },
+    kontrol: function () {
+      return '<button type="button" id="k-sol">← İt</button><button type="button" id="k-sag">İt →</button><button type="button" id="k-bas">Baştan</button>';
+    },
+    bagla: function () { var t = this; $("k-sol").onclick = function () { t.it(-1); }; $("k-sag").onclick = function () { t.it(1); }; $("k-bas").onclick = function () { t.bastan(); }; },
+    durum: function () {
+      var r = this.sonuc === "tamam" ? '<span class="rozet ok">500 adım ayakta</span>' : this.sonuc === "düştü" ? '<span class="rozet bad">' + this.n + '. adımda düştü</span>' : "";
+      return '<span>Adım <b class="num">' + this.n + '</b> / 500</span><span>Eylem <b>' + GOREV.cp.eylem[sonKarar.eylem] + '</b></span>' + r;
+    },
+    ciz: function (cv) {
+      var o = hazirla(cv), c = o.c, w = o.w, h = o.h, s = this.s;
+      var olc = w / 6.0, yer = h * 0.72, x0 = w / 2 + s[0] * olc;
+      c.clearRect(0, 0, w, h);
+      c.strokeStyle = renk("line"); c.lineWidth = 2; c.beginPath(); c.moveTo(w / 2 - 2.4 * olc, yer); c.lineTo(w / 2 + 2.4 * olc, yer); c.stroke();
+      c.fillStyle = renk("muted");
+      [-2.4, 2.4].forEach(function (k) { c.fillRect(w / 2 + k * olc - 1, yer - 10, 2, 20); });
+      var aw = 0.5 * olc, ah = 0.3 * olc;
+      c.fillStyle = renk("ink"); c.fillRect(x0 - aw / 2, yer - ah / 2, aw, ah);
+      var L = 2 * 0.5 * olc * 1.6;
+      c.strokeStyle = renk("fpga"); c.lineWidth = 7; c.lineCap = "round";
+      c.beginPath(); c.moveTo(x0, yer - ah / 2); c.lineTo(x0 + L * Math.sin(s[2]), yer - ah / 2 - L * Math.cos(s[2])); c.stroke();
+      c.fillStyle = renk("panel"); c.beginPath(); c.arc(x0, yer - ah / 2, 4, 0, 7); c.fill();
+      if (this.itmeN > 0) {
+        c.fillStyle = renk("bad"); c.font = "600 14px " + getComputedStyle(document.body).fontFamily;
+        var yon = this.itme > 0 ? 1 : -1; c.textAlign = "center";
+        c.fillText(yon > 0 ? "itme →" : "← itme", x0 - yon * aw * 1.4, yer - ah * 1.6);
+      }
+      // eylem oku
+      var a = sonKarar.eylem === 1 ? 1 : -1;
+      c.strokeStyle = renk("arm"); c.lineWidth = 3; c.beginPath(); c.moveTo(x0, yer + ah); c.lineTo(x0 + a * aw * 0.8, yer + ah); c.stroke();
+      c.beginPath(); c.moveTo(x0 + a * aw * 0.8, yer + ah); c.lineTo(x0 + a * aw * 0.8 - a * 7, yer + ah - 5); c.lineTo(x0 + a * aw * 0.8 - a * 7, yer + ah + 5); c.closePath(); c.fillStyle = renk("arm"); c.fill();
+    }
+  };
+
+  /* ---------- Acrobot ---------- */
+  S.ac = {
+    bastan: function () { this.s = [rastgele(0.1), rastgele(0.1), rastgele(0.1), rastgele(0.1)]; this.onceki = this.s.slice(); this.n = 0; this.biriken = 0; this.bekle = 0; this.sonuc = null; this.karar(); },
+    karar: function () { sonKarar = M.ileri(V.ag[secili.ac], M.acGozlem(this.s)); },
+    ilerle: function (dt) {
+      if (this.bekle > 0) { this.bekle -= dt; if (this.bekle <= 0) this.bastan(); return; }
+      var adimSure = 0.1;  // 2 kat hizli (gercekte 0.2 s)
+      this.biriken += dt;
+      while (this.biriken >= adimSure) {
+        this.biriken -= adimSure;
+        this.onceki = this.s.slice();
+        var r = M.acAdim(this.s, sonKarar.eylem); this.s = r.s; this.n++;
+        if (r.bitti || this.n >= 500) { this.sonuc = r.bitti ? "hedef" : "süre"; this.bekle = 1.8; this.biriken = 0; kaydet(r.bitti ? -(this.n - 1) : -500); break; }
+        this.karar();
+      }
+    },
+    kontrol: function () { return '<button type="button" id="k-bas">Baştan</button><span class="not">2 kat hızlı oynatılıyor.</span>'; },
+    bagla: function () { var t = this; $("k-bas").onclick = function () { t.bastan(); }; },
+    durum: function () {
+      var r = this.sonuc === "hedef" ? '<span class="rozet ok">' + this.n + ' adımda hedefte (ödül −' + (this.n - 1) + ')</span>' : this.sonuc === "süre" ? '<span class="rozet bad">500 adımda ulaşamadı</span>' : "";
+      return '<span>Adım <b class="num">' + this.n + '</b></span><span>Dirsek torku <b>' + GOREV.ac.eylem[sonKarar.eylem] + '</b></span>' + r;
+    },
+    ciz: function (cv) {
+      var o = hazirla(cv), c = o.c, w = o.w, h = o.h;
+      var k = this.bekle > 0 ? 1 : Math.min(1, this.biriken / 0.1);
+      function ara(a, b) { var d = b - a; if (d > Math.PI) d -= 2 * Math.PI; if (d < -Math.PI) d += 2 * Math.PI; return a + d * k; }
+      var t1 = ara(this.onceki[0], this.s[0]), t2 = ara(this.onceki[1], this.s[1]);
+      var olc = Math.min(w, h) / 4.6, px = w / 2, py = h * 0.47;
+      c.clearRect(0, 0, w, h);
+      c.setLineDash([6, 6]); c.strokeStyle = renk("ok"); c.lineWidth = 1.5;
+      c.beginPath(); c.moveTo(w * 0.1, py - olc); c.lineTo(w * 0.9, py - olc); c.stroke(); c.setLineDash([]);
+      c.fillStyle = renk("ok"); c.font = "12px " + getComputedStyle(document.body).fontFamily; c.textAlign = "left"; c.fillText("hedef çizgisi", w * 0.1, py - olc - 8);
+      var x1 = px + olc * Math.sin(t1), y1 = py + olc * Math.cos(t1);
+      var x2 = x1 + olc * Math.sin(t1 + t2), y2 = y1 + olc * Math.cos(t1 + t2);
+      c.lineCap = "round";
+      c.strokeStyle = renk("ink"); c.lineWidth = 8; c.beginPath(); c.moveTo(px, py); c.lineTo(x1, y1); c.stroke();
+      c.strokeStyle = renk("fpga"); c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke();
+      c.fillStyle = renk("ink"); c.beginPath(); c.arc(px, py, 7, 0, 7); c.fill();
+      c.fillStyle = renk("panel"); c.beginPath(); c.arc(px, py, 3, 0, 7); c.fill();
+      c.fillStyle = renk("arm"); c.beginPath(); c.arc(x1, y1, 6, 0, 7); c.fill();
+    }
+  };
+
+  /* ---------- Pendubot ---------- */
+  var PBHIZ = { "100": [5, 0], "500": [1, 0], "500+8": [1, 4] };
+  S.pb = {
+    hiz: "100", kutle: 1.0,
+    par: function () { var p = {}; for (var k in V.pb_par) p[k] = V.pb_par[k]; p.m2 = V.pb_par.m2 * this.kutle; return p; },
+    bastan: function () {
+      var h = PBHIZ[this.hiz]; this.d = new M.PbDongu(V.ag[secili.pb], this.par(), h[0], h[1]);
+      this.t = 0; this.biriken = 0; this.bekle = 0; this.sonuc = null; this.itmeler = []; this.iz = [];
+      this.d.adim(0); sonKarar = this.d.son;
+    },
+    ilerle: function (dt) {
+      if (this.bekle > 0) { this.bekle -= dt; if (this.bekle <= 0) this.bastan(); return; }
+      this.biriken += Math.min(dt, 0.05);
+      var n = Math.floor(this.biriken / M.PB.dt); this.biriken -= n * M.PB.dt;
+      for (var i = 0; i < n; i++) {
+        var t = this.t, it = 0;
+        for (var j = 0; j < this.itmeler.length; j++) { var p = this.itmeler[j], e = t - p.tp; it += p.A * Math.exp(-(e * e) / (2 * 0.05 * 0.05)); }
+        this.d.adim(it); this.t += M.PB.dt;
+        if (this.sonuc === null && this.t >= 10.0 - 1e-9) { this.sonuc = M.pbBasari(this.d.x) ? "ok" : "bad"; kaydet(this.sonuc === "ok"); }
+        if (this.t >= 12.0) { this.bekle = 1.5; break; }
+      }
+      sonKarar = this.d.son;
+      var x = this.d.x, l1 = V.pb_par.l1, l2 = V.pb_par.l2;
+      this.iz.push([l1 * Math.sin(x[0]) + l2 * Math.sin(x[0] + x[1]), -l1 * Math.cos(x[0]) - l2 * Math.cos(x[0] + x[1])]);
+      if (this.iz.length > 90) this.iz.shift();
+    },
+    it: function (yon) { this.itmeler.push({ tp: this.t + 0.15, A: 3.0 * yon }); },
+    kontrol: function () {
+      return '<span class="seg" id="k-hiz"><button type="button" data-h="100">100 Hz</button><button type="button" data-h="500">500 Hz</button><button type="button" data-h="500+8">500 Hz + 8 ms</button></span>' +
+        '<button type="button" id="k-sol">↺ İt</button><button type="button" id="k-sag">İt ↻</button><button type="button" id="k-bas">Baştan</button>' +
+        '<label class="kay" for="k-kut">2. kolun kütlesi <input type="range" id="k-kut" min="0.75" max="1.25" step="0.05" value="' + this.kutle + '"> <b class="num" id="k-kutd">' + fmt(this.kutle * 100) + '%</b></label>';
+    },
+    bagla: function () {
+      var t = this;
+      Array.prototype.forEach.call($("k-hiz").querySelectorAll("button"), function (b) {
+        b.setAttribute("aria-pressed", b.dataset.h === t.hiz);
+        b.onclick = function () { t.hiz = b.dataset.h; t.bagla(); t.bastan(); karneCiz(); };
+      });
+      $("k-sol").onclick = function () { t.it(1); }; $("k-sag").onclick = function () { t.it(-1); }; $("k-bas").onclick = function () { t.bastan(); };
+      $("k-kut").oninput = function () { t.kutle = parseFloat(this.value); $("k-kutd").textContent = fmt(t.kutle * 100) + "%"; t.d.p = t.par(); karneCiz(); };
+    },
+    durum: function () {
+      var u = M.PB.tmax * (sonKarar.eylem - 4) / 4.0;
+      var r = this.sonuc === "ok" ? '<span class="rozet ok">10. saniye: başarılı</span>' : this.sonuc === "bad" ? '<span class="rozet bad">10. saniye: başarısız</span>' : "";
+      return '<span>t = <b class="num">' + fmt(this.t, 2) + '</b> s</span><span>Omuz torku <b class="num">' + fmt(u, 1) + ' Nm</b></span>' + r;
+    },
+    ciz: function (cv) {
+      var o = hazirla(cv), c = o.c, w = o.w, h = o.h, x = this.d.x, l1 = V.pb_par.l1, l2 = V.pb_par.l2;
+      var olc = Math.min(w, h) / 1.25, px = w / 2, py = h * 0.5;
+      c.clearRect(0, 0, w, h);
+      c.strokeStyle = renk("line"); c.setLineDash([4, 6]); c.lineWidth = 1;
+      c.beginPath(); c.arc(px, py, (l1 + l2) * olc, 0, 7); c.stroke(); c.setLineDash([]);
+      // iz
+      c.strokeStyle = renk("pb"); c.globalAlpha = 0.35; c.lineWidth = 2; c.beginPath();
+      this.iz.forEach(function (p, i) { var X = px + p[0] * olc, Y = py - p[1] * olc; if (i) c.lineTo(X, Y); else c.moveTo(X, Y); });
+      c.stroke(); c.globalAlpha = 1;
+      var x1 = px + l1 * Math.sin(x[0]) * olc, y1 = py + l1 * Math.cos(x[0]) * olc;
+      var x2 = x1 + l2 * Math.sin(x[0] + x[1]) * olc, y2 = y1 + l2 * Math.cos(x[0] + x[1]) * olc;
+      c.lineCap = "round";
+      c.strokeStyle = renk("ink"); c.lineWidth = 9; c.beginPath(); c.moveTo(px, py); c.lineTo(x1, y1); c.stroke();
+      c.strokeStyle = renk("fpga"); c.lineWidth = 7; c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke();
+      c.fillStyle = renk("arm"); c.beginPath(); c.arc(px, py, 7, 0, 7); c.fill();
+      c.fillStyle = renk("panel"); c.beginPath(); c.arc(x1, y1, 4, 0, 7); c.fill();
+      // tork gostergesi
+      var u = M.PB.tmax * (sonKarar.eylem - 4) / 4.0;
+      c.strokeStyle = renk("arm"); c.lineWidth = 4; c.beginPath();
+      if (Math.abs(u) > 0) { var a0 = -Math.PI / 2, a1 = a0 - (u / 6) * 1.6; c.arc(px, py, 22, Math.min(a0, a1), Math.max(a0, a1)); }
+      c.stroke();
+      var tf = this.itmeler.filter(function (p) { return Math.abs(this.t - p.tp) < 0.15; }, this);
+      if (tf.length) { c.fillStyle = renk("bad"); c.font = "600 14px " + getComputedStyle(document.body).fontFamily; c.textAlign = "center"; c.fillText("itme", px, py + 44); }
+      c.fillStyle = renk("muted"); c.font = "12px " + getComputedStyle(document.body).fontFamily; c.textAlign = "left";
+      c.fillText(this.hiz === "100" ? "karar 100 Hz" : this.hiz === "500" ? "karar 500 Hz" : "karar 500 Hz, ölçüm 8 ms geriden", 10, 18);
+    }
+  };
+
+  /* ---------- agin ici ---------- */
+  function agCiz() {
+    var cv = $("agc"), o = hazirla(cv), c = o.c, w = o.w, h = o.h, ag = V.ag[secili[aktif]], g = GOREV[aktif], k = sonKarar;
+    c.clearRect(0, 0, w, h);
+    if (!k) return;
+    var on = renk("on"), off = renk("line"), ink = renk("ink"), mut = renk("muted"), font = getComputedStyle(document.body).fontFamily;
+    c.font = "11px " + font;
+    if (ag.tur === "kapi") {
+      var D = ag.D, K = ag.K, top = 14, alt = h - 14, giris = [];
+      var gap = 6, birim = (alt - top - gap * (D - 1)) / (D * K);
+      for (var d = 0; d < D; d++) for (var j = 0; j < K; j++) giris.push(top + d * (K * birim + gap) + (j + 0.5) * birim);
+      var bx = w - 86, x0 = Math.max(60, w * 0.2), x2 = bx - 26, xs = [x0, (x0 + x2) / 2, x2], X = [];
+      var konum = [giris.map(function (y) { return [xs[0], y]; })];
+      ag.katman.forEach(function (L, li) {
+        var n = L.length, adim = (alt - top) / n;
+        konum.push(L.map(function (_, i) { return [xs[li + 1], top + (i + 0.5) * adim]; }));
+      });
+      // baglantilar
+      for (var li = 0; li < ag.katman.length; li++) {
+        var L = ag.katman[li], kaynak = konum[li], hedef = konum[li + 1], akt = k.akt[li + 1];
+        for (var i = 0; i < L.length; i++) {
+          for (var e = 1; e <= 2; e++) {
+            var s = kaynak[L[i][e]], yanik = k.akt[li][L[i][e]];
+            c.strokeStyle = yanik ? on : off; c.globalAlpha = yanik ? 0.55 : 0.35; c.lineWidth = 1;
+            c.beginPath(); c.moveTo(s[0], s[1]); c.lineTo(hedef[i][0], hedef[i][1]); c.stroke();
+          }
+        }
+      }
+      c.globalAlpha = 1;
+      konum.forEach(function (kat, li) {
+        var r = li === 0 ? Math.max(1.6, Math.min(3, birim * 0.42)) : Math.max(2.2, Math.min(4.5, (alt - top) / kat.length * 0.38));
+        kat.forEach(function (p, i) { c.fillStyle = k.akt[li][i] ? on : off; c.beginPath(); c.arc(p[0], p[1], r, 0, 7); c.fill(); });
+      });
+      c.fillStyle = mut; c.textAlign = "right";
+      for (d = 0; d < D; d++) c.fillText(g.giris[d], xs[0] - 8, top + d * (K * birim + gap) + K * birim / 2 + 4);
+      c.textAlign = "center"; c.fillText("termometre", xs[0], h - 2); c.fillText("kapılar 1", xs[1], h - 2); c.fillText("kapılar 2", xs[2], h - 2);
+      // gruplar
+      var son = konum[konum.length - 1], gx = xs[2] + 14, bw = Math.min(w * 0.16, w - bx - 8);
+      for (var a = 0; a < ag.eylem; a++) {
+        var y0 = son[a * ag.grup][1] - 3, y1 = son[(a + 1) * ag.grup - 1][1] + 3, ym = (y0 + y1) / 2;
+        c.strokeStyle = mut; c.lineWidth = 1; c.beginPath(); c.moveTo(gx - 4, y0); c.lineTo(gx, y0); c.lineTo(gx, y1); c.lineTo(gx - 4, y1); c.stroke();
+        c.fillStyle = renk("soft"); c.fillRect(bx, ym - 7, bw, 14);
+        c.fillStyle = a === k.eylem ? renk("arm") : mut; c.fillRect(bx, ym - 7, bw * k.puan[a] / ag.grup, 14);
+        c.fillStyle = a === k.eylem ? ink : mut; c.textAlign = "left"; c.font = (a === k.eylem ? "600 " : "") + "12px " + font;
+        c.fillText(g.eylem[a] + "  " + k.puan[a] + "/" + ag.grup, bx, ym - 11);
+        c.font = "11px " + font;
+      }
+    } else if (ag.katman.length === 1) {
+      // dogrusal
+      var n = ag.katman[0].W.length, m = ag.katman[0].W[0].length, xi = Math.max(128, w * 0.22), xo = w * 0.68, top2 = 30, alt2 = h - 30;
+      var gy = function (i, N) { return top2 + (i + 0.5) * (alt2 - top2) / N; };
+      var wmax = 1; ag.katman[0].W.forEach(function (r) { r.forEach(function (v) { wmax = Math.max(wmax, Math.abs(v)); }); });
+      for (var oi = 0; oi < n; oi++) for (var ii = 0; ii < m; ii++) {
+        var wv = ag.katman[0].W[oi][ii]; if (!wv) continue;
+        c.strokeStyle = wv > 0 ? renk("arm") : renk("fpga"); c.globalAlpha = 0.25 + 0.6 * Math.abs(wv) / wmax; c.lineWidth = 0.5 + 4 * Math.abs(wv) / wmax;
+        c.beginPath(); c.moveTo(xi, gy(ii, m)); c.lineTo(xo, gy(oi, n)); c.stroke();
+      }
+      c.globalAlpha = 1;
+      var q = k.akt[0];
+      for (ii = 0; ii < m; ii++) {
+        var y = gy(ii, m), v = q[ii] / 128;
+        c.fillStyle = renk("soft"); c.fillRect(xi - 70, y - 6, 60, 12);
+        c.fillStyle = mut; c.fillRect(v >= 0 ? xi - 40 : xi - 40 + 30 * v, y - 6, 30 * Math.abs(v), 12);
+        c.fillStyle = ink; c.textAlign = "right"; c.fillText(g.giris[ii], xi - 76, y + 4);
+      }
+      var pmin = Math.min.apply(null, k.puan), pmax = Math.max.apply(null, k.puan), ar = Math.max(1, pmax - pmin);
+      for (oi = 0; oi < n; oi++) {
+        y = gy(oi, n);
+        c.fillStyle = renk("soft"); c.fillRect(xo + 10, y - 8, w * 0.2, 16);
+        c.fillStyle = oi === k.eylem ? renk("arm") : mut; c.fillRect(xo + 10, y - 8, w * 0.2 * (0.12 + 0.88 * (k.puan[oi] - pmin) / ar), 16);
+        c.fillStyle = oi === k.eylem ? ink : mut; c.textAlign = "left"; c.font = (oi === k.eylem ? "600 " : "") + "12px " + font;
+        c.fillText(g.eylem[oi], xo + 10, y - 12); c.font = "11px " + font;
+      }
+    } else {
+      // MLP: giris cubuklari, gizli katman noktalari, 9 cikis
+      var kats = k.akt, sutun = kats.length, xs2 = [];
+      var bw2 = Math.min(70, w * 0.14), xL = 84, xR = w - bw2 - 52;
+      for (var si = 0; si < sutun; si++) xs2.push(xL + (xR - xL) * si / (sutun - 1));
+      var top3 = 16, alt3 = h - 22;
+      for (si = 0; si < sutun; si++) {
+        var A = kats[si], N = A.length, adim3 = (alt3 - top3) / N;
+        if (si === 0) {
+          for (var ii2 = 0; ii2 < N; ii2++) {
+            var y2 = top3 + (ii2 + 0.5) * adim3, v2 = A[ii2] / 128;
+            c.fillStyle = renk("soft"); c.fillRect(xs2[0] - 34, y2 - 6, 60, 12);
+            c.fillStyle = mut; c.fillRect(v2 >= 0 ? xs2[0] - 4 : xs2[0] - 4 + 30 * v2, y2 - 6, 30 * Math.abs(v2), 12);
+            c.fillStyle = ink; c.textAlign = "right"; c.fillText(g.giris[ii2], xs2[0] - 40, y2 + 4);
+          }
+        } else if (si < sutun - 1) {
+          var amax = V.ag[secili[aktif]].katman[si - 1].amax;
+          for (var hi = 0; hi < N; hi++) {
+            var y3 = top3 + (hi + 0.5) * adim3, a3 = A[hi] / amax;
+            c.fillStyle = a3 > 0 ? on : off; c.globalAlpha = a3 > 0 ? 0.25 + 0.75 * a3 : 1;
+            c.beginPath(); c.arc(xs2[si], y3, Math.max(1.8, Math.min(4, adim3 * 0.42)), 0, 7); c.fill();
+          }
+          c.globalAlpha = 1;
+          c.fillStyle = mut; c.textAlign = "center"; c.fillText(xs2[1] - xs2[0] < 64 ? String(N) : N + " nöron", xs2[si], h - 6);
+        } else {
+          var pm = Math.min.apply(null, A), pM = Math.max.apply(null, A), ar2 = Math.max(1, pM - pm);
+          for (var oi2 = 0; oi2 < N; oi2++) {
+            var y4 = top3 + (oi2 + 0.5) * adim3;
+            c.fillStyle = renk("soft"); c.fillRect(xs2[si] - 10, y4 - 6, bw2, 12);
+            c.fillStyle = oi2 === k.eylem ? renk("arm") : mut; c.fillRect(xs2[si] - 10, y4 - 6, bw2 * (0.08 + 0.92 * (A[oi2] - pm) / ar2), 12);
+            c.fillStyle = oi2 === k.eylem ? ink : mut; c.textAlign = "left"; c.font = (oi2 === k.eylem ? "600 " : "") + "11px " + font;
+            c.fillText(g.eylem[oi2] + " Nm", xs2[si] + bw2 - 6, y4 + 4); c.font = "11px " + font;
+          }
+          c.fillStyle = mut; c.textAlign = "center"; c.fillText("tork", xs2[si] + 20, h - 6);
+        }
+      }
+    }
+  }
+
+  /* ---------- sekmeler ve dongu ---------- */
+  function sekme(g) {
+    aktif = g;
+    ["cp", "ac", "pb", "ll"].forEach(function (x) { $("t-" + x).setAttribute("aria-selected", x === g); });
+    $("canli").hidden = g === "ll"; $("llpanel").hidden = g !== "ll";
+    if (g === "ll") return;
+    $("gtanim").textContent = GOREV[g].tanim;
+    $("kontrol").innerHTML = S[g].kontrol(); S[g].bagla();
+    agSecimCiz(); sureCiz(); S[g].bastan();
+  }
+  var onceki = null;
+  function dongu(t) {
+    var dt = onceki === null ? 0 : Math.min(0.1, (t - onceki) / 1000); onceki = t;
+    if (aktif !== "ll" && !document.hidden) {
+      S[aktif].ilerle(AZALT ? dt * 0.5 : dt);
+      S[aktif].ciz($("sahne")); agCiz(); $("durum").innerHTML = S[aktif].durum();
+    }
+    requestAnimationFrame(dongu);
+  }
+
+  /* ================= cirak: puan ve ARM suresi ================= */
+  var CG = { cartpole: "CartPole", acrobot: "Acrobot", lunarlander: "LunarLander", pendubot: "Pendubot" };
+  var AILE = { kapi: "var(--on)", lin: "var(--ink)", mlp: "var(--mlp)" };
+  var cirGorev = "cartpole", olcuCtx = null;
+  function ort(a) { var t = 0; a.forEach(function (v) { t += v; }); return t / a.length; }
+  function gecen(a) { return a.filter(function (v) { return v >= 0.9; }).length; }
+  function yaziEn(t) {
+    try { if (!olcuCtx) olcuCtx = document.createElement("canvas").getContext("2d"); olcuCtx.font = "12px " + getComputedStyle(document.body).fontFamily; return olcuCtx.measureText(t).width; }
+    catch (e) { return t.length * 6.6; }
+  }
+  function cirSecim() {
+    $("cirsec").innerHTML = Object.keys(CG).map(function (g) { return '<button type="button" data-c="' + g + '" aria-pressed="' + (g === cirGorev) + '">' + CG[g] + '</button>'; }).join("");
+    Array.prototype.forEach.call($("cirsec").querySelectorAll("button"), function (b) { b.onclick = function () { cirGorev = b.dataset.c; cirSecim(); cirakCiz(); }; });
+  }
+  function isaret(aile, x, y, renk) {
+    if (aile === "kapi") return '<circle cx="' + x + '" cy="' + y + '" r="5.5" fill="' + renk + '"/>';
+    if (aile === "lin") return '<rect x="' + (x - 5) + '" y="' + (y - 5) + '" width="10" height="10" fill="' + renk + '"/>';
+    return '<rect x="' + (x - 4.6) + '" y="' + (y - 4.6) + '" width="9.2" height="9.2" fill="' + renk + '" transform="rotate(45 ' + x + ' ' + y + ')"/>';
+  }
+  function cirakCiz() {
+    var C = V.cirak[cirGorev], W = genislik("cirgrafik"), dar = W < 560;
+    var H = dar ? 360 : 420, ml = dar ? 44 : 56, mr = dar ? 12 : 24, mt = dar ? 30 : 24, mb = 46;
+    var lx0 = Math.log(100) / Math.LN10, lx1 = Math.log(50000) / Math.LN10;
+    var tum = []; C.ogrenci.forEach(function (o) { tum = tum.concat(o.puan); });
+    var ymin = Math.min(0.9, Math.floor(Math.min.apply(null, tum) * 10 - 1e-9) / 10), ymax = cirGorev === "pendubot" ? 1.1 : 1.05;
+    // 8 bit dogrusal cirak 4 bit olanla ayni yere dusuyor: grafikte yalniz 4 bit (tabloda ikisi de)
+    var gizle = C.ogrenci.some(function (o) { return o.ad === "doğrusal 4 bit"; }) ? "doğrusal 8 bit" : null;
+    function X(v) { return ml + (W - ml - mr) * (Math.log(v) / Math.LN10 - lx0) / (lx1 - lx0); }
+    function Y(v) { return H - mb - (H - mt - mb) * (v - ymin) / (ymax - ymin); }
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + CG[cirGorev] + ' çırakları: test puanı ve ARM karar süresi">';
+    var adim = ymax - ymin > 0.3 ? 0.1 : 0.05;
+    for (var yv = ymin; yv <= ymax + 1e-9; yv += adim) {
+      s += '<line x1="' + ml + '" x2="' + (W - mr) + '" y1="' + Y(yv) + '" y2="' + Y(yv) + '" stroke="var(--line)"/>';
+      s += '<text x="' + (ml - 8) + '" y="' + (Y(yv) + 4) + '" text-anchor="end" font-size="12" fill="var(--muted)" font-family="var(--f-data)">' + fmt(yv, 2) + '</text>';
+    }
+    [100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000].forEach(function (v) {
+      var ana = v === 100 || v === 1000 || v === 10000;
+      s += '<line x1="' + X(v) + '" x2="' + X(v) + '" y1="' + Y(ymin) + '" y2="' + (Y(ymin) + (ana ? 6 : 3)) + '" stroke="var(--muted)"/>';
+      if (ana || !dar) s += '<text x="' + X(v) + '" y="' + (H - mb + 18) + '" text-anchor="middle" font-size="' + (ana ? 12 : 11) + '" fill="var(--muted)" font-family="var(--f-data)">' + (v >= 1000 ? (v / 1000) + " µs" : v + " ns") + '</text>';
+    });
+    s += '<text x="' + ((ml + W - mr) / 2) + '" y="' + (H - 6) + '" text-anchor="middle" font-size="12" fill="var(--muted)">kartta ARM\'da karar süresi' + (cirGorev === "pendubot" ? " (NEON)" : "") + '</text>';
+    s += '<text x="4" y="12" font-size="12" fill="var(--muted)">test puanı (usta = 1)</text>';
+    // referans cizgileri
+    s += '<line x1="' + ml + '" x2="' + (W - mr) + '" y1="' + Y(1) + '" y2="' + Y(1) + '" stroke="var(--ink)" stroke-width="1.2" opacity="0.7"/>';
+    s += '<line x1="' + ml + '" x2="' + (W - mr) + '" y1="' + Y(0.9) + '" y2="' + Y(0.9) + '" stroke="var(--ok)" stroke-width="1.5" stroke-dasharray="6 5"/>';
+    var engel = [];  // etiket yerlesimi icin dolu kutular [x0, y0, x1, y1]
+    if (C.fpga_taban) {
+      var xf = X(C.fpga_taban);
+      s += '<line x1="' + xf + '" x2="' + xf + '" y1="' + mt + '" y2="' + Y(ymin) + '" stroke="var(--fpga)" stroke-width="1.5" stroke-dasharray="4 4"/>';
+      var ft = "FPGA ≥ " + fmt(C.fpga_taban) + " ns", fw = yaziEn(ft);
+      s += '<text x="' + (xf + 5) + '" y="' + (mt + 10) + '" font-size="12" fill="var(--fpga)">' + ft + '</text>';
+      engel.push([xf, mt - 2, xf + 7 + fw, mt + 14]);
+    }
+    // noktalar
+    var N = C.ogrenci.filter(function (o) { return o.ad !== gizle; }).map(function (o) { return { o: o, x: X(o.arm), y: Y(ort(o.puan)), y0: Y(Math.min.apply(null, o.puan)), y1: Y(Math.max.apply(null, o.puan)) }; });
+    N.forEach(function (n) { engel.push([n.x - 7, n.y - 7, n.x + 7, n.y + 7]); engel.push([n.x - 2, n.y1, n.x + 2, n.y0]); });
+    var fpgaN = [];
+    if (C.fpga) C.fpga.forEach(function (f) {
+      var hedef = N.filter(function (n) { return n.o.ad === f.ad; })[0]; if (!hedef) return;
+      var x2 = X(f.ns); fpgaN.push({ x: x2, y: hedef.y, ad: "aynı ağ FPGA'da", hedef: hedef });
+      engel.push([x2 - 7, hedef.y - 7, x2 + 7, hedef.y + 7]);
+    });
+    N.forEach(function (n) {
+      s += '<line x1="' + n.x + '" x2="' + n.x + '" y1="' + n.y0 + '" y2="' + n.y1 + '" stroke="' + AILE[n.o.aile] + '" stroke-width="1.5" opacity="0.55"/>';
+    });
+    fpgaN.forEach(function (f) {
+      s += '<line x1="' + (f.x + 6) + '" x2="' + (f.hedef.x - 7) + '" y1="' + f.y + '" y2="' + f.y + '" stroke="var(--fpga)" stroke-width="1.5" stroke-dasharray="3 3"/>';
+      s += '<rect x="' + (f.x - 5.5) + '" y="' + (f.y - 5.5) + '" width="11" height="11" fill="var(--fpga)"><title>Aynı ağ FPGA çekirdeğinde: ' + fmt(V.cirak.pendubot.fpga[0].ns) + ' ns</title></rect>';
+    });
+    N.forEach(function (n) {
+      var o = n.o;
+      s += '<g>' + isaret(o.aile, n.x, n.y, AILE[o.aile]) + '<title>' + o.ad + ': puan ' + fmt(ort(o.puan), 3) + ' (' + gecen(o.puan) + '/' + o.puan.length + ' tohum ≥ 0,90), ARM ' + fmt(o.arm) + ' ns</title></g>';
+    });
+    // etiketler: carpismayan ilk konum
+    function bos(k) {
+      if (k[0] < ml + 2 || k[2] > W - 2 || k[1] < mt - 4 || k[3] > Y(ymin) - 1) return false;
+      for (var i = 0; i < engel.length; i++) { var e = engel[i]; if (k[0] < e[2] && k[2] > e[0] && k[1] < e[3] && k[3] > e[1]) return false; }
+      return true;
+    }
+    var etiket = N.map(function (n) { return { x: n.x, y: n.y, ad: n.o.ad }; }).concat(fpgaN.map(function (f) { return { x: f.x, y: f.y, ad: f.ad, renk: "var(--fpga)" }; }));
+    // cizgiler de engel: etiket usta/esik cizgisinin ustune binmesin
+    engel.push([ml, Y(1) - 1.5, W - mr, Y(1) + 1.5]); engel.push([ml, Y(0.9) - 1.5, W - mr, Y(0.9) + 1.5]);
+    if (C.fpga_taban) engel.push([X(C.fpga_taban) - 1.5, mt, X(C.fpga_taban) + 1.5, Y(ymin)]);
+    function uzak(k, px, py) { var dx = Math.max(k[0] - px, 0, px - k[2]), dy = Math.max(k[1] - py, 0, py - k[3]); return Math.sqrt(dx * dx + dy * dy); }
+    function yakinBenim(k, e) {  // etiket kendi noktasina digerlerinden daha yakin olmali
+      var d0 = uzak(k, e.x, e.y);
+      for (var i = 0; i < etiket.length; i++) { var o = etiket[i]; if (o === e || (Math.abs(o.x - e.x) < 3 && Math.abs(o.y - e.y) < 3)) continue; if (uzak(k, o.x, o.y) < d0 + 2) return false; }
+      return true;
+    }
+    etiket.forEach(function (e) {
+      var w = yaziEn(e.ad), h = 14, aday = [];
+      [0, 12, 26, 40, 56].forEach(function (d) {
+        aday.push([e.x + 9 + d, e.y - h / 2, d], [e.x - 9 - w - d, e.y - h / 2, d], [e.x - w / 2, e.y - 10 - h - d, d], [e.x - w / 2, e.y + 10 + d, d],
+                  [e.x + 6 + d / 2, e.y - 7 - h - d, d], [e.x + 6 + d / 2, e.y + 7 + d, d], [e.x - 6 - w - d / 2, e.y - 7 - h - d, d], [e.x - 6 - w - d / 2, e.y + 7 + d, d]);
+      });
+      for (var i = 0; i < aday.length; i++) {
+        var k = [aday[i][0], aday[i][1], aday[i][0] + w, aday[i][1] + h];
+        if (bos(k) && (aday[i][2] > 0 || yakinBenim(k, e))) {
+          engel.push(k);
+          if (aday[i][2] > 0) {  // uzak etikete ince bag cizgisi
+            var cx = Math.max(k[0], Math.min(e.x, k[2])), cy = Math.max(k[1], Math.min(e.y, k[3]));
+            s += '<line x1="' + e.x + '" y1="' + e.y + '" x2="' + cx + '" y2="' + cy + '" stroke="var(--muted)" stroke-width="0.8" opacity="0.7"/>';
+          }
+          s += '<text x="' + k[0] + '" y="' + (k[1] + 11) + '" font-size="12" fill="' + (e.renk || "var(--ink)") + '">' + e.ad + '</text>';
+          return;
+        }
+      }
+    });
+    s += '</svg>';
+    $("cirgrafik").innerHTML = s;
+
+    // ozet: tum tohumlari esigi gecen en hizli cirak
+    var yeten = C.ogrenci.filter(function (o) { return gecen(o.puan) === o.puan.length; }).sort(function (a, b) { return a.arm - b.arm; });
+    var y = yeten[0], oz = "";
+    if (cirGorev === "pendubot") {
+      var f = C.fpga[0];
+      oz = 'Bütün tohumlarda eşiği geçen en hızlı çırak <b>' + y.ad + '</b>: NEON\'da <b class="arm">' + fmt(y.arm) + ' ns</b>, aynı ağ FPGA çekirdeğinde <b class="fpga">' + fmt(f.ns) + ' ns</b>. Doğrusal politika (0,38) ve kapı ağları (en iyi tohum ' + fmt(C.kapi_en_iyi, 2) + ') yetmedi; küçük MLP\'lerde tohumlar dağınık.';
+    } else {
+      oz = 'Bütün tohumlarda eşiği geçen en hızlı çırak <b>' + y.ad + '</b>: puan ' + fmt(ort(y.puan), 3) + ', ARM\'da <b class="arm">' + fmt(y.arm) + ' ns</b>. FPGA\'da her karar veri yolu yüzünden en az ' + fmt(C.fpga_taban) + ' ns sürüyor, yani bu çırak ARM\'da ' + fmt(C.fpga_taban / y.arm, 1) + ' kat daha hızlı.';
+      if (cirGorev === "lunarlander") oz += ' Kapı ağlarında eşiği geçmek için 503 kapı gerekiyor; doğrusal çırak ustayla aynı puanı alıyor.';
+    }
+    $("cirozet").innerHTML = oz;
+
+    // kartta kapali dongu
+    var kh = "";
+    if (C.kart) {
+      var bas = C.kart[0].bpy !== undefined;
+      kh = '<div class="kartkutu"><span class="eyebrow">Kartta kapalı döngü, 100 test bölümü</span><table><thead><tr><th>Çırak</th><th>Kararı veren</th><th>Ort. ödül, Python</th><th>Ort. ödül, kart</th>' + (bas ? '<th>Başarı, Python / kart</th>' : '<th>Not</th>') + '</tr></thead><tbody>' +
+        C.kart.map(function (r) {
+          return '<tr><td data-l="Çırak">' + r.ad + '</td><td data-l="Karar" class="' + (r.yol === "ARM" ? "arm" : "fpga") + '">' + r.yol + '</td><td data-l="Python" class="num">' + fmt(r.py, 2) + '</td><td data-l="Kart" class="num">' + fmt(r.kart, 2) + '</td>' +
+            (bas ? '<td data-l="Başarı" class="num">' + r.bpy + ' / ' + r.bkart + '</td>' : '<td data-l="Not">' + (r.not_ || "") + '</td>') + '</tr>';
+        }).join("") + '</tbody></table>' +
+        '<p class="not">' + (cirGorev === "cartpole" ? 'Fizik kartın ARM\'ında, karar ARM\'da ya da FPGA\'da. Usta 500.' : 'Usta 872,7 ve 100/100. Kartın sin/cos\'u (newlib) son bitte Python\'dan farklı; yörüngeler birkaç yüz adım sonra ayrılıyor, ortalama ödül ve başarı aynı kalıyor.') + '</p></div>';
+    } else {
+      kh = '<div class="kartkutu"><span class="eyebrow">Kartta</span><p class="not">' + CG[cirGorev] + '\'ta kapalı döngü kartta koşulmadı. Bu ağların hepsi kartta test gözlemlerinde Python\'la aynı eylemi verdi (0 hata). CartPole ve Pendubot\'taki kart koşuları, aynı eylemlerin kartta da aynı ortalama puanı verdiğini gösterdi.</p></div>';
+    }
+    $("cirkart").innerHTML = kh;
+
+    // butun sayilar
+    $("cirtablo").innerHTML = '<table><thead><tr><th>Çırak</th><th>Puan (ort.)</th><th>En kötü – en iyi</th><th>≥ 0,90</th><th>Ödül, tohum 0</th><th>ARM karar</th></tr></thead><tbody>' +
+      C.ogrenci.slice().sort(function (a, b) { return a.arm - b.arm; }).map(function (o) {
+        return '<tr><td data-l="Çırak">' + o.ad + (o.kapi ? ' <span class="muted">(' + o.kapi + ' kapı)</span>' : '') + '</td><td data-l="Puan" class="num">' + fmt(ort(o.puan), 3) + '</td><td data-l="Aralık" class="num">' + fmt(Math.min.apply(null, o.puan), 3) + ' – ' + fmt(Math.max.apply(null, o.puan), 3) + '</td><td data-l="≥ 0,90" class="num">' + gecen(o.puan) + '/' + o.puan.length + '</td><td data-l="Ödül" class="num">' + fmt(o.R0, 1) + '</td><td data-l="ARM" class="num">' + fmt(o.arm) + ' ns</td></tr>';
+      }).join("") + '</tbody></table><p class="not">Usta ödülü ' + fmt(C.usta, 1) + ', rastgele politika ' + fmt(C.rastgele, 1) + '. Puan = (ödül − rastgele) / (usta − rastgele). Süreler tohum 0 ağının kart ölçümü (-O2' + (cirGorev === "pendubot" ? ', NEON' : ', skaler C; kapı ağlarında sayım termometresi dahil') + ').' + (gizle ? ' 8 bit doğrusal çırak grafikte 4 bit olanla aynı yere düştüğü için gösterilmedi.' : '') + '</p>';
+  }
+
+  /* ================= karar yolu ================= */
+  var YOL = {
+    cp32: { ad: "CartPole · kapı 2x32", arm: [["termometre", 283.0], ["ağ", 457.0 - 283.0]], fpga: [["termometre", 283.0], ["yazma 2 × 212", 424], ["hesap + bekleme", 900.2 - 283 - 424 - 181], ["okuma", 181]], armTop: 457.0, fpgaTop: 900.2, not: "En küçük yeterli kapı ağı (63 kapı). Ağın kendisi ARM'da ~190 ns; FPGA'da veri yolu tek başına ~620 ns." },
+    cp1024: { ad: "CartPole · kapı 2x1024", arm: [["termometre", 283.0], ["ağ (1.980 kapı)", 5780.4 - 283.0]], fpga: [["termometre", 283.0], ["yazma 2 × 212", 424], ["hesap + bekleme", 900.2 - 283 - 424 - 181], ["okuma", 181]], armTop: 5780.4, fpgaTop: 900.2, not: "Aynı görev, 31 kat büyük ağ. FPGA'nın süresi değişmiyor: ağ 4 çevrimde biter." },
+    ll256: { ad: "LunarLander · kapı 2x256", arm: [["termometre", 471.0], ["ağ (503 kapı)", 2050.3 - 471.0]], fpga: [["termometre", 471.0], ["yazma 4 × 212", 848], ["hesap + bekleme", 1562.2 - 471 - 848 - 181], ["okuma", 181]], armTop: 2050.3, fpgaTop: 1562.2, not: "LunarLander'ın yeten en küçük kapı ağı FPGA'da daha hızlı. Ama aynı görevde 4 bit doğrusal politika ARM'da 894 ns." },
+    pb6432: { ad: "Pendubot · 8 bit 64x32", arm: [["nicemleme + ağ (NEON)", 3944.4]], fpga: [["paketleme", 567.4], ["AXI + çekirdek (119 çevrim)", 2281.1 - 567.4]], armTop: 3944.4, fpgaTop: 2281.1, not: "2.720 çarpma. ARM'da NEON vektör komutları bile FPGA'nın 66 DSP'lik çekirdeğine yetişemiyor." }
+  };
+  var yolAktif = "cp32", yolZaman = null;
+  function yolCiz(ilerleme) {
+    var y = YOL[yolAktif], en = Math.max(y.armTop, y.fpgaTop) * 1.04;
+    [["arm", y.arm, y.armTop], ["fpga", y.fpga, y.fpgaTop]].forEach(function (s) {
+      var iz = $("iz-" + s[0]), x = 0, html = "";
+      s[1].forEach(function (p, i) {
+        var sol = 100 * x / en, gen = 100 * p[1] / en, dolu = ilerleme === null ? 1 : Math.max(0, Math.min(1, (ilerleme - x) / p[1]));
+        var r = s[0] === "arm" ? "var(--arm)" : "var(--fpga)";
+        html += '<div class="parca" style="left:' + sol + '%;width:' + gen + '%" title="' + p[0] + ': ' + fmt(p[1]) + ' ns"><div class="dol" style="background:' + r + ';opacity:' + (0.25 + 0.6 * ((i % 2) ? 0.55 : 1)) + ';transform:scaleX(' + dolu + ')"></div>' + (gen < 7 ? '' : '<span>' + p[0] + ' ' + fmt(p[1]) + '</span>') + '</div>';
+        x += p[1];
+      });
+      iz.innerHTML = html + '<div class="imlec" id="im-' + s[0] + '"></div>';
+      var im = $("im-" + s[0]);
+      if (ilerleme !== null) { im.style.display = "block"; im.style.left = (100 * Math.min(ilerleme, s[2]) / en) + "%"; }
+      $("top-" + s[0]).innerHTML = (ilerleme === null || ilerleme >= s[2]) ? fmt(s[2]) + " ns" : '<span class="muted">' + fmt(ilerleme) + "</span>";
+    });
+    var adim = en > 4000 ? 1000 : en > 1500 ? 500 : 200, eks = "";
+    for (var t = 0; t <= en; t += adim) eks += '<span style="left:' + (100 * t / en) + '%">' + fmt(t) + '</span>';
+    $("yoleksen").innerHTML = eks;
+    var hizli = y.armTop < y.fpgaTop ? "ARM" : "FPGA", oran = Math.max(y.armTop, y.fpgaTop) / Math.min(y.armTop, y.fpgaTop);
+    $("yolsonuc").innerHTML = ilerleme !== null && ilerleme < Math.max(y.armTop, y.fpgaTop) ? "&nbsp;" :
+      '<b class="' + (hizli === "ARM" ? "arm" : "fpga") + '">' + hizli + '</b> ' + fmt(oran, 2) + ' kat hızlı.';
+    $("yolnot").textContent = y.not + " Parçalar ayrı ölçümlerden; çubuğun sonu kartta uçtan uca ölçülen karar.";
+    $("yol-arm-ad").textContent = yolAktif === "pb6432" ? "ARM NEON" : "ARM";
+  }
+  function yolSecim() {
+    $("yolsec").innerHTML = Object.keys(YOL).map(function (k) { return '<button type="button" data-y="' + k + '" aria-pressed="' + (k === yolAktif) + '">' + YOL[k].ad + '</button>'; }).join("");
+    Array.prototype.forEach.call($("yolsec").querySelectorAll("button"), function (b) { b.onclick = function () { yolAktif = b.dataset.y; yolZaman = null; yolSecim(); yolCiz(null); }; });
+  }
+  function yolOynat() {
+    var y = YOL[yolAktif], son = Math.max(y.armTop, y.fpgaTop), bas = performance.now(), olcek = AZALT ? 4000 : 1000;  // 1 us = 1 s
+    var benim = bas; yolZaman = benim;
+    (function kare(t) {
+      if (yolZaman !== benim) return;
+      var ns = (t - bas) / olcek * 1000;
+      yolCiz(Math.min(ns, son));
+      if (ns < son) requestAnimationFrame(kare);
+    })(bas);
+  }
+
+  /* ================= kesisim ================= */
+  var GR = { cartpole: ["cp", "CartPole", 2, 63], acrobot: ["ac", "Acrobot", 3, 92], lunarlander: ["ll", "LunarLander", 4, 503] };
+  var uyum = {};
+  function kesisimHazirla() {
+    Object.keys(GR).forEach(function (g) {
+      var P = V.kesisim.filter(function (p) { return p.gorev === g; });
+      var n = P.length, sx = 0, sy = 0, sxx = 0, sxy = 0;
+      P.forEach(function (p) { sx += p.kapi; sy += p.ns; sxx += p.kapi * p.kapi; sxy += p.kapi * p.ns; });
+      var b = (n * sxy - sx * sy) / (n * sxx - sx * sx), a = (sy - b * sx) / n;
+      var f = V.fpga_ag[GR[g][2]];
+      uyum[g] = { a: a, b: b, f: f, kes: (f - a) / b };
+    });
+  }
+  function genislik(id) { var e = $(id); return Math.max(300, Math.min(860, (e && e.clientWidth) || 860)); }
+  function kesisimCiz() {
+    var W = genislik("kesgrafik"), dar = W < 560, H = dar ? 340 : 430, ml = dar ? 50 : 64, mr = dar ? 10 : 18, mt = dar ? 28 : 18, mb = 46, xmax = 2100, ymax = 7000;
+    function X(v) { return ml + (W - ml - mr) * v / xmax; }
+    function Y(v) { return H - mb - (H - mt - mb) * v / ymax; }
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Kapı sayısına göre ARM ve FPGA karar süresi">';
+    for (var yv = 0; yv <= ymax; yv += 1000) s += '<line x1="' + ml + '" x2="' + (W - mr) + '" y1="' + Y(yv) + '" y2="' + Y(yv) + '" stroke="var(--line)" stroke-width="1"/><text x="' + (ml - 8) + '" y="' + (Y(yv) + 4) + '" text-anchor="end" font-size="12" fill="var(--muted)" font-family="var(--f-data)">' + fmt(yv) + '</text>';
+    for (var xv = 0; xv <= xmax; xv += 500) s += '<text x="' + X(xv) + '" y="' + (H - mb + 18) + '" text-anchor="middle" font-size="12" fill="var(--muted)" font-family="var(--f-data)">' + fmt(xv) + '</text>';
+    s += '<text x="' + ((ml + W - mr) / 2) + '" y="' + (H - 6) + '" text-anchor="middle" font-size="12" fill="var(--muted)">kullanılan kapı sayısı</text>';
+    s += dar ? '<text x="4" y="11" font-size="12" fill="var(--muted)">ağ süresi, ns</text>' : '<text x="14" y="' + ((mt + H - mb) / 2) + '" text-anchor="middle" font-size="12" fill="var(--muted)" transform="rotate(-90 14 ' + ((mt + H - mb) / 2) + ')">ağ süresi, ns</text>';
+    Object.keys(GR).forEach(function (g) {
+      var r = "var(--" + GR[g][0] + ")", u = uyum[g];
+      s += '<line x1="' + X(0) + '" x2="' + X(xmax) + '" y1="' + Y(u.f) + '" y2="' + Y(u.f) + '" stroke="' + r + '" stroke-width="2"/>';
+      s += '<line x1="' + X(GR[g][3]) + '" x2="' + X(GR[g][3]) + '" y1="' + Y(0) + '" y2="' + Y(u.f) + '" stroke="' + r + '" stroke-width="1.5" stroke-dasharray="4 4"/>';
+      s += '<line x1="' + X(0) + '" x2="' + X(Math.min(xmax, (ymax - u.a) / u.b)) + '" y1="' + Y(u.a) + '" y2="' + Y(Math.min(ymax, u.a + u.b * xmax)) + '" stroke="' + r + '" stroke-width="1" opacity="0.5"/>';
+      V.kesisim.filter(function (p) { return p.gorev === g; }).forEach(function (p) {
+        s += p.egitilmis ? '<circle cx="' + X(p.kapi) + '" cy="' + Y(p.ns) + '" r="4.5" fill="' + r + '"/>' : '<circle cx="' + X(p.kapi) + '" cy="' + Y(p.ns) + '" r="4" fill="var(--panel)" stroke="' + r + '" stroke-width="1.6"/>';
+      });
+      s += '<circle cx="' + X(u.kes) + '" cy="' + Y(u.f) + '" r="6" fill="none" stroke="var(--ink)" stroke-width="1.5"/>';
+    });
+    var kv = parseInt($("kapikay").value, 10);
+    s += '<line id="okcizgi" x1="' + X(kv) + '" x2="' + X(kv) + '" y1="' + Y(0) + '" y2="' + Y(ymax) + '" stroke="var(--ink)" stroke-width="1" opacity="0.6"/>';
+    s += '</svg>';
+    $("kesgrafik").innerHTML = s;
+    $("kapideger").textContent = fmt(kv);
+    $("kesokuma").innerHTML = Object.keys(GR).map(function (g) {
+      var u = uyum[g], arm = u.a + u.b * kv, kaz = arm < u.f ? "ARM" : "FPGA";
+      return '<div><span style="color:var(--' + GR[g][0] + ');font-weight:600">' + GR[g][1] + '</span><span class="num">ARM ~' + fmt(arm) + ' ns · FPGA ' + fmt(u.f) + ' ns</span><span><b class="' + (kaz === "ARM" ? "arm" : "fpga") + '">' + kaz + '</b> önde · kesişim ~' + fmt(Math.round(u.kes / 10) * 10) + ' kapı</span></div>';
+    }).join("");
+  }
+
+  /* ================= gurbuzluk ================= */
+  function gurbuzlukCiz() {
+    var W = genislik("gurgrafik"), dar = W < 560, H = dar ? 330 : 380, ml = dar ? 46 : 56, mr = dar ? 12 : 24, mt = dar ? 26 : 16, mb = 46, xmax = 7.0, ymin = 0.2, ymax = 0.8;
+    function X(v) { return ml + (W - ml - mr) * v / xmax; }
+    function Y(v) { return H - mb - (H - mt - mb) * (v - ymin) / (ymax - ymin); }
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Karar süresi ve dayanıklılık puanı">';
+    for (var yv = 0.2; yv <= 0.801; yv += 0.1) s += '<line x1="' + ml + '" x2="' + (W - mr) + '" y1="' + Y(yv) + '" y2="' + Y(yv) + '" stroke="var(--line)"/><text x="' + (ml - 8) + '" y="' + (Y(yv) + 4) + '" text-anchor="end" font-size="12" fill="var(--muted)" font-family="var(--f-data)">' + fmt(yv, 1) + '</text>';
+    for (var xv = 0; xv <= xmax; xv += 1) s += '<text x="' + X(xv) + '" y="' + (H - mb + 18) + '" text-anchor="middle" font-size="12" fill="var(--muted)" font-family="var(--f-data)">' + xv + '</text>';
+    s += '<text x="' + ((ml + W - mr) / 2) + '" y="' + (H - 6) + '" text-anchor="middle" font-size="12" fill="var(--muted)">kartta karar süresi, µs</text>';
+    s += dar ? '<text x="4" y="11" font-size="12" fill="var(--muted)">dayanıklılık puanı</text>' : '<text x="14" y="' + ((mt + H - mb) / 2) + '" text-anchor="middle" font-size="12" fill="var(--muted)" transform="rotate(-90 14 ' + ((mt + H - mb) / 2) + ')">dayanıklılık puanı</text>';
+    s += '<line x1="' + ml + '" x2="' + (W - mr) + '" y1="' + Y(0.652) + '" y2="' + Y(0.652) + '" stroke="var(--ok)" stroke-dasharray="6 5" stroke-width="1.5"/>' + (dar ? '' : '<text x="' + (ml + 6) + '" y="' + (Y(0.652) + 16) + '" font-size="12" fill="var(--ok)">eşik 0,652 (gürbüz usta − 0,10)</text>');
+    var solda = dar ? { "32x32_b8_m": 1, "128_b8_m": 1, "64x64_b8_m": 1, "16_b0": 1 } : { "64x64_b8_m": 1, "16_b0": 1 };
+    var FP = { "64_b8_m": V.sure.pb_64.fpga / 1000, "64x32_b8_m": V.sure.pb_6432.fpga / 1000 };
+    V.gurbuzluk.forEach(function (p) {
+      var x = p.neon / 1000, ad = p.ag.replace("_b8_m", "").replace("_b0", " float");
+      s += '<line x1="' + X(x) + '" x2="' + X(x) + '" y1="' + Y(p.tmin) + '" y2="' + Y(p.tmax) + '" stroke="var(--arm)" stroke-width="1.5" opacity="0.6"/>';
+      s += '<circle cx="' + X(x) + '" cy="' + Y(p.puan) + '" r="5" fill="var(--arm)"/>';
+      s += solda[p.ag] ? '<text x="' + (X(x) - 9) + '" y="' + (Y(p.puan) + 4) + '" text-anchor="end" font-size="12" fill="var(--ink)">' + ad + '</text>' : '<text x="' + (X(x) + 8) + '" y="' + (Y(p.puan) + 4) + '" font-size="12" fill="var(--ink)">' + ad + '</text>';
+      if (FP[p.ag]) {
+        var xf = FP[p.ag];
+        s += '<line x1="' + X(x) + '" x2="' + (X(xf) + 7) + '" y1="' + Y(p.puan) + '" y2="' + Y(p.puan) + '" stroke="var(--fpga)" stroke-width="1.5" stroke-dasharray="3 3"/>';
+        s += '<rect x="' + (X(xf) - 5) + '" y="' + (Y(p.puan) - 5) + '" width="10" height="10" fill="var(--fpga)"/>';
+      }
+    });
+    s += '</svg>';
+    $("gurgrafik").innerHTML = s;
+  }
+
+  /* ================= baslat ================= */
+  function basla(v) {
+    V = v;
+    Array.prototype.forEach.call(document.querySelectorAll(".sekmeler button"), function (b) { b.addEventListener("click", function () { sekme(b.dataset.g); }); });
+    sekme("cp");
+    yolSecim(); yolCiz(null); $("yoloynat").addEventListener("click", yolOynat);
+    kesisimHazirla(); kesisimCiz(); $("kapikay").addEventListener("input", kesisimCiz);
+    gurbuzlukCiz();
+    cirSecim(); cirakCiz();
+    var boyutZ = null;
+    window.addEventListener("resize", function () { clearTimeout(boyutZ); boyutZ = setTimeout(function () { kesisimCiz(); gurbuzlukCiz(); cirakCiz(); }, 150); });
+    requestAnimationFrame(dongu);
+  }
+  fetch("veri.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(basla).catch(function (e) {
+    $("gtanim").textContent = "Veri dosyası (veri.json) yüklenemedi: " + e.message + ". Sayfayı yenileyin.";
+  });
+})();
+</script>

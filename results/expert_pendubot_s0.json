@@ -1,0 +1,11 @@
+{
+  "task": "Pendubot-v0",
+  "seed": 0,
+  "commit": "9d78f20",
+  "R_usta": 938.5890635602905,
+  "R_usta_std": 1.2488427481059652,
+  "R_rastgele": 17.003981812240482,
+  "R_rastgele_std": 11.96507342444305,
+  "test_seeds": "20000-20099",
+  "sure_dk": 5.3
+}

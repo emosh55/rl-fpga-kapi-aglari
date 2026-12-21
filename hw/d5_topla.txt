@@ -1,0 +1,90 @@
+# D5: fixed-configuration facts read from the Vitis workspace (no board needed).
+# Run in PowerShell:  iex (Get-Content C:\fpga\d5_topla.txt -Raw)
+# Output is also saved to C:\fpga\d5_cikti.txt
+# Note: bsp\libsrc also contains ZynqMP / Versal / Cortex-R5 copies of boot.S and
+# translation_table.S. Only the cortexa9\gcc copies are compiled for this platform.
+$ws  = "C:\fpga\vitis_ws"
+$out = "C:\fpga\d5_cikti.txt"
+$gcc = "C:\Xilinx\Vitis\2024.1\gnu\aarch32\nt\gcc-arm-none-eabi\bin\arm-none-eabi-gcc.exe"
+
+function Find-One($root, $name, $must) {
+    Get-ChildItem -Path $root -Recurse -Filter $name -ErrorAction SilentlyContinue |
+        Where-Object { $_.FullName -match $must } | Select-Object -First 1
+}
+$a9 = 'standalone_ps7_cortexa9_0.*cortexa9\\gcc'
+
+& {
+    "== 1. which boot.S / translation_table.S the BSP build compiled"
+    $nj = Find-One "$ws\arty_ps\ps7_cortexa9_0" "build.ninja" "gen_bsp"
+    if ($nj) {
+        Select-String -Path $nj.FullName -Pattern '^build .*(translation_table|boot)\.S\.obj' |
+            ForEach-Object { $_.Line.Trim().Substring(0, [Math]::Min(200, $_.Line.Trim().Length)) }
+    } else { "build.ninja NOT FOUND" }
+
+    "== 2. Cortex-A9 translation_table.S: every .rept row + its .word"
+    $tt = Find-One "$ws\arty_ps" "translation_table.S" $a9
+    if ($tt) {
+        $tt.FullName
+        Select-String -Path $tt.FullName -Pattern '^\s*\.rept' -Context 0,1 | ForEach-Object {
+            "{0}: {1}" -f $_.LineNumber, $_.Line.Trim()
+            foreach ($l in $_.Context.PostContext) { "      " + $l.Trim() }
+        }
+    } else { "NOT FOUND" }
+
+    "== 3. Cortex-A9 boot.S: cache / L2 / MMU / AMP lines"
+    $bs = Find-One "$ws\arty_ps" "boot.S" $a9
+    if ($bs) {
+        $bs.FullName
+        Select-String -Path $bs.FullName -Pattern 'cache|L2|MMU|SCTLR|USE_AMP|0xF8F02' | Select-Object -First 60 |
+            ForEach-Object { "{0}: {1}" -f $_.LineNumber, $_.Line.Trim() }
+    } else { "NOT FOUND" }
+
+    "== 4. ps7_init.h: PS clock settings from the XSA"
+    $pi = Find-One "$ws\arty_ps" "ps7_init.h" "export"
+    if ($pi) {
+        $pi.FullName
+        Select-String -Path $pi.FullName -Pattern '_FREQ' | ForEach-Object { $_.Line.Trim() }
+    } else { "NOT FOUND" }
+
+    "== 5. xparameters (standalone BSP): FREQ lines"
+    foreach ($n in @("xparameters.h", "xparameters_ps.h")) {
+        $xp = Find-One "$ws\arty_ps" $n "standalone_ps7_cortexa9_0"
+        if ($xp) {
+            $xp.FullName
+            Select-String -Path $xp.FullName -Pattern 'FREQ' | Select-Object -First 40 |
+                ForEach-Object { $_.Line.Trim() }
+        } else { "$n NOT FOUND" }
+    }
+
+    "== 6. xtime_l.h: COUNTS_PER_SECOND"
+    $xt = Find-One "$ws\arty_ps" "xtime_l.h" "standalone_ps7_cortexa9_0"
+    if ($xt) {
+        $xt.FullName
+        Select-String -Path $xt.FullName -Pattern 'COUNTS_PER_SECOND|CLOCK_FREQ|SDT' |
+            ForEach-Object { "{0}: {1}" -f $_.LineNumber, $_.Line.Trim() }
+    } else { "NOT FOUND" }
+
+    "== 7. compiler and flags"
+    if (Test-Path $gcc) { & $gcc --version | Select-Object -First 1 } else { "gcc NOT FOUND at $gcc" }
+    $cc = Find-One "$ws\hello" "compile_commands.json" "build"
+    if ($cc) {
+        $cc.FullName
+        $cmds = @(Get-Content $cc.FullName -Raw | ConvertFrom-Json)
+        $hw = $cmds | Where-Object { $_.file -match 'helloworld\.c$' } | Select-Object -First 1
+        if (-not $hw) { $hw = $cmds | Select-Object -First 1 }
+        $hw.command
+    } else { "compile_commands.json NOT FOUND" }
+    $uc = Find-One "$ws\hello" "UserConfig.cmake" "src"
+    if ($uc) {
+        $uc.FullName
+        Select-String -Path $uc.FullName -Pattern 'OPTIMIZATION|DEBUG_LEVEL|OTHER_FLAGS' |
+            ForEach-Object { $_.Line.Trim() }
+    } else { "UserConfig.cmake NOT FOUND" }
+
+    "== 8. BSP / OS version"
+    Get-ChildItem -Path "$ws\arty_ps" -Recurse -Include *.yaml -ErrorAction SilentlyContinue |
+        Select-String -Pattern 'standalone_v' | Select-Object -First 5 |
+        ForEach-Object { "{0}:{1}: {2}" -f $_.Filename, $_.LineNumber, $_.Line.Trim() }
+} | Tee-Object -FilePath $out
+
+"Saved: $out"

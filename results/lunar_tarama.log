@@ -1,0 +1,2230 @@
+=== LunarLander-v3 --width 64 --tau 2 --seed 0 ===
+Traceback (most recent call last):
+  File "~/fpga-rl/train/pilot.py", line 4, in <module>
+    import gymnasium as gym
+ModuleNotFoundError: No module named 'gymnasium'
+=== LunarLander-v3 --width 64 --tau 2 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1266, 'secim_ayrik': -136.88587963547698, 'secim_yumusak': 104.27674433535005, 'secim_ayrik_norm': np.float64(0.1093)}
+{'tur': 1, 'veri': 54259, 'kayip': 1.1407, 'secim_ayrik': -25.624936392189515, 'secim_yumusak': 161.90253710133618, 'secim_ayrik_norm': np.float64(0.3595)}
+{'tur': 2, 'veri': 58752, 'kayip': 1.0827, 'secim_ayrik': 84.50190173686755, 'secim_yumusak': 180.0622466803416, 'secim_ayrik_norm': np.float64(0.6071)}
+{'tur': 3, 'veri': 65510, 'kayip': 1.0433, 'secim_ayrik': -28.648280066448315, 'secim_yumusak': 172.97280738615828, 'secim_ayrik_norm': np.float64(0.3527)}
+{'tur': 4, 'veri': 68367, 'kayip': 1.0795, 'secim_ayrik': 96.10465104770458, 'secim_yumusak': 174.4504768552974, 'secim_ayrik_norm': np.float64(0.6332)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau2_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 90.02426421781902,
+  "test_R_std": 118.85066561785251,
+  "test_norm": 0.6195,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1093,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 64 --tau 2 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1551, 'secim_ayrik': 88.82229249216856, 'secim_yumusak': 108.98069781055042, 'secim_ayrik_norm': np.float64(0.6168)}
+{'tur': 1, 'veri': 54836, 'kayip': 1.1008, 'secim_ayrik': -169.41048133961948, 'secim_yumusak': 104.94454935837571, 'secim_ayrik_norm': np.float64(0.0361)}
+{'tur': 2, 'veri': 58845, 'kayip': 1.0491, 'secim_ayrik': 141.23872791540123, 'secim_yumusak': 157.87266475936488, 'secim_ayrik_norm': np.float64(0.7347)}
+{'tur': 3, 'veri': 64606, 'kayip': 1.0937, 'secim_ayrik': 63.232177908757855, 'secim_yumusak': 163.724275097986, 'secim_ayrik_norm': np.float64(0.5593)}
+{'tur': 4, 'veri': 69398, 'kayip': 1.1201, 'secim_ayrik': -11.281578101945605, 'secim_yumusak': 180.0189869819425, 'secim_ayrik_norm': np.float64(0.3917)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau2_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 158.46796553212732,
+  "test_R_std": 115.03839810036084,
+  "test_norm": 0.7734,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.6168,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 64 --tau 2 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1443, 'secim_ayrik': 58.62020042392478, 'secim_yumusak': 127.52733236336223, 'secim_ayrik_norm': np.float64(0.5489)}
+{'tur': 1, 'veri': 54796, 'kayip': 1.1181, 'secim_ayrik': 99.59330797836849, 'secim_yumusak': 136.4391181997155, 'secim_ayrik_norm': np.float64(0.641)}
+{'tur': 2, 'veri': 59866, 'kayip': 1.1069, 'secim_ayrik': 64.93640592451644, 'secim_yumusak': 170.90827805666962, 'secim_ayrik_norm': np.float64(0.5631)}
+{'tur': 3, 'veri': 64003, 'kayip': 1.0671, 'secim_ayrik': 89.64804333590328, 'secim_yumusak': 187.48711000655715, 'secim_ayrik_norm': np.float64(0.6187)}
+{'tur': 4, 'veri': 69515, 'kayip': 1.0449, 'secim_ayrik': 97.48870202956095, 'secim_yumusak': 180.87309641933786, 'secim_ayrik_norm': np.float64(0.6363)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau2_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 1,
+  "test_R": 113.14017786690448,
+  "test_R_std": 137.41626308925893,
+  "test_norm": 0.6715,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.5489,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 64 --tau 4 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1516, 'secim_ayrik': -326.5897301375546, 'secim_yumusak': 118.17744892403476, 'secim_ayrik_norm': np.float64(-0.3173)}
+{'tur': 1, 'veri': 53566, 'kayip': 1.1186, 'secim_ayrik': 46.2178645927543, 'secim_yumusak': 102.11350096714912, 'secim_ayrik_norm': np.float64(0.521)}
+{'tur': 2, 'veri': 59701, 'kayip': 1.1216, 'secim_ayrik': 59.66868821257152, 'secim_yumusak': 109.83263703872241, 'secim_ayrik_norm': np.float64(0.5513)}
+{'tur': 3, 'veri': 64526, 'kayip': 1.1395, 'secim_ayrik': -41.149809177353234, 'secim_yumusak': 126.87263743350799, 'secim_ayrik_norm': np.float64(0.3246)}
+{'tur': 4, 'veri': 69653, 'kayip': 1.1616, 'secim_ayrik': 107.79602641884173, 'secim_yumusak': 105.2723766303858, 'secim_ayrik_norm': np.float64(0.6595)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau4_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 117.69716524719144,
+  "test_R_std": 137.49384959416884,
+  "test_norm": 0.6818,
+  "esik_090_gecti": false,
+  "bc_secim_norm": -0.3173,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 64 --tau 4 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1745, 'secim_ayrik': -56.19962269681345, 'secim_yumusak': 98.21981906311566, 'secim_ayrik_norm': np.float64(0.2907)}
+{'tur': 1, 'veri': 54971, 'kayip': 1.1473, 'secim_ayrik': 24.5395929686006, 'secim_yumusak': 101.8435282020931, 'secim_ayrik_norm': np.float64(0.4723)}
+{'tur': 2, 'veri': 58276, 'kayip': 1.1505, 'secim_ayrik': 120.37429787789654, 'secim_yumusak': 128.90092109056965, 'secim_ayrik_norm': np.float64(0.6878)}
+{'tur': 3, 'veri': 64557, 'kayip': 1.1891, 'secim_ayrik': 168.85189246125435, 'secim_yumusak': 95.97567729649947, 'secim_ayrik_norm': np.float64(0.7968)}
+{'tur': 4, 'veri': 70538, 'kayip': 1.1548, 'secim_ayrik': 146.04338601347416, 'secim_yumusak': 119.78344266888516, 'secim_ayrik_norm': np.float64(0.7455)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau4_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 180.98923366007477,
+  "test_R_std": 135.68535152012356,
+  "test_norm": 0.8241,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.2907,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 64 --tau 4 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.163, 'secim_ayrik': -29.64841337927512, 'secim_yumusak': 117.77240104227377, 'secim_ayrik_norm': np.float64(0.3504)}
+{'tur': 1, 'veri': 54633, 'kayip': 1.1546, 'secim_ayrik': -40.119956749244636, 'secim_yumusak': 64.06525898422086, 'secim_ayrik_norm': np.float64(0.3269)}
+{'tur': 2, 'veri': 57809, 'kayip': 1.1989, 'secim_ayrik': 99.6966952984678, 'secim_yumusak': 111.03112953958727, 'secim_ayrik_norm': np.float64(0.6413)}
+{'tur': 3, 'veri': 63094, 'kayip': 1.1394, 'secim_ayrik': 58.34312176340161, 'secim_yumusak': 111.17598824386681, 'secim_ayrik_norm': np.float64(0.5483)}
+{'tur': 4, 'veri': 68268, 'kayip': 1.1428, 'secim_ayrik': 115.78194879365996, 'secim_yumusak': 128.69471115628153, 'secim_ayrik_norm': np.float64(0.6775)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau4_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 119.60207142274359,
+  "test_R_std": 162.46417160624623,
+  "test_norm": 0.686,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.3504,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 64 --tau 8 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1996, 'secim_ayrik': -16.329878812514494, 'secim_yumusak': 52.13840747722375, 'secim_ayrik_norm': np.float64(0.3804)}
+{'tur': 1, 'veri': 56125, 'kayip': 1.228, 'secim_ayrik': -14.038722908924203, 'secim_yumusak': 74.14563390537641, 'secim_ayrik_norm': np.float64(0.3855)}
+{'tur': 2, 'veri': 60628, 'kayip': 1.2154, 'secim_ayrik': 68.43640497993968, 'secim_yumusak': 102.01545743299637, 'secim_ayrik_norm': np.float64(0.571)}
+{'tur': 3, 'veri': 65636, 'kayip': 1.2258, 'secim_ayrik': -5.792873855503284, 'secim_yumusak': 16.790210117340973, 'secim_ayrik_norm': np.float64(0.4041)}
+{'tur': 4, 'veri': 69878, 'kayip': 1.1949, 'secim_ayrik': -30.244161786896303, 'secim_yumusak': 27.329965088038584, 'secim_ayrik_norm': np.float64(0.3491)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau8_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 41.16730609170716,
+  "test_R_std": 122.80801783358257,
+  "test_norm": 0.5097,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.3804,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 64 --tau 8 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.2201, 'secim_ayrik': 41.629361656131934, 'secim_yumusak': 51.618819534102556, 'secim_ayrik_norm': np.float64(0.5107)}
+{'tur': 1, 'veri': 56685, 'kayip': 1.1877, 'secim_ayrik': -163.81528199138037, 'secim_yumusak': -144.42901936317986, 'secim_ayrik_norm': np.float64(0.0487)}
+{'tur': 2, 'veri': 60516, 'kayip': 1.1829, 'secim_ayrik': -104.26859700416922, 'secim_yumusak': -31.009373382811514, 'secim_ayrik_norm': np.float64(0.1826)}
+{'tur': 3, 'veri': 66065, 'kayip': 1.2206, 'secim_ayrik': -143.2669253069457, 'secim_yumusak': -66.17098165817454, 'secim_ayrik_norm': np.float64(0.0949)}
+{'tur': 4, 'veri': 69500, 'kayip': 1.228, 'secim_ayrik': -123.20857232683825, 'secim_yumusak': -83.00146077140029, 'secim_ayrik_norm': np.float64(0.14)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau8_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 54.1004633005064,
+  "test_R_std": 147.20344734821686,
+  "test_norm": 0.5387,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.5107,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 64 --tau 8 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.2094, 'secim_ayrik': -90.9544872481422, 'secim_yumusak': 49.63478512729981, 'secim_ayrik_norm': np.float64(0.2126)}
+{'tur': 1, 'veri': 55372, 'kayip': 1.2167, 'secim_ayrik': 113.43363744953615, 'secim_yumusak': 91.23607072758823, 'secim_ayrik_norm': np.float64(0.6722)}
+{'tur': 2, 'veri': 60903, 'kayip': 1.2214, 'secim_ayrik': 6.192284998643911, 'secim_yumusak': 94.8708446350711, 'secim_ayrik_norm': np.float64(0.431)}
+{'tur': 3, 'veri': 66590, 'kayip': 1.1974, 'secim_ayrik': 28.048679329821397, 'secim_yumusak': 78.43095635326587, 'secim_ayrik_norm': np.float64(0.4802)}
+{'tur': 4, 'veri': 71806, 'kayip': 1.2101, 'secim_ayrik': -53.833379366551796, 'secim_yumusak': 50.02992258140071, 'secim_ayrik_norm': np.float64(0.296)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau8_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 1,
+  "test_R": 101.83663889218329,
+  "test_R_std": 121.31386266066028,
+  "test_norm": 0.6461,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.2126,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 128 --tau 2 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1082, 'secim_ayrik': -5.515047120088693, 'secim_yumusak': 175.85463958688203, 'secim_ayrik_norm': np.float64(0.4047)}
+{'tur': 1, 'veri': 54981, 'kayip': 1.1091, 'secim_ayrik': -6.36003191854488, 'secim_yumusak': 234.07135608131736, 'secim_ayrik_norm': np.float64(0.4028)}
+{'tur': 2, 'veri': 60085, 'kayip': 1.0629, 'secim_ayrik': 159.3958018711466, 'secim_yumusak': 243.6853736845969, 'secim_ayrik_norm': np.float64(0.7755)}
+{'tur': 3, 'veri': 65917, 'kayip': 1.0087, 'secim_ayrik': 188.5124636353965, 'secim_yumusak': 229.3623836469382, 'secim_ayrik_norm': np.float64(0.841)}
+{'tur': 4, 'veri': 71410, 'kayip': 1.0087, 'secim_ayrik': 68.13366960883545, 'secim_yumusak': 236.98388683088052, 'secim_ayrik_norm': np.float64(0.5703)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau2_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 192.21431959435512,
+  "test_R_std": 112.49560768593773,
+  "test_norm": 0.8493,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.4047,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 128 --tau 2 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1361, 'secim_ayrik': -45.621147425209536, 'secim_yumusak': 215.04707894395037, 'secim_ayrik_norm': np.float64(0.3145)}
+{'tur': 1, 'veri': 53285, 'kayip': 1.0376, 'secim_ayrik': 50.863271531895776, 'secim_yumusak': 241.51076542735962, 'secim_ayrik_norm': np.float64(0.5315)}
+{'tur': 2, 'veri': 58082, 'kayip': 1.0953, 'secim_ayrik': 140.02034577773463, 'secim_yumusak': 245.40537369394463, 'secim_ayrik_norm': np.float64(0.732)}
+{'tur': 3, 'veri': 63156, 'kayip': 1.0464, 'secim_ayrik': 201.87634720695834, 'secim_yumusak': 237.59260069907043, 'secim_ayrik_norm': np.float64(0.8711)}
+{'tur': 4, 'veri': 69759, 'kayip': 1.0331, 'secim_ayrik': 169.06880192208803, 'secim_yumusak': 239.6473398317954, 'secim_ayrik_norm': np.float64(0.7973)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau2_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 199.25474932101744,
+  "test_R_std": 103.345525350772,
+  "test_norm": 0.8652,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.3145,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 128 --tau 2 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1251, 'secim_ayrik': -247.5127246972311, 'secim_yumusak': 198.00020822640872, 'secim_ayrik_norm': np.float64(-0.1395)}
+{'tur': 1, 'veri': 54912, 'kayip': 1.0478, 'secim_ayrik': 154.58353633230436, 'secim_yumusak': 233.31831597066514, 'secim_ayrik_norm': np.float64(0.7647)}
+{'tur': 2, 'veri': 60482, 'kayip': 1.0562, 'secim_ayrik': 104.25711853400365, 'secim_yumusak': 226.5683089401515, 'secim_ayrik_norm': np.float64(0.6515)}
+{'tur': 3, 'veri': 65244, 'kayip': 1.0473, 'secim_ayrik': 174.32698920113555, 'secim_yumusak': 216.60749163079302, 'secim_ayrik_norm': np.float64(0.8091)}
+{'tur': 4, 'veri': 70819, 'kayip': 1.0301, 'secim_ayrik': 202.53260600229044, 'secim_yumusak': 226.11979177692436, 'secim_ayrik_norm': np.float64(0.8725)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau2_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 223.57712311992228,
+  "test_R_std": 89.6878115171732,
+  "test_norm": 0.9199,
+  "esik_090_gecti": true,
+  "bc_secim_norm": -0.1395,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 128 --tau 4 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1215, 'secim_ayrik': 10.329191237986763, 'secim_yumusak': 162.46648074262217, 'secim_ayrik_norm': np.float64(0.4403)}
+{'tur': 1, 'veri': 55492, 'kayip': 1.119, 'secim_ayrik': 63.755918613427184, 'secim_yumusak': 184.8043854540485, 'secim_ayrik_norm': np.float64(0.5605)}
+{'tur': 2, 'veri': 59686, 'kayip': 1.0954, 'secim_ayrik': 58.99648188079456, 'secim_yumusak': 245.7393668051451, 'secim_ayrik_norm': np.float64(0.5498)}
+{'tur': 3, 'veri': 64142, 'kayip': 1.0878, 'secim_ayrik': 173.0452627932279, 'secim_yumusak': 227.13098090154864, 'secim_ayrik_norm': np.float64(0.8062)}
+{'tur': 4, 'veri': 70248, 'kayip': 1.0561, 'secim_ayrik': 212.06128783218813, 'secim_yumusak': 204.86432602111597, 'secim_ayrik_norm': np.float64(0.894)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau4_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 193.27118172580708,
+  "test_R_std": 114.15100917320322,
+  "test_norm": 0.8517,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.4403,
+  "sure_dk": 0.5
+}
+=== LunarLander-v3 --width 128 --tau 4 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1454, 'secim_ayrik': -108.27290987846781, 'secim_yumusak': 167.9368602042475, 'secim_ayrik_norm': np.float64(0.1736)}
+{'tur': 1, 'veri': 54868, 'kayip': 1.1139, 'secim_ayrik': 155.558062644159, 'secim_yumusak': 188.52227984958202, 'secim_ayrik_norm': np.float64(0.7669)}
+{'tur': 2, 'veri': 61007, 'kayip': 1.0614, 'secim_ayrik': 185.81183975254407, 'secim_yumusak': 223.53619288926217, 'secim_ayrik_norm': np.float64(0.8349)}
+{'tur': 3, 'veri': 66577, 'kayip': 1.0809, 'secim_ayrik': 190.62111893794815, 'secim_yumusak': 239.64488466993836, 'secim_ayrik_norm': np.float64(0.8457)}
+{'tur': 4, 'veri': 72038, 'kayip': 1.095, 'secim_ayrik': 198.7222321190615, 'secim_yumusak': 226.32824189107873, 'secim_ayrik_norm': np.float64(0.864)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau4_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 198.65503754937163,
+  "test_R_std": 108.55574344255325,
+  "test_norm": 0.8638,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1736,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 128 --tau 4 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1343, 'secim_ayrik': -70.69257103267095, 'secim_yumusak': 164.46011140429357, 'secim_ayrik_norm': np.float64(0.2581)}
+{'tur': 1, 'veri': 55458, 'kayip': 1.1217, 'secim_ayrik': 169.05465580123172, 'secim_yumusak': 218.9625185326045, 'secim_ayrik_norm': np.float64(0.7972)}
+{'tur': 2, 'veri': 61108, 'kayip': 1.1089, 'secim_ayrik': 110.50910292580218, 'secim_yumusak': 223.70422044571058, 'secim_ayrik_norm': np.float64(0.6656)}
+{'tur': 3, 'veri': 66950, 'kayip': 1.0972, 'secim_ayrik': 202.87498692398225, 'secim_yumusak': 224.5519695532024, 'secim_ayrik_norm': np.float64(0.8733)}
+{'tur': 4, 'veri': 73181, 'kayip': 1.0805, 'secim_ayrik': 205.56548167220708, 'secim_yumusak': 236.43551052600912, 'secim_ayrik_norm': np.float64(0.8794)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau4_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 207.5970978519912,
+  "test_R_std": 101.46925687852807,
+  "test_norm": 0.8839,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.2581,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 128 --tau 8 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1509, 'secim_ayrik': 58.81222108043098, 'secim_yumusak': 165.13127536999332, 'secim_ayrik_norm': np.float64(0.5493)}
+{'tur': 1, 'veri': 56235, 'kayip': 1.1472, 'secim_ayrik': 140.5485411790103, 'secim_yumusak': 151.4560079504439, 'secim_ayrik_norm': np.float64(0.7331)}
+{'tur': 2, 'veri': 61498, 'kayip': 1.1392, 'secim_ayrik': 197.9550779564365, 'secim_yumusak': 176.91313825257276, 'secim_ayrik_norm': np.float64(0.8622)}
+{'tur': 3, 'veri': 67426, 'kayip': 1.1394, 'secim_ayrik': 191.44390677247367, 'secim_yumusak': 175.02575079083414, 'secim_ayrik_norm': np.float64(0.8476)}
+{'tur': 4, 'veri': 73354, 'kayip': 1.175, 'secim_ayrik': 174.98453141994844, 'secim_yumusak': 218.86042994993684, 'secim_ayrik_norm': np.float64(0.8106)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau8_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 216.48975144230428,
+  "test_R_std": 93.30931530055496,
+  "test_norm": 0.9039,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.5493,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 128 --tau 8 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1741, 'secim_ayrik': 74.66036307755395, 'secim_yumusak': 194.46733968023509, 'secim_ayrik_norm': np.float64(0.585)}
+{'tur': 1, 'veri': 56231, 'kayip': 1.1683, 'secim_ayrik': 117.75989671821667, 'secim_yumusak': 144.93206285045943, 'secim_ayrik_norm': np.float64(0.6819)}
+{'tur': 2, 'veri': 61792, 'kayip': 1.1267, 'secim_ayrik': 164.98529060143426, 'secim_yumusak': 202.36212413533147, 'secim_ayrik_norm': np.float64(0.7881)}
+{'tur': 3, 'veri': 67260, 'kayip': 1.173, 'secim_ayrik': 181.53433599112932, 'secim_yumusak': 170.7093670179983, 'secim_ayrik_norm': np.float64(0.8253)}
+{'tur': 4, 'veri': 73010, 'kayip': 1.1528, 'secim_ayrik': 181.01128331681593, 'secim_yumusak': 154.41783703214614, 'secim_ayrik_norm': np.float64(0.8241)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau8_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 168.76429617133076,
+  "test_R_std": 121.08449200378693,
+  "test_norm": 0.7966,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.585,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 128 --tau 8 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1596, 'secim_ayrik': 31.931292914837524, 'secim_yumusak': 186.36384048588272, 'secim_ayrik_norm': np.float64(0.4889)}
+{'tur': 1, 'veri': 55889, 'kayip': 1.1695, 'secim_ayrik': 90.65060171450665, 'secim_yumusak': 145.34734747686136, 'secim_ayrik_norm': np.float64(0.6209)}
+{'tur': 2, 'veri': 61074, 'kayip': 1.1252, 'secim_ayrik': 175.18226124058285, 'secim_yumusak': 202.31771521553526, 'secim_ayrik_norm': np.float64(0.811)}
+{'tur': 3, 'veri': 67847, 'kayip': 1.1723, 'secim_ayrik': 131.74738007362325, 'secim_yumusak': 141.5159346298766, 'secim_ayrik_norm': np.float64(0.7134)}
+{'tur': 4, 'veri': 73801, 'kayip': 1.1522, 'secim_ayrik': 197.2231030108056, 'secim_yumusak': 155.0103612631032, 'secim_ayrik_norm': np.float64(0.8606)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau8_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 212.52972804106125,
+  "test_R_std": 102.33846058705069,
+  "test_norm": 0.895,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.4889,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 2 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.0974, 'secim_ayrik': -118.87118040137084, 'secim_yumusak': 227.54565050614553, 'secim_ayrik_norm': np.float64(0.1498)}
+{'tur': 1, 'veri': 52734, 'kayip': 1.0151, 'secim_ayrik': -177.46850804974886, 'secim_yumusak': 235.66435565128137, 'secim_ayrik_norm': np.float64(0.018)}
+{'tur': 2, 'veri': 55956, 'kayip': 1.0137, 'secim_ayrik': -42.53218418558943, 'secim_yumusak': 229.18078335478964, 'secim_ayrik_norm': np.float64(0.3214)}
+{'tur': 3, 'veri': 60584, 'kayip': 1.0241, 'secim_ayrik': 38.82728811738268, 'secim_yumusak': 245.2892736929487, 'secim_ayrik_norm': np.float64(0.5044)}
+{'tur': 4, 'veri': 64337, 'kayip': 1.0284, 'secim_ayrik': 104.16178647169916, 'secim_yumusak': 242.05849033511527, 'secim_ayrik_norm': np.float64(0.6513)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau2_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 89.88657429003356,
+  "test_R_std": 231.09323747894211,
+  "test_norm": 0.6192,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1498,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 2 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1266, 'secim_ayrik': -78.3064402505134, 'secim_yumusak': 234.45957412113705, 'secim_ayrik_norm': np.float64(0.241)}
+{'tur': 1, 'veri': 53873, 'kayip': 1.051, 'secim_ayrik': -53.83354302380625, 'secim_yumusak': 230.50733789910635, 'secim_ayrik_norm': np.float64(0.296)}
+{'tur': 2, 'veri': 57370, 'kayip': 1.0395, 'secim_ayrik': -31.439967582814017, 'secim_yumusak': 233.43679276963965, 'secim_ayrik_norm': np.float64(0.3464)}
+{'tur': 3, 'veri': 61266, 'kayip': 1.0714, 'secim_ayrik': 100.26293047018939, 'secim_yumusak': 240.62794237677747, 'secim_ayrik_norm': np.float64(0.6426)}
+{'tur': 4, 'veri': 65211, 'kayip': 1.0577, 'secim_ayrik': 124.71734502109658, 'secim_yumusak': 233.08838992403417, 'secim_ayrik_norm': np.float64(0.6975)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau2_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 108.57148540283106,
+  "test_R_std": 145.33215247049282,
+  "test_norm": 0.6612,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.241,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 2 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1151, 'secim_ayrik': -204.67023858086574, 'secim_yumusak': 245.48092373147384, 'secim_ayrik_norm': np.float64(-0.0432)}
+{'tur': 1, 'veri': 53197, 'kayip': 1.0905, 'secim_ayrik': 115.03390051441039, 'secim_yumusak': 243.51857760761993, 'secim_ayrik_norm': np.float64(0.6758)}
+{'tur': 2, 'veri': 57898, 'kayip': 1.0365, 'secim_ayrik': 140.64322150858447, 'secim_yumusak': 238.90950217722693, 'secim_ayrik_norm': np.float64(0.7334)}
+{'tur': 3, 'veri': 62542, 'kayip': 1.0545, 'secim_ayrik': 94.26751255210606, 'secim_yumusak': 239.42741619590274, 'secim_ayrik_norm': np.float64(0.6291)}
+{'tur': 4, 'veri': 66736, 'kayip': 1.0281, 'secim_ayrik': 136.8822902729189, 'secim_yumusak': 239.68032917571378, 'secim_ayrik_norm': np.float64(0.7249)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau2_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 75.51769339457874,
+  "test_R_std": 242.39775306731315,
+  "test_norm": 0.5869,
+  "esik_090_gecti": false,
+  "bc_secim_norm": -0.0432,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 4 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.102, 'secim_ayrik': -80.62944334243566, 'secim_yumusak': 225.99304755444516, 'secim_ayrik_norm': np.float64(0.2358)}
+{'tur': 1, 'veri': 54324, 'kayip': 1.0604, 'secim_ayrik': 153.37573641921665, 'secim_yumusak': 233.6473583460852, 'secim_ayrik_norm': np.float64(0.762)}
+{'tur': 2, 'veri': 60061, 'kayip': 1.0799, 'secim_ayrik': 180.93759910001737, 'secim_yumusak': 234.36298924254342, 'secim_ayrik_norm': np.float64(0.824)}
+{'tur': 3, 'veri': 65585, 'kayip': 1.1196, 'secim_ayrik': 199.80210296139873, 'secim_yumusak': 243.74302764029878, 'secim_ayrik_norm': np.float64(0.8664)}
+{'tur': 4, 'veri': 71613, 'kayip': 1.0069, 'secim_ayrik': 214.2068273027858, 'secim_yumusak': 240.14942704222645, 'secim_ayrik_norm': np.float64(0.8988)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau4_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 224.14972585503173,
+  "test_R_std": 94.71838489722037,
+  "test_norm": 0.9211,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.2358,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 4 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1291, 'secim_ayrik': 71.88027063019943, 'secim_yumusak': 235.23426232567365, 'secim_ayrik_norm': np.float64(0.5787)}
+{'tur': 1, 'veri': 55698, 'kayip': 1.0575, 'secim_ayrik': 203.77607085304885, 'secim_yumusak': 222.25301713179752, 'secim_ayrik_norm': np.float64(0.8753)}
+{'tur': 2, 'veri': 61933, 'kayip': 1.0883, 'secim_ayrik': 189.35913930024387, 'secim_yumusak': 220.64738969583988, 'secim_ayrik_norm': np.float64(0.8429)}
+{'tur': 3, 'veri': 68757, 'kayip': 1.0541, 'secim_ayrik': 186.80923972732103, 'secim_yumusak': 234.07365253646523, 'secim_ayrik_norm': np.float64(0.8372)}
+{'tur': 4, 'veri': 75033, 'kayip': 1.0383, 'secim_ayrik': 215.6712928828898, 'secim_yumusak': 235.90842126124883, 'secim_ayrik_norm': np.float64(0.9021)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau4_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 185.15065028958477,
+  "test_R_std": 128.37073721928962,
+  "test_norm": 0.8334,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.5787,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 4 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.117, 'secim_ayrik': -41.190233368487846, 'secim_yumusak': 208.54316315745345, 'secim_ayrik_norm': np.float64(0.3245)}
+{'tur': 1, 'veri': 55681, 'kayip': 1.0567, 'secim_ayrik': 195.37692949237888, 'secim_yumusak': 217.98920580609865, 'secim_ayrik_norm': np.float64(0.8564)}
+{'tur': 2, 'veri': 61079, 'kayip': 1.0666, 'secim_ayrik': 189.1662523093322, 'secim_yumusak': 227.29236828276217, 'secim_ayrik_norm': np.float64(0.8425)}
+{'tur': 3, 'veri': 66836, 'kayip': 1.0623, 'secim_ayrik': 189.83458249531915, 'secim_yumusak': 233.4857926359253, 'secim_ayrik_norm': np.float64(0.844)}
+{'tur': 4, 'veri': 72813, 'kayip': 1.0395, 'secim_ayrik': 204.71386537808246, 'secim_yumusak': 246.18508897053252, 'secim_ayrik_norm': np.float64(0.8774)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau4_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 199.89853214495906,
+  "test_R_std": 99.92930662336099,
+  "test_norm": 0.8666,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.3245,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 8 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1155, 'secim_ayrik': 187.52855351646178, 'secim_yumusak': 185.8035686411165, 'secim_ayrik_norm': np.float64(0.8388)}
+{'tur': 1, 'veri': 55806, 'kayip': 1.0673, 'secim_ayrik': 181.84545056082476, 'secim_yumusak': 183.29733052908878, 'secim_ayrik_norm': np.float64(0.826)}
+{'tur': 2, 'veri': 62440, 'kayip': 1.0985, 'secim_ayrik': 152.86823678825823, 'secim_yumusak': 211.26075880071073, 'secim_ayrik_norm': np.float64(0.7608)}
+{'tur': 3, 'veri': 68280, 'kayip': 1.1112, 'secim_ayrik': 200.0229522743414, 'secim_yumusak': 233.19293446193, 'secim_ayrik_norm': np.float64(0.8669)}
+{'tur': 4, 'veri': 75094, 'kayip': 1.0916, 'secim_ayrik': 218.10159007089757, 'secim_yumusak': 227.98316262294261, 'secim_ayrik_norm': np.float64(0.9075)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau8_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 234.20112254349922,
+  "test_R_std": 78.51849001770383,
+  "test_norm": 0.9437,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.8388,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 8 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1407, 'secim_ayrik': 147.03590791707103, 'secim_yumusak': 174.52649939423785, 'secim_ayrik_norm': np.float64(0.7477)}
+{'tur': 1, 'veri': 55759, 'kayip': 1.1024, 'secim_ayrik': 181.37415508706556, 'secim_yumusak': 198.1600236929892, 'secim_ayrik_norm': np.float64(0.825)}
+{'tur': 2, 'veri': 61866, 'kayip': 1.108, 'secim_ayrik': 196.50133112561386, 'secim_yumusak': 224.19030506464134, 'secim_ayrik_norm': np.float64(0.859)}
+{'tur': 3, 'veri': 67644, 'kayip': 1.0956, 'secim_ayrik': 200.73186718032363, 'secim_yumusak': 217.43867586040133, 'secim_ayrik_norm': np.float64(0.8685)}
+{'tur': 4, 'veri': 73732, 'kayip': 1.1435, 'secim_ayrik': 199.58054634692692, 'secim_yumusak': 222.51496788958994, 'secim_ayrik_norm': np.float64(0.8659)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau8_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 221.57281931795387,
+  "test_R_std": 89.11024972730897,
+  "test_norm": 0.9153,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.7477,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 8 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1262, 'secim_ayrik': 248.81474389410974, 'secim_yumusak': 211.28980028526956, 'secim_ayrik_norm': np.float64(0.9766)}
+{'tur': 1, 'veri': 55746, 'kayip': 1.0783, 'secim_ayrik': 230.67591249897836, 'secim_yumusak': 226.12093836634133, 'secim_ayrik_norm': np.float64(0.9358)}
+{'tur': 2, 'veri': 61614, 'kayip': 1.1147, 'secim_ayrik': 221.40085026133073, 'secim_yumusak': 229.0713599414197, 'secim_ayrik_norm': np.float64(0.915)}
+{'tur': 3, 'veri': 68319, 'kayip': 1.1027, 'secim_ayrik': 239.05975764672993, 'secim_yumusak': 236.2408296243388, 'secim_ayrik_norm': np.float64(0.9547)}
+{'tur': 4, 'veri': 74359, 'kayip': 1.1137, 'secim_ayrik': 214.57329237324137, 'secim_yumusak': 226.7178712621873, 'secim_ayrik_norm': np.float64(0.8996)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau8_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 230.30738949520324,
+  "test_R_std": 83.36770375264653,
+  "test_norm": 0.935,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9766,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 2 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.095, 'secim_ayrik': 65.58278645975352, 'secim_yumusak': 242.66431121074595, 'secim_ayrik_norm': np.float64(0.5646)}
+{'tur': 1, 'veri': 55826, 'kayip': 1.0984, 'secim_ayrik': -23.244201737423136, 'secim_yumusak': 217.4082968690819, 'secim_ayrik_norm': np.float64(0.3648)}
+{'tur': 2, 'veri': 60144, 'kayip': 1.0053, 'secim_ayrik': -7.922443597252652, 'secim_yumusak': 205.72551944924362, 'secim_ayrik_norm': np.float64(0.3993)}
+{'tur': 3, 'veri': 63339, 'kayip': 1.0093, 'secim_ayrik': -18.377133100549287, 'secim_yumusak': 223.30533769886085, 'secim_ayrik_norm': np.float64(0.3758)}
+{'tur': 4, 'veri': 65645, 'kayip': 0.9858, 'secim_ayrik': 88.74469906116259, 'secim_yumusak': 227.39654179086105, 'secim_ayrik_norm': np.float64(0.6167)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau2_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 51.23774867313761,
+  "test_R_std": 145.58668281024055,
+  "test_norm": 0.5323,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.5646,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 2 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1245, 'secim_ayrik': -26.687421031087, 'secim_yumusak': 224.03851145174477, 'secim_ayrik_norm': np.float64(0.3571)}
+{'tur': 1, 'veri': 54698, 'kayip': 1.0759, 'secim_ayrik': -112.98897635621002, 'secim_yumusak': 232.8879071131011, 'secim_ayrik_norm': np.float64(0.163)}
+{'tur': 2, 'veri': 56348, 'kayip': 1.031, 'secim_ayrik': 15.632955566489736, 'secim_yumusak': 214.10992105894795, 'secim_ayrik_norm': np.float64(0.4522)}
+{'tur': 3, 'veri': 59734, 'kayip': 1.0453, 'secim_ayrik': 79.22915349076126, 'secim_yumusak': 227.15341509467117, 'secim_ayrik_norm': np.float64(0.5953)}
+{'tur': 4, 'veri': 64676, 'kayip': 1.0132, 'secim_ayrik': -21.295159694100604, 'secim_yumusak': 242.8941813840472, 'secim_ayrik_norm': np.float64(0.3692)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau2_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 59.099495008671035,
+  "test_R_std": 160.7202272060011,
+  "test_norm": 0.55,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.3571,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 2 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1139, 'secim_ayrik': 6.305719483818852, 'secim_yumusak': 236.16369437739849, 'secim_ayrik_norm': np.float64(0.4313)}
+{'tur': 1, 'veri': 55044, 'kayip': 1.0673, 'secim_ayrik': -63.270907885085855, 'secim_yumusak': 228.26850810628267, 'secim_ayrik_norm': np.float64(0.2748)}
+{'tur': 2, 'veri': 58985, 'kayip': 1.027, 'secim_ayrik': 132.02884608419174, 'secim_yumusak': 219.5480540386422, 'secim_ayrik_norm': np.float64(0.714)}
+{'tur': 3, 'veri': 62846, 'kayip': 1.0398, 'secim_ayrik': -13.045791827898343, 'secim_yumusak': 240.66276947660737, 'secim_ayrik_norm': np.float64(0.3877)}
+{'tur': 4, 'veri': 65605, 'kayip': 1.0056, 'secim_ayrik': 91.42169105249936, 'secim_yumusak': 248.76492182761925, 'secim_ayrik_norm': np.float64(0.6227)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau2_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 101.17327972997886,
+  "test_R_std": 138.52612016109856,
+  "test_norm": 0.6446,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.4313,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 4 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.0967, 'secim_ayrik': 41.56187397878194, 'secim_yumusak': 242.33756148467273, 'secim_ayrik_norm': np.float64(0.5105)}
+{'tur': 1, 'veri': 55339, 'kayip': 1.1419, 'secim_ayrik': 17.815349575871316, 'secim_yumusak': 211.33076100116625, 'secim_ayrik_norm': np.float64(0.4571)}
+{'tur': 2, 'veri': 60870, 'kayip': 1.0269, 'secim_ayrik': 161.26262606185273, 'secim_yumusak': 248.04620567531515, 'secim_ayrik_norm': np.float64(0.7797)}
+{'tur': 3, 'veri': 66487, 'kayip': 1.0086, 'secim_ayrik': 145.27042004693752, 'secim_yumusak': 244.17152385640875, 'secim_ayrik_norm': np.float64(0.7438)}
+{'tur': 4, 'veri': 71551, 'kayip': 0.9949, 'secim_ayrik': 166.98911235967694, 'secim_yumusak': 242.13265992622112, 'secim_ayrik_norm': np.float64(0.7926)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau4_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 189.76810367119094,
+  "test_R_std": 117.15324246314566,
+  "test_norm": 0.8438,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.5105,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 4 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1253, 'secim_ayrik': 67.95274944774391, 'secim_yumusak': 229.91553225941797, 'secim_ayrik_norm': np.float64(0.5699)}
+{'tur': 1, 'veri': 55351, 'kayip': 1.0826, 'secim_ayrik': 66.93815169327233, 'secim_yumusak': 226.5792747050599, 'secim_ayrik_norm': np.float64(0.5676)}
+{'tur': 2, 'veri': 60683, 'kayip': 1.0383, 'secim_ayrik': 128.21900124995813, 'secim_yumusak': 231.19352131196032, 'secim_ayrik_norm': np.float64(0.7054)}
+{'tur': 3, 'veri': 66309, 'kayip': 1.0232, 'secim_ayrik': 167.06325486336402, 'secim_yumusak': 249.7344810890849, 'secim_ayrik_norm': np.float64(0.7928)}
+{'tur': 4, 'veri': 71018, 'kayip': 1.0204, 'secim_ayrik': 148.2126156229091, 'secim_yumusak': 233.29534162630634, 'secim_ayrik_norm': np.float64(0.7504)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau4_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 119.29410004917237,
+  "test_R_std": 197.83509948382323,
+  "test_norm": 0.6853,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.5699,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 4 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1143, 'secim_ayrik': 103.37090514347611, 'secim_yumusak': 227.45768508514473, 'secim_ayrik_norm': np.float64(0.6495)}
+{'tur': 1, 'veri': 54691, 'kayip': 1.0664, 'secim_ayrik': 76.83833025426622, 'secim_yumusak': 253.77291108280784, 'secim_ayrik_norm': np.float64(0.5899)}
+{'tur': 2, 'veri': 59167, 'kayip': 1.0103, 'secim_ayrik': 70.2191416306234, 'secim_yumusak': 230.9039434905946, 'secim_ayrik_norm': np.float64(0.575)}
+{'tur': 3, 'veri': 62076, 'kayip': 1.0431, 'secim_ayrik': 68.38005317731312, 'secim_yumusak': 235.6006480659866, 'secim_ayrik_norm': np.float64(0.5709)}
+{'tur': 4, 'veri': 65211, 'kayip': 1.0058, 'secim_ayrik': 150.10547359556708, 'secim_yumusak': 238.47066417936614, 'secim_ayrik_norm': np.float64(0.7546)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau4_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 165.9400918107468,
+  "test_R_std": 125.12560432163339,
+  "test_norm": 0.7902,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.6495,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 8 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1004, 'secim_ayrik': 163.3193445978155, 'secim_yumusak': 228.3330959323894, 'secim_ayrik_norm': np.float64(0.7844)}
+{'tur': 1, 'veri': 56563, 'kayip': 1.117, 'secim_ayrik': 196.34406667482963, 'secim_yumusak': 241.0093440324772, 'secim_ayrik_norm': np.float64(0.8586)}
+{'tur': 2, 'veri': 62114, 'kayip': 1.0461, 'secim_ayrik': 222.45099876193436, 'secim_yumusak': 245.77161522919099, 'secim_ayrik_norm': np.float64(0.9173)}
+{'tur': 3, 'veri': 68475, 'kayip': 1.0727, 'secim_ayrik': 217.28059084576563, 'secim_yumusak': 247.36613826597207, 'secim_ayrik_norm': np.float64(0.9057)}
+{'tur': 4, 'veri': 74319, 'kayip': 1.0825, 'secim_ayrik': 220.3767472414038, 'secim_yumusak': 249.61050637807824, 'secim_ayrik_norm': np.float64(0.9127)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau8_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 206.07137825682202,
+  "test_R_std": 100.29672273176274,
+  "test_norm": 0.8805,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.7844,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 8 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1271, 'secim_ayrik': 188.810692053446, 'secim_yumusak': 240.59942827097996, 'secim_ayrik_norm': np.float64(0.8417)}
+{'tur': 1, 'veri': 56153, 'kayip': 1.1389, 'secim_ayrik': 231.27463594877113, 'secim_yumusak': 236.56653782946987, 'secim_ayrik_norm': np.float64(0.9372)}
+{'tur': 2, 'veri': 63149, 'kayip': 1.1176, 'secim_ayrik': 242.15147789377662, 'secim_yumusak': 245.40784985915917, 'secim_ayrik_norm': np.float64(0.9616)}
+{'tur': 3, 'veri': 69177, 'kayip': 1.0729, 'secim_ayrik': 196.37185311051107, 'secim_yumusak': 245.38678151429954, 'secim_ayrik_norm': np.float64(0.8587)}
+{'tur': 4, 'veri': 74732, 'kayip': 1.0866, 'secim_ayrik': 247.39810819357584, 'secim_yumusak': 234.74375252765714, 'secim_ayrik_norm': np.float64(0.9734)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau8_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 231.15929835937112,
+  "test_R_std": 87.28587589195918,
+  "test_norm": 0.9369,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.8417,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 8 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1152, 'secim_ayrik': -58.66837514672911, 'secim_yumusak': 227.18834546190035, 'secim_ayrik_norm': np.float64(0.2852)}
+{'tur': 1, 'veri': 54721, 'kayip': 1.0781, 'secim_ayrik': 229.6029503299563, 'secim_yumusak': 241.24128411399917, 'secim_ayrik_norm': np.float64(0.9334)}
+{'tur': 2, 'veri': 60935, 'kayip': 1.0921, 'secim_ayrik': 233.6448850367409, 'secim_yumusak': 232.2167210458383, 'secim_ayrik_norm': np.float64(0.9425)}
+{'tur': 3, 'veri': 67880, 'kayip': 1.1186, 'secim_ayrik': 219.2720200615626, 'secim_yumusak': 231.69842872809312, 'secim_ayrik_norm': np.float64(0.9102)}
+{'tur': 4, 'veri': 74639, 'kayip': 1.0675, 'secim_ayrik': 229.6515883522772, 'secim_yumusak': 245.68517570972554, 'secim_ayrik_norm': np.float64(0.9335)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau8_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 231.75416660584062,
+  "test_R_std": 77.89291137754839,
+  "test_norm": 0.9382,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.2852,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 1024 --tau 2 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.0936, 'secim_ayrik': -24.775556230804547, 'secim_yumusak': 232.28665126136102, 'secim_ayrik_norm': np.float64(0.3614)}
+{'tur': 1, 'veri': 55205, 'kayip': 1.0944, 'secim_ayrik': -21.293344511155606, 'secim_yumusak': 227.2861120636063, 'secim_ayrik_norm': np.float64(0.3692)}
+{'tur': 2, 'veri': 59570, 'kayip': 1.0666, 'secim_ayrik': 34.71830160169502, 'secim_yumusak': 246.6860915607436, 'secim_ayrik_norm': np.float64(0.4952)}
+{'tur': 3, 'veri': 62658, 'kayip': 0.9794, 'secim_ayrik': 107.52577868062136, 'secim_yumusak': 227.7504554456461, 'secim_ayrik_norm': np.float64(0.6589)}
+{'tur': 4, 'veri': 68762, 'kayip': 0.9948, 'secim_ayrik': 2.6013444221077777, 'secim_yumusak': 246.08558795237522, 'secim_ayrik_norm': np.float64(0.4229)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau2_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 130.6328387423945,
+  "test_R_std": 138.2360042715634,
+  "test_norm": 0.7108,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.3614,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 1024 --tau 2 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1236, 'secim_ayrik': 36.2562418274317, 'secim_yumusak': 225.31686109436697, 'secim_ayrik_norm': np.float64(0.4986)}
+{'tur': 1, 'veri': 55509, 'kayip': 1.0423, 'secim_ayrik': 182.34296460099168, 'secim_yumusak': 239.43721297834614, 'secim_ayrik_norm': np.float64(0.8271)}
+{'tur': 2, 'veri': 62116, 'kayip': 1.0169, 'secim_ayrik': 144.75700691332563, 'secim_yumusak': 243.52707407187344, 'secim_ayrik_norm': np.float64(0.7426)}
+{'tur': 3, 'veri': 67951, 'kayip': 0.9763, 'secim_ayrik': 95.82436876819605, 'secim_yumusak': 218.87670721569535, 'secim_ayrik_norm': np.float64(0.6326)}
+{'tur': 4, 'veri': 73333, 'kayip': 0.9363, 'secim_ayrik': -14.38054097924618, 'secim_yumusak': 225.05925987279068, 'secim_ayrik_norm': np.float64(0.3847)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau2_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 1,
+  "test_R": 184.38043133074518,
+  "test_R_std": 122.7701141304107,
+  "test_norm": 0.8317,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.4986,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 1024 --tau 2 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1118, 'secim_ayrik': 44.05129119897492, 'secim_yumusak': 228.51279966387995, 'secim_ayrik_norm': np.float64(0.5161)}
+{'tur': 1, 'veri': 55723, 'kayip': 1.0842, 'secim_ayrik': 53.431541082798084, 'secim_yumusak': 224.76295100636887, 'secim_ayrik_norm': np.float64(0.5372)}
+{'tur': 2, 'veri': 59840, 'kayip': 1.0119, 'secim_ayrik': 79.34770406286128, 'secim_yumusak': 240.02396933267374, 'secim_ayrik_norm': np.float64(0.5955)}
+{'tur': 3, 'veri': 64595, 'kayip': 0.9775, 'secim_ayrik': 53.46511049112757, 'secim_yumusak': 240.9919242937797, 'secim_ayrik_norm': np.float64(0.5373)}
+{'tur': 4, 'veri': 67344, 'kayip': 0.9955, 'secim_ayrik': -70.91811366735914, 'secim_yumusak': 228.33243547449027, 'secim_ayrik_norm': np.float64(0.2576)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau2_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 2.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 83.53194461214443,
+  "test_R_std": 145.03938431848567,
+  "test_norm": 0.6049,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.5161,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 1024 --tau 4 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.0941, 'secim_ayrik': 72.26723665868738, 'secim_yumusak': 229.11973324320596, 'secim_ayrik_norm': np.float64(0.5796)}
+{'tur': 1, 'veri': 54485, 'kayip': 1.0879, 'secim_ayrik': 216.92830641868815, 'secim_yumusak': 224.5037913906855, 'secim_ayrik_norm': np.float64(0.9049)}
+{'tur': 2, 'veri': 62333, 'kayip': 1.0609, 'secim_ayrik': 83.59211899546048, 'secim_yumusak': 233.9821216112537, 'secim_ayrik_norm': np.float64(0.6051)}
+{'tur': 3, 'veri': 67325, 'kayip': 1.0517, 'secim_ayrik': 84.540127781222, 'secim_yumusak': 243.30794948866915, 'secim_ayrik_norm': np.float64(0.6072)}
+{'tur': 4, 'veri': 72220, 'kayip': 0.9943, 'secim_ayrik': 68.35704920080208, 'secim_yumusak': 247.23176548466202, 'secim_ayrik_norm': np.float64(0.5708)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau4_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 1,
+  "test_R": 211.50998688648005,
+  "test_R_std": 104.89310051459567,
+  "test_norm": 0.8927,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.5796,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 1024 --tau 4 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1232, 'secim_ayrik': 176.63286435571288, 'secim_yumusak': 225.81155716229182, 'secim_ayrik_norm': np.float64(0.8143)}
+{'tur': 1, 'veri': 54630, 'kayip': 1.1008, 'secim_ayrik': 150.02467868534316, 'secim_yumusak': 242.12457501568625, 'secim_ayrik_norm': np.float64(0.7545)}
+{'tur': 2, 'veri': 59857, 'kayip': 1.0361, 'secim_ayrik': 139.93458150770627, 'secim_yumusak': 236.10102244650875, 'secim_ayrik_norm': np.float64(0.7318)}
+{'tur': 3, 'veri': 65807, 'kayip': 0.9737, 'secim_ayrik': 164.33065834863038, 'secim_yumusak': 224.2383332650366, 'secim_ayrik_norm': np.float64(0.7866)}
+{'tur': 4, 'veri': 71689, 'kayip': 0.9453, 'secim_ayrik': 192.32504849287102, 'secim_yumusak': 236.0288651226794, 'secim_ayrik_norm': np.float64(0.8496)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau4_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 195.77915224473116,
+  "test_R_std": 103.09107171942645,
+  "test_norm": 0.8573,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.8143,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 1024 --tau 4 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1116, 'secim_ayrik': 23.848032071938515, 'secim_yumusak': 241.53267112358947, 'secim_ayrik_norm': np.float64(0.4707)}
+{'tur': 1, 'veri': 54503, 'kayip': 1.1359, 'secim_ayrik': 77.99572845892828, 'secim_yumusak': 219.45765963547728, 'secim_ayrik_norm': np.float64(0.5925)}
+{'tur': 2, 'veri': 58307, 'kayip': 1.0737, 'secim_ayrik': 122.6310007274327, 'secim_yumusak': 240.9687060319564, 'secim_ayrik_norm': np.float64(0.6929)}
+{'tur': 3, 'veri': 63102, 'kayip': 1.0186, 'secim_ayrik': 147.84560929040333, 'secim_yumusak': 241.05634475120985, 'secim_ayrik_norm': np.float64(0.7496)}
+{'tur': 4, 'veri': 68667, 'kayip': 1.0286, 'secim_ayrik': 139.58711303038422, 'secim_yumusak': 249.69605109516112, 'secim_ayrik_norm': np.float64(0.731)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau4_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 121.85446281208219,
+  "test_R_std": 127.67899173627418,
+  "test_norm": 0.6911,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.4707,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 1024 --tau 8 --seed 0 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.0953, 'secim_ayrik': -9.964176297727706, 'secim_yumusak': 226.78959745919943, 'secim_ayrik_norm': np.float64(0.3947)}
+{'tur': 1, 'veri': 55010, 'kayip': 1.0643, 'secim_ayrik': 209.8896466845676, 'secim_yumusak': 236.42314092583064, 'secim_ayrik_norm': np.float64(0.8891)}
+{'tur': 2, 'veri': 60345, 'kayip': 1.0371, 'secim_ayrik': 185.8802311359828, 'secim_yumusak': 241.14380485369094, 'secim_ayrik_norm': np.float64(0.8351)}
+{'tur': 3, 'veri': 66682, 'kayip': 1.0535, 'secim_ayrik': 210.01877115881035, 'secim_yumusak': 256.35796378783886, 'secim_ayrik_norm': np.float64(0.8894)}
+{'tur': 4, 'veri': 72488, 'kayip': 1.0635, 'secim_ayrik': 219.48140331504862, 'secim_yumusak': 236.02639836132235, 'secim_ayrik_norm': np.float64(0.9106)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau8_s0",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 238.642937536251,
+  "test_R_std": 68.70863605226081,
+  "test_norm": 0.9537,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.3947,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 1024 --tau 8 --seed 1 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.124, 'secim_ayrik': 55.41819531699044, 'secim_yumusak': 229.8696532152115, 'secim_ayrik_norm': np.float64(0.5417)}
+{'tur': 1, 'veri': 56443, 'kayip': 1.0977, 'secim_ayrik': 212.2105268341268, 'secim_yumusak': 245.24068670974833, 'secim_ayrik_norm': np.float64(0.8943)}
+{'tur': 2, 'veri': 62052, 'kayip': 1.075, 'secim_ayrik': 238.2297926930964, 'secim_yumusak': 239.6744658642217, 'secim_ayrik_norm': np.float64(0.9528)}
+{'tur': 3, 'veri': 68045, 'kayip': 1.0046, 'secim_ayrik': 231.88533877250435, 'secim_yumusak': 243.62476596269138, 'secim_ayrik_norm': np.float64(0.9385)}
+{'tur': 4, 'veri': 74174, 'kayip': 1.0398, 'secim_ayrik': 203.66935806603175, 'secim_yumusak': 248.38234549644727, 'secim_ayrik_norm': np.float64(0.8751)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau8_s1",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 245.3137327263602,
+  "test_R_std": 63.393699289432064,
+  "test_norm": 0.9687,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.5417,
+  "sure_dk": 0.5
+}
+=== LunarLander-v3 --width 1024 --tau 8 --seed 2 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1117, 'secim_ayrik': 51.65898574305156, 'secim_yumusak': 232.82795721296964, 'secim_ayrik_norm': np.float64(0.5333)}
+{'tur': 1, 'veri': 55165, 'kayip': 1.0532, 'secim_ayrik': 176.2145017606116, 'secim_yumusak': 241.7002950654707, 'secim_ayrik_norm': np.float64(0.8133)}
+{'tur': 2, 'veri': 61661, 'kayip': 1.0785, 'secim_ayrik': 182.327270157102, 'secim_yumusak': 234.0786667982339, 'secim_ayrik_norm': np.float64(0.8271)}
+{'tur': 3, 'veri': 67707, 'kayip': 1.0714, 'secim_ayrik': 223.78208062060338, 'secim_yumusak': 253.04172251555295, 'secim_ayrik_norm': np.float64(0.9203)}
+{'tur': 4, 'veri': 73042, 'kayip': 1.0479, 'secim_ayrik': 234.78886625119347, 'secim_yumusak': 241.58740627813626, 'secim_ayrik_norm': np.float64(0.9451)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau8_s2",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 229.7790381592353,
+  "test_R_std": 88.3585688732259,
+  "test_norm": 0.9338,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.5333,
+  "sure_dk": 0.4
+}
+1. ASAMA BITTI
+LunarLander-v3 lunarlander 64 4
+LunarLander-v3 lunarlander 128 4
+LunarLander-v3 lunarlander 256 8
+LunarLander-v3 lunarlander 512 8
+LunarLander-v3 lunarlander 1024 8
+=== LunarLander-v3 --width 64 --tau 4 --seed 3 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1778, 'secim_ayrik': -127.41945353243085, 'secim_yumusak': 102.59624166293271, 'secim_ayrik_norm': np.float64(0.1306)}
+{'tur': 1, 'veri': 54976, 'kayip': 1.143, 'secim_ayrik': 47.92322077948187, 'secim_yumusak': 96.63827862188765, 'secim_ayrik_norm': np.float64(0.5249)}
+{'tur': 2, 'veri': 59860, 'kayip': 1.1579, 'secim_ayrik': 79.62767430909624, 'secim_yumusak': 133.47499918061376, 'secim_ayrik_norm': np.float64(0.5961)}
+{'tur': 3, 'veri': 65786, 'kayip': 1.1396, 'secim_ayrik': 46.326396882277216, 'secim_yumusak': 119.52662909570292, 'secim_ayrik_norm': np.float64(0.5213)}
+{'tur': 4, 'veri': 70666, 'kayip': 1.1427, 'secim_ayrik': -46.86466878324214, 'secim_yumusak': 78.95121249599033, 'secim_ayrik_norm': np.float64(0.3117)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau4_s3",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 3,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 105.32672311833346,
+  "test_R_std": 123.90522516239959,
+  "test_norm": 0.6539,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1306,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 64 --tau 4 --seed 4 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1793, 'secim_ayrik': -136.54828210754505, 'secim_yumusak': 110.94153824963065, 'secim_ayrik_norm': np.float64(0.11)}
+{'tur': 1, 'veri': 54656, 'kayip': 1.1575, 'secim_ayrik': 26.380378727685603, 'secim_yumusak': 86.05700925483025, 'secim_ayrik_norm': np.float64(0.4764)}
+{'tur': 2, 'veri': 59304, 'kayip': 1.1758, 'secim_ayrik': 32.106615405301355, 'secim_yumusak': 58.610670894174156, 'secim_ayrik_norm': np.float64(0.4893)}
+{'tur': 3, 'veri': 64024, 'kayip': 1.1288, 'secim_ayrik': -63.98904427179129, 'secim_yumusak': 101.24899497136957, 'secim_ayrik_norm': np.float64(0.2732)}
+{'tur': 4, 'veri': 68896, 'kayip': 1.1646, 'secim_ayrik': 86.51572550876061, 'secim_yumusak': 87.73172482454679, 'secim_ayrik_norm': np.float64(0.6116)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x64_k16_tau4_s4",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 4,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 109.54514707389197,
+  "test_R_std": 143.0522954633276,
+  "test_norm": 0.6634,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.11,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 128 --tau 4 --seed 3 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.144, 'secim_ayrik': 23.479191579754477, 'secim_yumusak': 156.51818201742827, 'secim_ayrik_norm': np.float64(0.4699)}
+{'tur': 1, 'veri': 55607, 'kayip': 1.097, 'secim_ayrik': 167.72171348638287, 'secim_yumusak': 213.40116988711247, 'secim_ayrik_norm': np.float64(0.7943)}
+{'tur': 2, 'veri': 61074, 'kayip': 1.1321, 'secim_ayrik': 95.0199798692596, 'secim_yumusak': 217.09987261319137, 'secim_ayrik_norm': np.float64(0.6308)}
+{'tur': 3, 'veri': 65455, 'kayip': 1.0844, 'secim_ayrik': 102.24187898692831, 'secim_yumusak': 228.31242327760864, 'secim_ayrik_norm': np.float64(0.647)}
+{'tur': 4, 'veri': 70834, 'kayip': 1.0867, 'secim_ayrik': 175.52416832582168, 'secim_yumusak': 217.8276133040268, 'secim_ayrik_norm': np.float64(0.8118)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau4_s3",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 3,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 158.5011784288953,
+  "test_R_std": 127.62423527848509,
+  "test_norm": 0.7735,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.4699,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 128 --tau 4 --seed 4 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1575, 'secim_ayrik': -27.77208263981623, 'secim_yumusak': 149.6352210464051, 'secim_ayrik_norm': np.float64(0.3546)}
+{'tur': 1, 'veri': 56464, 'kayip': 1.1271, 'secim_ayrik': 133.36107365453884, 'secim_yumusak': 229.4683446612147, 'secim_ayrik_norm': np.float64(0.717)}
+{'tur': 2, 'veri': 63958, 'kayip': 1.124, 'secim_ayrik': 160.24396596069727, 'secim_yumusak': 225.0808988700707, 'secim_ayrik_norm': np.float64(0.7774)}
+{'tur': 3, 'veri': 69476, 'kayip': 1.0796, 'secim_ayrik': 211.02555152803185, 'secim_yumusak': 222.0031513259204, 'secim_ayrik_norm': np.float64(0.8916)}
+{'tur': 4, 'veri': 75731, 'kayip': 1.0752, 'secim_ayrik': 188.8913121212058, 'secim_yumusak': 204.73929031268176, 'secim_ayrik_norm': np.float64(0.8419)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x128_k16_tau4_s4",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 4,
+    "layers": 2,
+    "width": 128,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 213.18924676030204,
+  "test_R_std": 89.60481340317092,
+  "test_norm": 0.8965,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.3546,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 8 --seed 3 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1382, 'secim_ayrik': 176.19635479953334, 'secim_yumusak': 194.60334286390582, 'secim_ayrik_norm': np.float64(0.8133)}
+{'tur': 1, 'veri': 55815, 'kayip': 1.106, 'secim_ayrik': 212.89315771691872, 'secim_yumusak': 205.03967601162978, 'secim_ayrik_norm': np.float64(0.8958)}
+{'tur': 2, 'veri': 62152, 'kayip': 1.0926, 'secim_ayrik': 203.7559605899477, 'secim_yumusak': 215.02324675367316, 'secim_ayrik_norm': np.float64(0.8753)}
+{'tur': 3, 'veri': 68305, 'kayip': 1.0954, 'secim_ayrik': 199.6965142448123, 'secim_yumusak': 215.47285672605932, 'secim_ayrik_norm': np.float64(0.8662)}
+{'tur': 4, 'veri': 75816, 'kayip': 1.095, 'secim_ayrik': 170.57936451298804, 'secim_yumusak': 221.17462894862544, 'secim_ayrik_norm': np.float64(0.8007)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau8_s3",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 3,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 1,
+  "test_R": 225.33549202906744,
+  "test_R_std": 87.62822349437258,
+  "test_norm": 0.9238,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.8133,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 256 --tau 8 --seed 4 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1489, 'secim_ayrik': 200.32046228922965, 'secim_yumusak': 200.77255474975308, 'secim_ayrik_norm': np.float64(0.8676)}
+{'tur': 1, 'veri': 56077, 'kayip': 1.0732, 'secim_ayrik': 176.52805719886325, 'secim_yumusak': 219.22097457553792, 'secim_ayrik_norm': np.float64(0.8141)}
+{'tur': 2, 'veri': 62390, 'kayip': 1.1261, 'secim_ayrik': 167.4303123784952, 'secim_yumusak': 223.9734207767733, 'secim_ayrik_norm': np.float64(0.7936)}
+{'tur': 3, 'veri': 67427, 'kayip': 1.0742, 'secim_ayrik': 203.25315201878752, 'secim_yumusak': 219.85247081646182, 'secim_ayrik_norm': np.float64(0.8742)}
+{'tur': 4, 'veri': 74492, 'kayip': 1.0875, 'secim_ayrik': 213.3963942703676, 'secim_yumusak': 232.5978353484938, 'secim_ayrik_norm': np.float64(0.897)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x256_k16_tau8_s4",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 4,
+    "layers": 2,
+    "width": 256,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 238.02993716446355,
+  "test_R_std": 74.50851004722297,
+  "test_norm": 0.9524,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.8676,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 8 --seed 3 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1265, 'secim_ayrik': 158.71554069205465, 'secim_yumusak': 226.22464773482466, 'secim_ayrik_norm': np.float64(0.774)}
+{'tur': 1, 'veri': 56490, 'kayip': 1.133, 'secim_ayrik': 206.79099217808468, 'secim_yumusak': 232.84707593254984, 'secim_ayrik_norm': np.float64(0.8821)}
+{'tur': 2, 'veri': 61632, 'kayip': 1.0614, 'secim_ayrik': 221.97313263241244, 'secim_yumusak': 241.3960089455519, 'secim_ayrik_norm': np.float64(0.9162)}
+{'tur': 3, 'veri': 69165, 'kayip': 1.0693, 'secim_ayrik': 235.57242167675372, 'secim_yumusak': 237.6857773775432, 'secim_ayrik_norm': np.float64(0.9468)}
+{'tur': 4, 'veri': 75791, 'kayip': 1.1025, 'secim_ayrik': 231.98200031362046, 'secim_yumusak': 239.47661663646662, 'secim_ayrik_norm': np.float64(0.9388)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau8_s3",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 3,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 238.76152400198143,
+  "test_R_std": 67.38194830617303,
+  "test_norm": 0.954,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.774,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 512 --tau 8 --seed 4 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1393, 'secim_ayrik': 217.51352084720398, 'secim_yumusak': 233.0446475836204, 'secim_ayrik_norm': np.float64(0.9062)}
+{'tur': 1, 'veri': 56207, 'kayip': 1.0751, 'secim_ayrik': 226.57194493119107, 'secim_yumusak': 238.05266768455576, 'secim_ayrik_norm': np.float64(0.9266)}
+{'tur': 2, 'veri': 61867, 'kayip': 1.0635, 'secim_ayrik': 219.47990053385212, 'secim_yumusak': 248.9216908608612, 'secim_ayrik_norm': np.float64(0.9106)}
+{'tur': 3, 'veri': 68261, 'kayip': 1.082, 'secim_ayrik': 242.7020283044346, 'secim_yumusak': 244.05119393738832, 'secim_ayrik_norm': np.float64(0.9629)}
+{'tur': 4, 'veri': 73878, 'kayip': 1.0565, 'secim_ayrik': 217.27461494215032, 'secim_yumusak': 252.13905032205764, 'secim_ayrik_norm': np.float64(0.9057)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x512_k16_tau8_s4",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 4,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 236.93731861563512,
+  "test_R_std": 75.09564251799117,
+  "test_norm": 0.9499,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9062,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 1024 --tau 8 --seed 3 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1246, 'secim_ayrik': 0.0023482141712349858, 'secim_yumusak': 217.65520879775832, 'secim_ayrik_norm': np.float64(0.4171)}
+{'tur': 1, 'veri': 55033, 'kayip': 1.083, 'secim_ayrik': 118.82085786676517, 'secim_yumusak': 227.0483397352991, 'secim_ayrik_norm': np.float64(0.6843)}
+{'tur': 2, 'veri': 61460, 'kayip': 1.0168, 'secim_ayrik': 206.2838284247406, 'secim_yumusak': 245.1509975956293, 'secim_ayrik_norm': np.float64(0.881)}
+{'tur': 3, 'veri': 67376, 'kayip': 1.0104, 'secim_ayrik': 214.638216014188, 'secim_yumusak': 251.52790263767017, 'secim_ayrik_norm': np.float64(0.8998)}
+{'tur': 4, 'veri': 72549, 'kayip': 1.0838, 'secim_ayrik': 247.84047037629662, 'secim_yumusak': 249.7435346970972, 'secim_ayrik_norm': np.float64(0.9744)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau8_s3",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 3,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 231.5199140999791,
+  "test_R_std": 84.01077541640807,
+  "test_norm": 0.9377,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.4171,
+  "sure_dk": 0.4
+}
+=== LunarLander-v3 --width 1024 --tau 8 --seed 4 ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 1.1347, 'secim_ayrik': 49.93723252386209, 'secim_yumusak': 215.974819472138, 'secim_ayrik_norm': np.float64(0.5294)}
+{'tur': 1, 'veri': 56825, 'kayip': 1.1027, 'secim_ayrik': 176.63827398890717, 'secim_yumusak': 231.83579616117947, 'secim_ayrik_norm': np.float64(0.8143)}
+{'tur': 2, 'veri': 62805, 'kayip': 1.0119, 'secim_ayrik': 197.32618914326397, 'secim_yumusak': 239.5165834839744, 'secim_ayrik_norm': np.float64(0.8608)}
+{'tur': 3, 'veri': 67820, 'kayip': 1.0669, 'secim_ayrik': 221.41750071596155, 'secim_yumusak': 255.7292542846513, 'secim_ayrik_norm': np.float64(0.915)}
+{'tur': 4, 'veri': 73024, 'kayip': 1.0636, 'secim_ayrik': 185.6734400520368, 'secim_yumusak': 245.57955343517096, 'secim_ayrik_norm': np.float64(0.8346)}
+{
+  "task": "LunarLander-v3",
+  "net_id": "G-2x1024_k16_tau8_s4",
+  "commit": "00590b0",
+  "args": {
+    "task": "LunarLander-v3",
+    "expert_seed": 0,
+    "seed": 4,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 231.7350859373524,
+  "test_R_std": 79.79423445187372,
+  "test_norm": 0.9382,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.5294,
+  "sure_dk": 0.4
+}
+gorev     boyut  tau  secim(s0-2)  tohum  test ort   std    min   0.90'i gecen  secildi
+LunarLander 2x64      2   0.6696      3    0.6881  0.0783  0.6195   0/3
+LunarLander 2x64      4   0.7113      5    0.7018  0.0696  0.6539   0/5  <==
+LunarLander 2x64      8   0.5846      3    0.5648  0.0719  0.5097   0/3
+LunarLander 2x128     2   0.8615      3    0.8781  0.0370  0.8493   1/3
+LunarLander 2x128     4   0.8791      5    0.8539  0.0482  0.7735   0/5  <==
+LunarLander 2x128     8   0.8494      3    0.8652  0.0595  0.7966   1/3
+LunarLander 2x256     2   0.6941      3    0.6224  0.0373  0.5869   0/3
+LunarLander 2x256     4   0.8928      3    0.8737  0.0443  0.8334   1/3
+LunarLander 2x256     8   0.9175      5    0.9340  0.0149  0.9153   5/5  <==
+LunarLander 2x512     2   0.6420      3    0.5756  0.0604  0.5323   0/3
+LunarLander 2x512     4   0.7800      3    0.7731  0.0806  0.6853   0/3
+LunarLander 2x512     8   0.9444      5    0.9319  0.0297  0.8805   4/5  <==
+LunarLander 2x1024    2   0.6938      3    0.7158  0.1135  0.6049   0/3
+LunarLander 2x1024    4   0.8347      3    0.8137  0.1076  0.6911   0/3
+LunarLander 2x1024    8   0.9362      5    0.9464  0.0146  0.9338   5/5  <==
+lunarlander G-2x1024_k16_tau2_s0: ref 130.63, pilot test_R 130.63 -> ESLESTI
+lunarlander G-2x1024_k16_tau2_s1: ref 184.38, pilot test_R 184.38 -> ESLESTI
+lunarlander G-2x1024_k16_tau2_s2: ref 83.53, pilot test_R 83.53 -> ESLESTI
+lunarlander G-2x1024_k16_tau4_s0: ref 211.51, pilot test_R 211.51 -> ESLESTI
+lunarlander G-2x1024_k16_tau4_s1: ref 195.78, pilot test_R 195.78 -> ESLESTI
+lunarlander G-2x1024_k16_tau4_s2: ref 121.85, pilot test_R 121.85 -> ESLESTI
+lunarlander G-2x1024_k16_tau8_s0: ref 238.64, pilot test_R 238.64 -> ESLESTI
+lunarlander G-2x1024_k16_tau8_s1: ref 245.31, pilot test_R 245.31 -> ESLESTI
+lunarlander G-2x1024_k16_tau8_s2: ref 229.78, pilot test_R 229.78 -> ESLESTI
+lunarlander G-2x1024_k16_tau8_s3: ref 231.52, pilot test_R 231.52 -> ESLESTI
+lunarlander G-2x1024_k16_tau8_s4: ref 231.74, pilot test_R 231.74 -> ESLESTI
+lunarlander G-2x128_k16_tau2_s0: ref 192.21, pilot test_R 192.21 -> ESLESTI
+lunarlander G-2x128_k16_tau2_s1: ref 199.25, pilot test_R 199.25 -> ESLESTI
+lunarlander G-2x128_k16_tau2_s2: ref 223.58, pilot test_R 223.58 -> ESLESTI
+lunarlander G-2x128_k16_tau4_s0: ref 193.27, pilot test_R 193.27 -> ESLESTI
+lunarlander G-2x128_k16_tau4_s1: ref 198.66, pilot test_R 198.66 -> ESLESTI
+lunarlander G-2x128_k16_tau4_s2: ref 207.60, pilot test_R 207.60 -> ESLESTI
+lunarlander G-2x128_k16_tau4_s3: ref 158.50, pilot test_R 158.50 -> ESLESTI
+lunarlander G-2x128_k16_tau4_s4: ref 213.19, pilot test_R 213.19 -> ESLESTI
+lunarlander G-2x128_k16_tau8_s0: ref 216.49, pilot test_R 216.49 -> ESLESTI
+lunarlander G-2x128_k16_tau8_s1: ref 168.76, pilot test_R 168.76 -> ESLESTI
+lunarlander G-2x128_k16_tau8_s2: ref 212.53, pilot test_R 212.53 -> ESLESTI
+lunarlander G-2x256_k16_tau2_s0: ref 89.89, pilot test_R 89.89 -> ESLESTI
+lunarlander G-2x256_k16_tau2_s1: ref 108.57, pilot test_R 108.57 -> ESLESTI
+lunarlander G-2x256_k16_tau2_s2: ref 75.52, pilot test_R 75.52 -> ESLESTI
+lunarlander G-2x256_k16_tau4_s0: ref 224.15, pilot test_R 224.15 -> ESLESTI
+lunarlander G-2x256_k16_tau4_s1: ref 185.15, pilot test_R 185.15 -> ESLESTI
+lunarlander G-2x256_k16_tau4_s2: ref 199.90, pilot test_R 199.90 -> ESLESTI
+lunarlander G-2x256_k16_tau8_s0: ref 234.20, pilot test_R 234.20 -> ESLESTI
+lunarlander G-2x256_k16_tau8_s1: ref 221.57, pilot test_R 221.57 -> ESLESTI
+lunarlander G-2x256_k16_tau8_s2: ref 230.31, pilot test_R 230.31 -> ESLESTI
+lunarlander G-2x256_k16_tau8_s3: ref 225.34, pilot test_R 225.34 -> ESLESTI
+lunarlander G-2x256_k16_tau8_s4: ref 238.03, pilot test_R 238.03 -> ESLESTI
+lunarlander G-2x512_k16_tau2_s0: ref 51.24, pilot test_R 51.24 -> ESLESTI
+lunarlander G-2x512_k16_tau2_s1: ref 59.10, pilot test_R 59.10 -> ESLESTI
+lunarlander G-2x512_k16_tau2_s2: ref 101.17, pilot test_R 101.17 -> ESLESTI
+lunarlander G-2x512_k16_tau4_s0: ref 189.77, pilot test_R 189.77 -> ESLESTI
+lunarlander G-2x512_k16_tau4_s1: ref 119.29, pilot test_R 119.29 -> ESLESTI
+lunarlander G-2x512_k16_tau4_s2: ref 165.94, pilot test_R 165.94 -> ESLESTI
+lunarlander G-2x512_k16_tau8_s0: ref 206.07, pilot test_R 206.07 -> ESLESTI
+lunarlander G-2x512_k16_tau8_s1: ref 231.16, pilot test_R 231.16 -> ESLESTI
+lunarlander G-2x512_k16_tau8_s2: ref 231.75, pilot test_R 231.75 -> ESLESTI
+lunarlander G-2x512_k16_tau8_s3: ref 238.76, pilot test_R 238.76 -> ESLESTI
+lunarlander G-2x512_k16_tau8_s4: ref 236.94, pilot test_R 236.94 -> ESLESTI
+lunarlander G-2x64_k16_tau2_s0: ref 90.02, pilot test_R 90.02 -> ESLESTI
+lunarlander G-2x64_k16_tau2_s1: ref 158.47, pilot test_R 158.47 -> ESLESTI
+lunarlander G-2x64_k16_tau2_s2: ref 113.14, pilot test_R 113.14 -> ESLESTI
+lunarlander G-2x64_k16_tau4_s0: ref 117.70, pilot test_R 117.70 -> ESLESTI
+lunarlander G-2x64_k16_tau4_s1: ref 180.99, pilot test_R 180.99 -> ESLESTI
+lunarlander G-2x64_k16_tau4_s2: ref 119.60, pilot test_R 119.60 -> ESLESTI
+lunarlander G-2x64_k16_tau4_s3: ref 105.33, pilot test_R 105.33 -> ESLESTI
+lunarlander G-2x64_k16_tau4_s4: ref 109.55, pilot test_R 109.55 -> ESLESTI
+lunarlander G-2x64_k16_tau8_s0: ref 41.17, pilot test_R 41.17 -> ESLESTI
+lunarlander G-2x64_k16_tau8_s1: ref 54.10, pilot test_R 54.10 -> ESLESTI
+lunarlander G-2x64_k16_tau8_s2: ref 101.84, pilot test_R 101.84 -> ESLESTI
+SONUC: 55 ag, GECTI
+G-2x1024_k16_tau2_s0: 1000 vektor, 0 hata
+G-2x1024_k16_tau2_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x1024_k16_tau2_s1: 1000 vektor, 0 hata
+G-2x1024_k16_tau2_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x1024_k16_tau2_s2: 1000 vektor, 0 hata
+G-2x1024_k16_tau2_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x1024_k16_tau4_s0: 1000 vektor, 0 hata
+G-2x1024_k16_tau4_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x1024_k16_tau4_s1: 1000 vektor, 0 hata
+G-2x1024_k16_tau4_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x1024_k16_tau4_s2: 1000 vektor, 0 hata
+G-2x1024_k16_tau4_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x1024_k16_tau8_s0: 1000 vektor, 0 hata
+G-2x1024_k16_tau8_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x1024_k16_tau8_s1: 1000 vektor, 0 hata
+G-2x1024_k16_tau8_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x1024_k16_tau8_s2: 1000 vektor, 0 hata
+G-2x1024_k16_tau8_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x1024_k16_tau8_s3: 1000 vektor, 0 hata
+G-2x1024_k16_tau8_s3 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x1024_k16_tau8_s4: 1000 vektor, 0 hata
+G-2x1024_k16_tau8_s4 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau2_s0: 1000 vektor, 0 hata
+G-2x128_k16_tau2_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau2_s1: 1000 vektor, 0 hata
+G-2x128_k16_tau2_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau2_s2: 1000 vektor, 0 hata
+G-2x128_k16_tau2_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau4_s0: 1000 vektor, 0 hata
+G-2x128_k16_tau4_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau4_s1: 1000 vektor, 0 hata
+G-2x128_k16_tau4_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau4_s2: 1000 vektor, 0 hata
+G-2x128_k16_tau4_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau4_s3: 1000 vektor, 0 hata
+G-2x128_k16_tau4_s3 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau4_s4: 1000 vektor, 0 hata
+G-2x128_k16_tau4_s4 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau8_s0: 1000 vektor, 0 hata
+G-2x128_k16_tau8_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau8_s1: 1000 vektor, 0 hata
+G-2x128_k16_tau8_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x128_k16_tau8_s2: 1000 vektor, 0 hata
+G-2x128_k16_tau8_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau2_s0: 1000 vektor, 0 hata
+G-2x256_k16_tau2_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau2_s1: 1000 vektor, 0 hata
+G-2x256_k16_tau2_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau2_s2: 1000 vektor, 0 hata
+G-2x256_k16_tau2_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau4_s0: 1000 vektor, 0 hata
+G-2x256_k16_tau4_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau4_s1: 1000 vektor, 0 hata
+G-2x256_k16_tau4_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau4_s2: 1000 vektor, 0 hata
+G-2x256_k16_tau4_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau8_s0: 1000 vektor, 0 hata
+G-2x256_k16_tau8_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau8_s1: 1000 vektor, 0 hata
+G-2x256_k16_tau8_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau8_s2: 1000 vektor, 0 hata
+G-2x256_k16_tau8_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau8_s3: 1000 vektor, 0 hata
+G-2x256_k16_tau8_s3 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x256_k16_tau8_s4: 1000 vektor, 0 hata
+G-2x256_k16_tau8_s4 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau2_s0: 1000 vektor, 0 hata
+G-2x512_k16_tau2_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau2_s1: 1000 vektor, 0 hata
+G-2x512_k16_tau2_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau2_s2: 1000 vektor, 0 hata
+G-2x512_k16_tau2_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau4_s0: 1000 vektor, 0 hata
+G-2x512_k16_tau4_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau4_s1: 1000 vektor, 0 hata
+G-2x512_k16_tau4_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau4_s2: 1000 vektor, 0 hata
+G-2x512_k16_tau4_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau8_s0: 1000 vektor, 0 hata
+G-2x512_k16_tau8_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau8_s1: 1000 vektor, 0 hata
+G-2x512_k16_tau8_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau8_s2: 1000 vektor, 0 hata
+G-2x512_k16_tau8_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau8_s3: 1000 vektor, 0 hata
+G-2x512_k16_tau8_s3 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x512_k16_tau8_s4: 1000 vektor, 0 hata
+G-2x512_k16_tau8_s4 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau2_s0: 1000 vektor, 0 hata
+G-2x64_k16_tau2_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau2_s1: 1000 vektor, 0 hata
+G-2x64_k16_tau2_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau2_s2: 1000 vektor, 0 hata
+G-2x64_k16_tau2_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau4_s0: 1000 vektor, 0 hata
+G-2x64_k16_tau4_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau4_s1: 1000 vektor, 0 hata
+G-2x64_k16_tau4_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau4_s2: 1000 vektor, 0 hata
+G-2x64_k16_tau4_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau4_s3: 1000 vektor, 0 hata
+G-2x64_k16_tau4_s3 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau4_s4: 1000 vektor, 0 hata
+G-2x64_k16_tau4_s4 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau8_s0: 1000 vektor, 0 hata
+G-2x64_k16_tau8_s0 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau8_s1: 1000 vektor, 0 hata
+G-2x64_k16_tau8_s1 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+G-2x64_k16_tau8_s2: 1000 vektor, 0 hata
+G-2x64_k16_tau8_s2 policy_from_obs: 4016 gozlem (gercek durumlar dahil), 0 hata
+SONUC: GECTI
+LUNAR TARAMASI BITTI

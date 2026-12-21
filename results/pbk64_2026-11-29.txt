@@ -1,0 +1,28 @@
+pbk_test (Pendubot pendubot_t6_K-64_b8_m_s0: FPGA cekirdegi pb_64_v @0x43C00000 ve ARM)
+global timer kapaliydi, acildi
+derleyici iyilestirmesi acik (__OPTIMIZE__); seviye UserConfig'de
+altin 400: paketleme 0, FPGA eylem 0, FPGA puan 0, ARM 0, NEON 0 hata; PL sayaci 45-45 cevrim, en cok 3 okuma
+rastgele 10240: FPGA != ARM 0, NEON != ARM 0, zaman asimi 0
+DOGRULUK GECTI
+HIL_BASLA
+HIL,yol,ort_R_kart,ort_R_python,R_birebir_python,eylem_dizisi_birebir_python,basari_kart,basari_python,basari_ayni,ns_adim
+denetimli FPGA dongusu: 100 x 1000 adimda FPGA != ARM 0
+HIL,fpga,842.7281,843.1574,0,0,99,99,100,9694.2
+HIL,arm_skaler,842.7281,843.1574,0,0,99,99,100,19040.4
+HIL,arm_neon,842.7281,843.1574,0,0,99,99,100,10296.8
+bolum odulu FPGA = ARM skaler 100/100, NEON = ARM skaler 100/100
+HIL_BITTI
+CSV_BASLA
+olcum,ns
+paketleme,567.4
+fpga_ag,900.2
+fpga_karar,1440.8
+arm_skaler_karar,10782.9
+arm_neon_karar,2108.0
+rk4_adim,6862.6
+dongu_fpga,9694.2
+dongu_arm_skaler,19040.4
+dongu_arm_neon,10296.8
+en_cok_okuma,3
+CSV_BITTI
+PBK BITTI

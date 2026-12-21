@@ -1,0 +1,15 @@
+oge,deger,birim,kaynak
+toplam_LUT,3400,LUT,report_utilization system_wrapper (routed)
+toplam_FF,3325,FF,report_utilization system_wrapper
+pbk_LUT,3028,LUT,system_pbk_0 (cekirdek + AXI kabugu)
+pbk_FF,2866,FF,system_pbk_0
+pbk_SRL,17,SRL,system_pbk_0
+axi_periph_LUT,355,LUT,system_ps7_axi_periph_0
+DSP,66,DSP48E1,report_utilization (OZET satiri eski betikten 0 yaziyor)
+BRAM,0,RAMB,
+WNS,0.502,ns,100 MHz FCLK0
+WHS,0.036,ns,
+xsim,GECTI,,400 vektor 0 hata; sayac 126-126; en cok 32 okuma
+guc,1.478,W,guvenlik_kontrol.tcl report_power vektorsuz (PS taban 1.371)
+Tj,42.0,C,
+guvenlik,GECTI,,proje pbk2

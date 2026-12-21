@@ -1,0 +1,23 @@
+policy_timing (kapi agi, ARM C)
+global timer kapaliydi, acildi
+CPU=650000000 Hz  3.077 ns/tick
+CartPole G-2x128_k16_tau8_s0: 200 altin vektor, 0 hata
+Acrobot G-2x128_k16_tau8_s0: 200 altin vektor, 0 hata
+CartPole (W=2):
+  termometre tek (yuk dahil)         ns: min=846.2 med=855.4 p99=889.2 max=1067.7
+  termometre grup/100                ns: min=816.9 med=818.2 p99=841.2 max=841.2
+  ag (policy) tek (yuk dahil)        ns: min=670.8 med=670.8 p99=704.6 max=710.8
+  ag (policy) grup/100               ns: min=643.7 med=643.7 p99=653.5 max=653.5
+  gozlemden karar tek (yuk dahil)    ns: min=1455.4 med=1458.5 p99=1492.3 max=1704.6
+  gozlemden karar grup/100           ns: min=1425.1 med=1425.5 p99=1443.6 max=1443.6
+Acrobot (W=3):
+  termometre tek (yuk dahil)         ns: min=1236.9 med=1255.4 p99=1289.2 max=1507.7
+  termometre grup/100                ns: min=1221.8 med=1223.3 p99=1254.3 max=1254.3
+  ag (policy) tek (yuk dahil)        ns: min=575.4 med=575.4 p99=609.2 max=643.1
+  ag (policy) grup/100               ns: min=535.9 med=535.9 p99=550.5 max=550.5
+  gozlemden karar tek (yuk dahil)    ns: min=1738.5 med=1744.6 p99=1778.5 max=1849.2
+  gozlemden karar grup/100           ns: min=1708.2 med=1709.5 p99=1743.0 max=1743.0
+OZET (grup medyani / 100, ns):
+  CartPole: termometre 818.2, ag 643.7, ARM karar 1425.5 | FPGA tahmini 818.2 + 623.1 = 1441.3
+  Acrobot : termometre 1223.3, ag 535.9, ARM karar 1709.5 | FPGA tahmini 1223.3 + 835.4 = 2058.7
+POLICY_TIMING BITTI

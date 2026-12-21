@@ -1,0 +1,35 @@
+suk_test (swing-up swingup_K-16_b8_s0: FPGA cekirdegi su_16_v @0x43C00000 ve ARM; 3 ARM agi)
+global timer kapaliydi, acildi
+derleyici iyilestirmesi acik (__OPTIMIZE__); seviye UserConfig'de
+altin 400: paketleme 0, FPGA eylem 0, FPGA puan 0, ARM 0, NEON 0 hata; PL sayaci 21-21 cevrim, en cok 2 okuma
+k0 K-16_b8_s0 (bit 8, 112 MAC): altin 200 -> skaler 0, NEON 0 hata; rastgele 10240: NEON != skaler 0 -> GECTI
+k1 K-8_b0_s0 (bit 0, 56 MAC): altin 200 -> skaler 0, NEON 0 hata; rastgele 10240: NEON != skaler 0 -> GECTI
+k2 K-16_b0_s0 (bit 0, 112 MAC): altin 200 -> skaler 0, NEON 0 hata; rastgele 10240: NEON != skaler 0 -> GECTI
+rastgele 10240: FPGA != ARM 0, zaman asimi 0
+DOGRULUK GECTI
+HIL_BASLA
+HIL,yol,ort_R_kart,ort_R_python,R_birebir_python,bolum_suresi_ayni,tasan_bolum,ep0_eylem_ilk_fark_adimi,ns_adim
+denetimli FPGA dongusu: 100 bolumde FPGA != ARM 0 adim
+HIL,fpga,445.2718,445.2718,83,100,0,500,1913.8
+HIL,arm_skaler,445.2718,445.2718,83,100,0,500,2132.3
+HIL,arm_neon,445.2718,445.2718,83,100,0,500,1556.9
+bolum odulu FPGA = ARM skaler 100/100, NEON = ARM skaler 100/100
+HIL_BITTI
+CSV_BASLA
+olcum,ag,bit,mac,ns
+paketleme,swingup_K-16_b8_s0,8,112,462.0
+fpga_ag,swingup_K-16_b8_s0,8,112,720.3
+fpga_karar,swingup_K-16_b8_s0,8,112,1163.0
+arm_skaler_karar,K-16_b8_s0,8,112,1417.0
+arm_neon_karar,K-16_b8_s0,8,112,872.5
+arm_skaler_karar,K-8_b0_s0,0,56,896.2
+arm_neon_karar,K-8_b0_s0,0,56,575.3
+arm_skaler_karar,K-16_b0_s0,0,112,1538.5
+arm_neon_karar,K-16_b0_s0,0,112,858.6
+fizik_adim,-,0,0,652.0
+dongu_fpga,swingup_K-16_b8_s0,8,112,1913.8
+dongu_arm_skaler,swingup_K-16_b8_s0,8,112,2132.3
+dongu_arm_neon,swingup_K-16_b8_s0,8,112,1556.9
+en_cok_okuma,-,0,0,2
+CSV_BITTI
+SUK BITTI

@@ -1,0 +1,70 @@
+{
+  "task": "Acrobot-v1",
+  "net_id": "G-2x24_k8_tau1_s4",
+  "commit": "2204cdc",
+  "args": {
+    "task": "Acrobot-v1",
+    "expert_seed": 0,
+    "seed": 4,
+    "layers": 2,
+    "width": 24,
+    "k": 8,
+    "tau": 1.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 1,
+  "test_R": -81.59,
+  "test_R_std": 17.57048377250894,
+  "test_norm": 0.9721,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.7959,
+  "turlar": [
+    {
+      "tur": 0,
+      "veri": 50000,
+      "kayip": 0.1952,
+      "secim_ayrik": -157.23,
+      "secim_yumusak": -117.87,
+      "secim_ayrik_norm": 0.7959
+    },
+    {
+      "tur": 1,
+      "veri": 53128,
+      "kayip": 0.2253,
+      "secim_ayrik": -82.82,
+      "secim_yumusak": -101.17,
+      "secim_ayrik_norm": 0.9692
+    },
+    {
+      "tur": 2,
+      "veri": 54895,
+      "kayip": 0.1933,
+      "secim_ayrik": -84.65,
+      "secim_yumusak": -102.17,
+      "secim_ayrik_norm": 0.965
+    },
+    {
+      "tur": 3,
+      "veri": 56550,
+      "kayip": 0.2158,
+      "secim_ayrik": -84.65,
+      "secim_yumusak": -102.3,
+      "secim_ayrik_norm": 0.965
+    },
+    {
+      "tur": 4,
+      "veri": 58298,
+      "kayip": 0.184,
+      "secim_ayrik": -84.65,
+      "secim_yumusak": -83.58,
+      "secim_ayrik_norm": 0.965
+    }
+  ],
+  "sure_dk": 0.3
+}

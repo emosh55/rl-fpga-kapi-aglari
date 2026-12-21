@@ -1,0 +1,36 @@
+Pendubot kritik karar teshisi (train/pendubot_kritik.py): pendubot_t6r K-128_b8_m, tohum [0, 1, 2, 3, 4], 100 Hz
+denetim (bos dallar ana kosunun son durumunu bit bit veriyor mu): GECTI
+
+1. Bolum siniflari (gurultu kosusunun N olcumune gore) ve ayrisma orani (ogrenci != usta, karar basina)
+tohum basari j=0 kesin bas.  piyango kesin bsz hic tepe tepede dustu tepede kaldi  ayrisma
+   s0      0.627      0.133    0.734     0.133        1           94            1    0.233
+   s1      0.575      0.104    0.781     0.115        1           81            1    0.234
+   s2      0.578      0.093    0.788     0.119        2           83            1    0.239
+   s3      0.566      0.102    0.773     0.125        3           87            0    0.238
+   s4      0.572      0.172    0.657     0.172        2          122            0    0.230
+  kesin bsz alt siniflari: hic tepe = aci kutusuna hic girmedi; tepede kaldi = son 5 s'nin >= %90'i aci kutusunda (ama sonda hiz kutusu disinda); tepede dustu = digerleri
+
+2. Kesin basarisiz bolumlerde tek karar degisikligi: U = ustanin eylemi, Y = ters yonde ayni buyukluk
+  hepsi: U kurtardi 0.047 (225/4790), Y kurtardi 0.054 (260/4790); yalniz U 176, yalniz Y 211 (isaret testi p = 0.084)
+  faz:
+    salinim          n   685  U 0.064 (44/685)       Y 0.067 (46/685)       U-Y -0.003
+    tepe             n  4105  U 0.044 (181/4105)     Y 0.052 (214/4105)     U-Y -0.008
+  olcut:
+    darbe            n    40  U 0.200 (8/40)         Y 0.375 (15/40)        U-Y -0.175
+    gecikme          n   110  U 0.073 (8/110)        Y 0.073 (8/110)        U-Y +0.000
+    model            n  3120  U 0.020 (61/3120)      Y 0.018 (57/3120)      U-Y +0.001
+    olcum_gurultusu  n  1510  U 0.097 (146/1510)     Y 0.117 (176/1510)     U-Y -0.020
+    tork_gurultusu   n    10  U 0.200 (2/10)         Y 0.400 (4/10)         U-Y -0.200
+  |a_usta - a_ogr|:
+    1                n  2276  U 0.059 (135/2276)     Y 0.067 (153/2276)     U-Y -0.008
+    2                n  1029  U 0.047 (48/1029)      Y 0.035 (36/1029)      U-Y +0.012
+    3                n  1187  U 0.022 (26/1187)      Y 0.040 (48/1187)      U-Y -0.019
+    4                n   298  U 0.054 (16/298)       Y 0.077 (23/298)       U-Y -0.023
+  usta log-olasilik farki (ucte bir):
+    dusuk            n  1597  U 0.043 (68/1597)      Y 0.049 (79/1597)      U-Y -0.007
+    orta             n  1596  U 0.049 (79/1596)      Y 0.058 (92/1596)      U-Y -0.008
+    yuksek           n  1597  U 0.049 (78/1597)      Y 0.056 (89/1597)      U-Y -0.007
+  log-olasilik farki ucte bir sinirlari: 0.521, 1.414
+  bolum duzeyi (479 kesin basarisiz bolum, bolum basina <= 10 nokta): en az bir U dali kurtardi 0.282, en az bir Y dali kurtardi 0.301
+
+Okuma: U ~ Y ise basarisizlik tek tek kararlardan degil kaotik/surekli bir kusurdan (ornegin tepede gevsek dengeleme) geliyor; kritiklik agirlikli DAgger beklenmez. U >> Y ve fark log-olasilik farkiyla artiyorsa bu fark DAgger orneklerine agirlik olarak denenir.

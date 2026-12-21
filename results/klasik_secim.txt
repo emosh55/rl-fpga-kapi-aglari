@@ -1,0 +1,9 @@
+CartPole-v1 8 -
+CartPole-v1 4 -
+CartPole-v1 0 -
+Acrobot-v1 8 -
+Acrobot-v1 4 -
+Acrobot-v1 0 -
+LunarLander-v3 8 -
+LunarLander-v3 4 -
+LunarLander-v3 0 -

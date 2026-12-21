@@ -1,0 +1,17 @@
+# Kart ciktisi, sw/hil_cartpole.c surum 1, platform arty_gn (M2 bitstream), -O2, -lm, 2026-11-23 10:50 (TR saati).
+# Not: surum 1'in ARM modu sozlesme termometresini (thermo.h) kullaniyordu; FPGA modu sayim termometresini.
+hil_cartpole (CartPole kapali dongu: fizik ARM'da, karar FPGA'da, ag G-2x128_k16_tau8_s0)
+global timer kapaliydi, acildi
+derleyici iyilestirmesi acik (__OPTIMIZE__); seviye UserConfig'de
+cp 2x128 IP 0x10=0x00000000
+FPGA: 100 bolum, ortalama odul 476.82 (beklenen 476.82), beklenenden farkli bolum 0, adimda FPGA != ARM 0, gecersiz okuma 0
+ARM: 100 bolum, ortalama odul 476.82 (beklenen 476.82), beklenenden farkli bolum 0
+HIL GECTI: iki modda da 100 bolumun hepsi gymnasium ile ayni odulu aldi
+CSV_BASLA
+hil,mod,adim,ns_adim,en_cok_okuma
+hil,FPGA,47682,1356.2,1
+hil,ARM,47682,1981.8,0
+fizik,ns_adim
+fizik,600.7
+CSV_BITTI
+HIL BITTI

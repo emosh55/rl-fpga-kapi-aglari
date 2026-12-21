@@ -1,0 +1,60 @@
+# Kart ciktisi, sw/hil_cartpole.c surum 3 (9f98ff0) ve surum 4 (765ba30), arty_gn (M2), -O2, -lm, 2026-11-23 ~11:10 (TR).
+# Surum 3 son durumu Python'dan farkli 3 bolum yuzunden KALDI dedi (sure olcmedi); surum 4 bunu bilgi sayar.
+hil_cartpole surum 3 (CartPole kapali dongu: fizik ARM'da, karar FPGA'da, ag G-2x128_k16_tau8_s0)
+global timer kapaliydi, acildi
+derleyici iyilestirmesi acik (__OPTIMIZE__); seviye UserConfig'de
+cp 2x128 IP 0x10=0x00000000
+  FPGA: bolum 81 (tohum 20081): odul 500, beklenen 500, son durum FARKLI
+FPGA: 100 bolum, ortalama odul 476.82 (beklenen 476.82), son durumu farkli 1, beklenenden farkli bolum 1, adimda FPGA != ARM_eski 0, gecersiz okuma 0
+  ARM: bolum 81 (tohum 20081): odul 500, beklenen 500, son durum FARKLI
+ARM: 100 bolum, ortalama odul 476.82 (beklenen 476.82), son durumu farkli 1, beklenenden farkli bolum 1
+  ARM_eski: bolum 81 (tohum 20081): odul 500, beklenen 500, son durum FARKLI
+ARM_eski: 100 bolum, ortalama odul 476.82 (beklenen 476.82), son durumu farkli 1, beklenenden farkli bolum 1
+  kayit: bolum 81 (tohum 20081): odul 500, beklenen 500, son durum FARKLI
+kayit: 100 bolum, ortalama odul 476.82 (beklenen 476.82), son durumu farkli 1, beklenenden farkli bolum 1
+ARM_2x32: 100 bolum, ortalama odul 500.00 (beklenen 500.00), son durumu farkli 0, beklenenden farkli bolum 0
+kayit_2x32: 100 bolum, ortalama odul 500.00 (beklenen 500.00), son durumu farkli 0, beklenenden farkli bolum 0
+lin_f32: 100 bolum, ortalama odul 500.00 (beklenen 500.00), son durumu farkli 0, beklenenden farkli bolum 0
+kayit_lin_f32: 100 bolum, ortalama odul 500.00 (beklenen 500.00), son durumu farkli 0, beklenenden farkli bolum 0
+  lin_b4: bolum 8 (tohum 20008): odul 500, beklenen 500, son durum FARKLI
+  lin_b4: bolum 66 (tohum 20066): odul 500, beklenen 500, son durum FARKLI
+lin_b4: 100 bolum, ortalama odul 500.00 (beklenen 500.00), son durumu farkli 2, beklenenden farkli bolum 2
+  kayit_lin_b4: bolum 8 (tohum 20008): odul 500, beklenen 500, son durum FARKLI
+  kayit_lin_b4: bolum 66 (tohum 20066): odul 500, beklenen 500, son durum FARKLI
+kayit_lin_b4: 100 bolum, ortalama odul 500.00 (beklenen 500.00), son durumu farkli 2, beklenenden farkli bolum 2
+HIL KALDI: sureler olculmedi. Ciktiyi inceleyin.
+
+hil_cartpole surum 4 (CartPole kapali dongu: fizik ARM'da, karar FPGA'da, ag G-2x128_k16_tau8_s0)
+global timer kapaliydi, acildi
+derleyici iyilestirmesi acik (__OPTIMIZE__); seviye UserConfig'de
+cp 2x128 IP 0x10=0x00000000
+  FPGA: bolum 81 (tohum 20081): odul 500 (beklenen 500), ilk eylem farki adim 448, kart son durumu 40004c9cc528a606 3ff23e2557b4f07f bf712ed03117ee48 bfb732e901dcb5e4
+FPGA: 100 bolum, ortalama odul 476.82 (beklenen 476.82), odulu farkli 0, kart modlari arasi farkli 0; bilgi: Python'dan eylem dizisi farkli 1, son durumu farkli 1, adimda FPGA != ARM_eski 0, gecersiz okuma 0
+ARM: 100 bolum, ortalama odul 476.82 (beklenen 476.82), odulu farkli 0, kart modlari arasi farkli 0; bilgi: Python'dan eylem dizisi farkli 1, son durumu farkli 1
+ARM_eski: 100 bolum, ortalama odul 476.82 (beklenen 476.82), odulu farkli 0, kart modlari arasi farkli 0; bilgi: Python'dan eylem dizisi farkli 1, son durumu farkli 1
+kayit: 100 bolum, ortalama odul 476.82 (beklenen 476.82), odulu farkli 0, kart modlari arasi farkli 0; bilgi: Python'dan eylem dizisi farkli 1, son durumu farkli 1
+ARM_2x32: 100 bolum, ortalama odul 500.00 (beklenen 500.00), odulu farkli 0, kart modlari arasi farkli 0; bilgi: Python'dan eylem dizisi farkli 0, son durumu farkli 0
+kayit_2x32: 100 bolum, ortalama odul 500.00 (beklenen 500.00), odulu farkli 0, kart modlari arasi farkli 0; bilgi: Python'dan eylem dizisi farkli 0, son durumu farkli 0
+lin_f32: 100 bolum, ortalama odul 500.00 (beklenen 500.00), odulu farkli 0, kart modlari arasi farkli 0; bilgi: Python'dan eylem dizisi farkli 0, son durumu farkli 0
+kayit_lin_f32: 100 bolum, ortalama odul 500.00 (beklenen 500.00), odulu farkli 0, kart modlari arasi farkli 0; bilgi: Python'dan eylem dizisi farkli 0, son durumu farkli 0
+  lin_b4: bolum 8 (tohum 20008): odul 500 (beklenen 500), ilk eylem farki adim 396, kart son durumu bfd44dfffe143148 3f9191ca4e613ce8 3f5f7106512cceb6 bf93db395dc2d910
+  lin_b4: bolum 66 (tohum 20066): odul 500 (beklenen 500), ilk eylem farki adim 438, kart son durumu bfd3038d9b9e2f53 3f9fddb98882ea70 bf34e85de3091f80 bfa487d90db93248
+lin_b4: 100 bolum, ortalama odul 500.00 (beklenen 500.00), odulu farkli 0, kart modlari arasi farkli 0; bilgi: Python'dan eylem dizisi farkli 2, son durumu farkli 2
+kayit_lin_b4: 100 bolum, ortalama odul 500.00 (beklenen 500.00), odulu farkli 0, kart modlari arasi farkli 0; bilgi: Python'dan eylem dizisi farkli 2, son durumu farkli 2
+HIL GECTI: 10 modun hepsinde 100 bolumun odulu beklenenle ayni, ayni yorungeyi paylasan modlar kartta bit bit ayni; Python'dan son bit farki olan bolum (bilgi): 3
+CSV_BASLA
+hil,mod,adim,ns_adim,en_cok_okuma
+hil,FPGA,47682,1362.4,1
+hil,ARM,47682,1404.8,0
+hil,ARM_eski,47682,1991.7,0
+hil,kayit,47682,531.4,0
+hil,ARM_2x32,50000,933.4,0
+hil,kayit_2x32,50000,531.4,0
+hil,lin_f32,50000,621.0,0
+hil,kayit_lin_f32,50000,531.4,0
+hil,lin_b4,50000,825.9,0
+hil,kayit_lin_b4,50000,531.4,0
+fizik,ns_adim
+fizik,594.8
+CSV_BITTI
+HIL BITTI

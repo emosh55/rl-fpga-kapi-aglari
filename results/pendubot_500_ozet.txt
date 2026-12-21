@@ -1,0 +1,37 @@
+Pendubot gurbuz egitim: 100 Hz'de egitilen (pendubot_t6r) ile 500 Hz'de egitilen (pendubot_t6r5) aglar
+Yarisma dayaniklilik testi (train/pendubot_saglam.py), genel = 6 olcut ortalamasi; ogrenciler tohum ortalamasi,
+usta tek; nominal = bozulmasiz x0 = 0 bolumu basarili olan tohum sayisi
+
+Test hizi 100 Hz
+ag              egitim  n  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+usta            100 Hz  1     1/1      0.676     0.476     1.000     1.000     0.619     0.780   0.759  0.759
+usta            500 Hz  1     1/1      0.767     0.429     1.000     1.000     0.762     0.800   0.793  0.793
+K-64_b8_m       100 Hz  5     3/5      0.365     0.295     0.581     0.524     0.514     0.516   0.466  0.300
+K-64_b8_m       500 Hz  5     4/5      0.460     0.314     0.781     0.667     0.552     0.452   0.538  0.244
+K-64x32_b8_m    100 Hz  5     4/5      0.543     0.486     0.981     0.800     0.600     0.652   0.677  0.649
+K-64x32_b8_m    500 Hz  5     4/5      0.550     0.400     0.895     0.800     0.648     0.620   0.652  0.562
+K-64x64_b8_m    100 Hz  5     5/5      0.590     0.486     0.981     0.876     0.533     0.680   0.691  0.614
+K-64x64_b8_m    500 Hz  5     4/5      0.582     0.438     0.943     0.714     0.552     0.556   0.631  0.544
+K-64_b0         100 Hz  5     5/5      0.646     0.419     1.000     0.981     0.600     0.768   0.736  0.720
+K-64_b0         500 Hz  5     5/5      0.687     0.419     1.000     1.000     0.743     0.712   0.760  0.708
+
+Test hizi 500 Hz
+ag              egitim  n  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+usta            100 Hz  1     1/1      0.214     0.571     0.571     0.429     0.619     0.300   0.451  0.451
+usta            500 Hz  1     0/1      0.281     0.524     0.762     0.286     0.762     0.420   0.506  0.506
+K-64_b8_m       100 Hz  5     0/5      0.065     0.086     0.019     0.048     0.533     0.092   0.140  0.097
+K-64_b8_m       500 Hz  5     3/5      0.244     0.343     0.505     0.400     0.552     0.216   0.377  0.128
+K-64x32_b8_m    100 Hz  5     1/5      0.167     0.476     0.219     0.248     0.638     0.164   0.319  0.182
+K-64x32_b8_m    500 Hz  5     1/5      0.382     0.524     0.638     0.619     0.648     0.380   0.532  0.327
+K-64x64_b8_m    100 Hz  5     2/5      0.202     0.448     0.190     0.295     0.533     0.204   0.312  0.217
+K-64x64_b8_m    500 Hz  5     2/5      0.327     0.486     0.562     0.467     0.629     0.276   0.458  0.329
+K-64_b0         100 Hz  5     0/5      0.110     0.457     0.057     0.095     0.571     0.056   0.224  0.207
+K-64_b0         500 Hz  5     2/5      0.301     0.486     0.810     0.390     0.838     0.376   0.533  0.381
+
+Ogrenciler, 500 Hz bozulmali ortamda test puani (100 test tohumu, 500 Hz gurbuz ustaya gore normalize)
+  K-64_b8_m      0.854 (en kotu 0.808), 0.90 gecen 0/5, egitim 2.2 dk
+  K-64x32_b8_m   0.974 (en kotu 0.964), 0.90 gecen 5/5, egitim 2.0 dk
+  K-64x64_b8_m   0.975 (en kotu 0.968), 0.90 gecen 5/5, egitim 2.8 dk
+  K-64_b0        0.926 (en kotu 0.874), 0.90 gecen 4/5, egitim 2.3 dk
+500 Hz gurbuz usta: R 628.6 (rastgele 11.2; odul x 1/5, 100 Hz ile ayni olcek), 30.6 dk
+  secilen ogrenme hizi 1e-4, dogrulama en iyi 837.3 (adim 12500000; adim 0 = 100 Hz usta), ayrinti results/pendubot_500_secim.txt

@@ -1,0 +1,22 @@
+termo,task,D,eski_ns,tamsayi_ns,sayim_ns
+termo,lunarlander,8,1568.4,1623.8,471.0
+ip,task,net_id,kapi,W,fpga_net_ns,arm_net_ns,fpga_karar_eski_ns,arm_karar_eski_ns,fpga_karar_sayim_ns,arm_karar_sayim_ns,en_cok_okuma
+ip,lunarlander,G-2x256_k16_tau8_s0,503,4,1050.6,1512.2,2641.4,3093.1,1562.2,2050.3,1
+ip,lunarlander,G-2x1024_k16_tau16_s0,2009,4,1050.6,6431.7,2641.4,7991.5,1562.3,6951.4,1
+arm,task,net_id,kapi,arm_net_ns,arm_karar_sayim_ns,fpga_karar_sayim_ns,fpga_bolu_arm
+arm,lunarlander,G-2x128_k16_tau4_s0,250,722.2,1235.4,1562.2,1.26
+arm,lunarlander,G-3x128_k16_tau4_s0,370,871.4,1398.1,1562.2,1.12
+arm,lunarlander,G-2x512_k16_tau8_s0,1005,3173.0,3690.3,1562.2,0.42
+# -O3 (ayni bitstream, ayni program; iki kosu, ikincisi asagida)
+termo,lunarlander,8,1681.6,1526.6,475.8
+ip,lunarlander,G-2x256_k16_tau8_s0,503,4,1040.6,1499.1,2794.9,3200.1,1576.7,2044.2,1
+ip,lunarlander,G-2x1024_k16_tau16_s0,2009,4,1040.6,6415.3,2784.4,8076.3,1576.4,6950.5,1
+arm,lunarlander,G-2x128_k16_tau4_s0,250,716.3,1259.4,1576.7,1.25
+arm,lunarlander,G-3x128_k16_tau4_s0,370,856.1,1395.3,1576.7,1.13
+arm,lunarlander,G-2x512_k16_tau8_s0,1005,3158.9,3688.5,1576.7,0.43
+termo,lunarlander,8,1705.2,1526.2,475.8
+ip,lunarlander,G-2x256_k16_tau8_s0,503,4,1040.6,1499.1,2777.9,3165.4,1576.9,2043.6,1
+ip,lunarlander,G-2x1024_k16_tau16_s0,2009,4,1040.6,6415.3,2778.2,8101.3,1576.5,6955.0,1
+arm,lunarlander,G-2x128_k16_tau4_s0,250,716.3,1259.0,1576.9,1.25
+arm,lunarlander,G-3x128_k16_tau4_s0,370,856.1,1395.4,1576.9,1.13
+arm,lunarlander,G-2x512_k16_tau8_s0,1005,3158.9,3689.5,1576.9,0.43

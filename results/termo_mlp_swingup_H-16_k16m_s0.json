@@ -1,0 +1,61 @@
+{
+  "task": "CartPoleSwingUp-v0",
+  "net_id": "H-16_k16m_s0",
+  "commit": "9cce747",
+  "args": {
+    "task": "CartPoleSwingUp-v0",
+    "hidden": "16",
+    "k": 16,
+    "esik": "m",
+    "seed": 0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.003,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "giris_bit": 80,
+  "secilen_tur": 4,
+  "test_R": 246.09666581208074,
+  "test_norm": 0.5368,
+  "turlar": [
+    {
+      "tur": 0,
+      "veri": 50000,
+      "kayip": 0.5217,
+      "secim": 54.24429324660362,
+      "secim_norm": 0.0914
+    },
+    {
+      "tur": 1,
+      "veri": 52287,
+      "kayip": 0.5071,
+      "secim": 68.5824539770957,
+      "secim_norm": 0.1247
+    },
+    {
+      "tur": 2,
+      "veri": 54475,
+      "kayip": 0.499,
+      "secim": 51.02014057254737,
+      "secim_norm": 0.0839
+    },
+    {
+      "tur": 3,
+      "veri": 57048,
+      "kayip": 0.5324,
+      "secim": 217.2747042889333,
+      "secim_norm": 0.4699
+    },
+    {
+      "tur": 4,
+      "veri": 61557,
+      "kayip": 0.4859,
+      "secim": 241.86936428537854,
+      "secim_norm": 0.527
+    }
+  ],
+  "sure_dk": 0.2
+}

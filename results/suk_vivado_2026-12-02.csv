@@ -1,0 +1,17 @@
+oge,deger,birim,kaynak
+toplam_LUT,1089,LUT,report_utilization system_wrapper (routed)
+toplam_FF,940,FF,report_utilization system_wrapper
+pbk_LUT,716,LUT,system_pbk_0 (cekirdek + AXI kabugu)
+pbk_FF,481,FF,system_pbk_0
+pbk_SRL,3,SRL,system_pbk_0
+axi_periph_LUT,356,LUT,system_ps7_axi_periph_0
+DSP,44,DSP48E1,32 cekirdek carpimi + 12 (Vivado'nun bos DSP'lere koydugu toplayicilar; dokum alinmadi)
+BRAM,0,RAMB,
+LUT_hucresi,1360,LUT,pbk.tcl OZET satiri (hucre sayisi)
+WNS,1.940,ns,100 MHz FCLK0
+WHS,0.078,ns,
+guc,1.439,W,report_power vektorsuz (PS taban 1.371)
+Tj,41.6,C,
+DRC_hata,0,,guvenlik_kontrol.tcl
+PL_port,0,,guvenlik_kontrol.tcl
+xsim,GECTI,,400 vektor 0 hata, sayac 21-21, en cok 6 okuma

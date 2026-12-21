@@ -1,0 +1,9 @@
+ip,task,tag,W,mac,paketleme_ns,fpga_ag_ns,fpga_karar_ns,arm_karar_ns,arm_neon_ns,en_cok_okuma
+ip,CartPole-v1,cp_lin4,1,8,326.8,420.2,722.6,330.5,0.0,1
+ip,Acrobot-v1,ac_lin4,2,18,577.6,630.4,1200.2,650.9,0.0,1
+ip,LunarLander-v3,ll_lin4,2,32,758.9,630.4,1382.5,869.3,0.0,1
+ip,LunarLander-v3,ll_32,2,384,760.7,630.4,1382.2,3702.2,1279.7,1
+arm,task,net,mac,arm_karar_ns,arm_neon_ns
+arm,CartPole-v1,cartpole_K-lin_b0_s0,8,124.4,0.0
+arm,Acrobot-v1,acrobot_K-lin_b0_s0,18,457.2,0.0
+arm,LunarLander-v3,lunarlander_K-lin_b0_s0,32,651.7,533.0

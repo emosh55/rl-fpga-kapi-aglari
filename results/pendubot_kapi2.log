@@ -1,0 +1,582 @@
+PENDUBOT KAPI2 basladi 2026-11-26 11:38:03
+pendubot_t6 K=256t: boyut 0 [-0.992 .. 0.992]; boyut 1 [-0.992 .. 0.992]; boyut 2 [-0.992 .. 0.992]; boyut 3 [-0.992 .. 0.992]; boyut 4 [-5.397 .. 12.499]; boyut 5 [-13.958 .. 7.224]
+pendubot_t6 K=512t: boyut 0 [-0.996 .. 0.996]; boyut 1 [-0.996 .. 0.996]; boyut 2 [-0.996 .. 0.996]; boyut 3 [-0.996 .. 0.996]; boyut 4 [-5.432 .. 12.534]; boyut 5 [-13.999 .. 7.266]
+=== A. termometre bitleri uzerinde float MLP 64, K=512t, tohum 0 ===
+~/fpga-rl/train/klasik.py:162: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2474, 'secim': 293.3419372090583, 'secim_norm': np.float64(0.3216)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3198, 'secim': 427.2576560238373, 'secim_norm': np.float64(0.4784)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.34, 'secim': 483.64279423424904, 'secim_norm': np.float64(0.5445)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.4061, 'secim': 597.515323712993, 'secim_norm': np.float64(0.6778)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.48, 'secim': 781.8693963085399, 'secim_norm': np.float64(0.8937)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "H-64_k512t_s0",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "hidden": "64",
+    "k": 512,
+    "esik": "t",
+    "seed": 0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.003,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "giris_bit": 3072,
+  "secilen_tur": 4,
+  "test_R": 812.6393594094975,
+  "test_norm": 0.9297,
+  "sure_dk": 0.3
+}
+=== A. termometre bitleri uzerinde float MLP 64, K=512t, tohum 1 ===
+~/fpga-rl/train/klasik.py:162: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2458, 'secim': 296.8264136468088, 'secim_norm': np.float64(0.3257)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3272, 'secim': 357.9465914088502, 'secim_norm': np.float64(0.3973)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.3518, 'secim': 569.6006338653875, 'secim_norm': np.float64(0.6451)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.3908, 'secim': 868.0988653467455, 'secim_norm': np.float64(0.9947)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.3727, 'secim': 809.4207933021073, 'secim_norm': np.float64(0.926)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "H-64_k512t_s1",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "hidden": "64",
+    "k": 512,
+    "esik": "t",
+    "seed": 1,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.003,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "giris_bit": 3072,
+  "secilen_tur": 3,
+  "test_R": 862.4979088204425,
+  "test_norm": 0.9881,
+  "sure_dk": 0.3
+}
+=== A. termometre bitleri uzerinde float MLP 64, K=512t, tohum 2 ===
+~/fpga-rl/train/klasik.py:162: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2424, 'secim': 204.55254479323915, 'secim_norm': np.float64(0.2176)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3429, 'secim': 265.0443714739898, 'secim_norm': np.float64(0.2885)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.3919, 'secim': 498.10954977443197, 'secim_norm': np.float64(0.5614)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.3706, 'secim': 486.55740524834545, 'secim_norm': np.float64(0.5479)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.4101, 'secim': 846.9159467775748, 'secim_norm': np.float64(0.9699)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "H-64_k512t_s2",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "hidden": "64",
+    "k": 512,
+    "esik": "t",
+    "seed": 2,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.003,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "giris_bit": 3072,
+  "secilen_tur": 4,
+  "test_R": 844.5809425545611,
+  "test_norm": 0.9671,
+  "sure_dk": 0.3
+}
+=== B. kapi 4x2048 tau 8 tohum 0 adim 5000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2718, 'secim_ayrik': 108.79899689878916, 'secim_yumusak': 141.43026255719664, 'secim_ayrik_norm': np.float64(0.1055)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3576, 'secim_ayrik': 307.88113190860906, 'secim_yumusak': 287.53738342697636, 'secim_ayrik_norm': np.float64(0.3386)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.3867, 'secim_ayrik': 397.1951130495449, 'secim_yumusak': 351.8388911400533, 'secim_ayrik_norm': np.float64(0.4432)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.4811, 'secim_ayrik': 430.1763224019654, 'secim_yumusak': 463.8151043612975, 'secim_ayrik_norm': np.float64(0.4818)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.4969, 'secim_ayrik': 426.90731961726686, 'secim_yumusak': 454.23319235971775, 'secim_ayrik_norm': np.float64(0.478)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-4x2048_k256t_tau8_s0",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 4,
+    "width": 2048,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 431.08735832749073,
+  "test_R_std": 50.11451245964543,
+  "test_norm": 0.4829,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1055,
+  "sure_dk": 0.7
+}
+=== B. kapi 6x1024 tau 8 tohum 0 adim 5000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2781, 'secim_ayrik': 135.07797003369197, 'secim_yumusak': 113.46901203678846, 'secim_ayrik_norm': np.float64(0.1363)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3823, 'secim_ayrik': 305.4788899386919, 'secim_yumusak': 272.9590217921314, 'secim_ayrik_norm': np.float64(0.3358)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.413, 'secim_ayrik': 390.7166301662811, 'secim_yumusak': 398.1267737161961, 'secim_ayrik_norm': np.float64(0.4356)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.5235, 'secim_ayrik': 427.24018128460244, 'secim_yumusak': 480.7702733380452, 'secim_ayrik_norm': np.float64(0.4784)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.5694, 'secim_ayrik': 305.507453107123, 'secim_yumusak': 352.82758170320193, 'secim_ayrik_norm': np.float64(0.3359)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-6x1024_k256t_tau8_s0",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 6,
+    "width": 1024,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 428.8605507324256,
+  "test_R_std": 48.67335025363498,
+  "test_norm": 0.4803,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1363,
+  "sure_dk": 0.8
+}
+=== B. kapi 8x1024 tau 8 tohum 0 adim 5000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2664, 'secim_ayrik': 97.32890148232966, 'secim_yumusak': 96.03668726232172, 'secim_ayrik_norm': np.float64(0.0921)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3786, 'secim_ayrik': 224.57679646628858, 'secim_yumusak': 205.83273484600267, 'secim_ayrik_norm': np.float64(0.2411)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.4332, 'secim_ayrik': 256.7210768616531, 'secim_yumusak': 276.59194488587707, 'secim_ayrik_norm': np.float64(0.2787)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.528, 'secim_ayrik': 299.2943346622007, 'secim_yumusak': 318.00159808368653, 'secim_ayrik_norm': np.float64(0.3286)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.6165, 'secim_ayrik': 340.4473430983102, 'secim_yumusak': 346.02981963709937, 'secim_ayrik_norm': np.float64(0.3768)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-8x1024_k256t_tau8_s0",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 8,
+    "width": 1024,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 337.0959461294394,
+  "test_R_std": 46.356741435604775,
+  "test_norm": 0.3728,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.0921,
+  "sure_dk": 1.0
+}
+=== B. kapi 4x1024 tau 8 tohum 0 adim 20000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.345, 'secim_ayrik': 123.93855345239373, 'secim_yumusak': 119.11567909608844, 'secim_ayrik_norm': np.float64(0.1232)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.4266, 'secim_ayrik': 279.81037890880697, 'secim_yumusak': 256.64518017066473, 'secim_ayrik_norm': np.float64(0.3058)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.548, 'secim_ayrik': 376.81847037370665, 'secim_yumusak': 378.6612957036504, 'secim_ayrik_norm': np.float64(0.4194)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.5663, 'secim_ayrik': 416.6850091485829, 'secim_yumusak': 429.77761951561644, 'secim_ayrik_norm': np.float64(0.466)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.6529, 'secim_ayrik': 399.6829035716608, 'secim_yumusak': 323.3065934351461, 'secim_ayrik_norm': np.float64(0.4461)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-4x1024_k256t_tau8_s0_st20000",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 4,
+    "width": 1024,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 20000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 411.4939790958434,
+  "test_R_std": 48.947861525361404,
+  "test_norm": 0.46,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1232,
+  "sure_dk": 2.0
+}
+=== B. kapi 4x2048 tau 8 tohum 1 adim 5000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2652, 'secim_ayrik': 148.66833820175262, 'secim_yumusak': 136.65473827083838, 'secim_ayrik_norm': np.float64(0.1522)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3332, 'secim_ayrik': 296.92928397256105, 'secim_yumusak': 312.58317507725553, 'secim_ayrik_norm': np.float64(0.3258)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.3893, 'secim_ayrik': 367.2902729603075, 'secim_yumusak': 305.385053890737, 'secim_ayrik_norm': np.float64(0.4082)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.5049, 'secim_ayrik': 436.02046766777033, 'secim_yumusak': 355.27414733953736, 'secim_ayrik_norm': np.float64(0.4887)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.5228, 'secim_ayrik': 410.2136970206613, 'secim_yumusak': 381.04884950993517, 'secim_ayrik_norm': np.float64(0.4585)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-4x2048_k256t_tau8_s1",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 4,
+    "width": 2048,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 417.178513386201,
+  "test_R_std": 86.27785263448843,
+  "test_norm": 0.4666,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1522,
+  "sure_dk": 0.7
+}
+=== B. kapi 6x1024 tau 8 tohum 1 adim 5000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2756, 'secim_ayrik': 119.75425858319845, 'secim_yumusak': 123.72954581758846, 'secim_ayrik_norm': np.float64(0.1183)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3835, 'secim_ayrik': 403.87697061437393, 'secim_yumusak': 393.18416889850846, 'secim_ayrik_norm': np.float64(0.4511)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.41, 'secim_ayrik': 413.2684677758276, 'secim_yumusak': 386.0239491053686, 'secim_ayrik_norm': np.float64(0.462)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.5049, 'secim_ayrik': 241.65475793626374, 'secim_yumusak': 274.31935180980514, 'secim_ayrik_norm': np.float64(0.2611)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.5417, 'secim_ayrik': 347.785390793567, 'secim_yumusak': 348.54693617833647, 'secim_ayrik_norm': np.float64(0.3854)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-6x1024_k256t_tau8_s1",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 6,
+    "width": 1024,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 413.91490746673827,
+  "test_R_std": 34.68780513423745,
+  "test_norm": 0.4628,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1183,
+  "sure_dk": 0.8
+}
+=== B. kapi 8x1024 tau 8 tohum 1 adim 5000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2719, 'secim_ayrik': 107.04507053956728, 'secim_yumusak': 93.37783255150312, 'secim_ayrik_norm': np.float64(0.1035)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3353, 'secim_ayrik': 181.29896358684056, 'secim_yumusak': 196.1068230792607, 'secim_ayrik_norm': np.float64(0.1904)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.4156, 'secim_ayrik': 353.2048368415112, 'secim_yumusak': 344.0554520707868, 'secim_ayrik_norm': np.float64(0.3917)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.4949, 'secim_ayrik': 332.4655318176509, 'secim_yumusak': 347.7671479336833, 'secim_ayrik_norm': np.float64(0.3674)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.5297, 'secim_ayrik': 322.01294996948536, 'secim_yumusak': 295.20066214991675, 'secim_ayrik_norm': np.float64(0.3552)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-8x1024_k256t_tau8_s1",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 8,
+    "width": 1024,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 350.72382833036664,
+  "test_R_std": 55.3032308912198,
+  "test_norm": 0.3888,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1035,
+  "sure_dk": 0.9
+}
+=== B. kapi 4x1024 tau 8 tohum 1 adim 20000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.3553, 'secim_ayrik': 106.86923297086035, 'secim_yumusak': 105.1870559983095, 'secim_ayrik_norm': np.float64(0.1032)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3853, 'secim_ayrik': 218.51977378527172, 'secim_yumusak': 219.68708641937815, 'secim_ayrik_norm': np.float64(0.234)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.5504, 'secim_ayrik': 145.95158277313124, 'secim_yumusak': 165.35882981189116, 'secim_ayrik_norm': np.float64(0.149)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.5737, 'secim_ayrik': 198.63314071433118, 'secim_yumusak': 269.60846717154993, 'secim_ayrik_norm': np.float64(0.2107)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.618, 'secim_ayrik': 384.25131219476185, 'secim_yumusak': 381.8398418056469, 'secim_ayrik_norm': np.float64(0.4281)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-4x1024_k256t_tau8_s1_st20000",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 4,
+    "width": 1024,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 20000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": 389.0109931136683,
+  "test_R_std": 40.603908206367954,
+  "test_norm": 0.4336,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1032,
+  "sure_dk": 2.0
+}
+=== B. kapi 4x2048 tau 8 tohum 2 adim 5000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2739, 'secim_ayrik': 46.500591575650766, 'secim_yumusak': 143.09011781300143, 'secim_ayrik_norm': np.float64(0.0326)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3718, 'secim_ayrik': 279.6078865080732, 'secim_yumusak': 324.08554081325576, 'secim_ayrik_norm': np.float64(0.3055)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.3894, 'secim_ayrik': 284.7009617691872, 'secim_yumusak': 291.6340668704281, 'secim_ayrik_norm': np.float64(0.3115)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.3886, 'secim_ayrik': 325.33674143697425, 'secim_yumusak': 328.42692864971, 'secim_ayrik_norm': np.float64(0.3591)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.4645, 'secim_ayrik': 286.61057818313066, 'secim_yumusak': 357.16924437070304, 'secim_ayrik_norm': np.float64(0.3137)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-4x2048_k256t_tau8_s2",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 4,
+    "width": 2048,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 3,
+  "test_R": 328.86591457957155,
+  "test_R_std": 50.592544415546016,
+  "test_norm": 0.3632,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.0326,
+  "sure_dk": 0.7
+}
+=== B. kapi 6x1024 tau 8 tohum 2 adim 5000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.287, 'secim_ayrik': 134.12119033227748, 'secim_yumusak': 129.2426507576629, 'secim_ayrik_norm': np.float64(0.1352)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.3808, 'secim_ayrik': 230.4191262898256, 'secim_yumusak': 229.27333297324782, 'secim_ayrik_norm': np.float64(0.2479)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.4537, 'secim_ayrik': 456.7544197531006, 'secim_yumusak': 427.27892296042586, 'secim_ayrik_norm': np.float64(0.513)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.4885, 'secim_ayrik': 360.4508840901862, 'secim_yumusak': 367.0770964312183, 'secim_ayrik_norm': np.float64(0.4002)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.5342, 'secim_ayrik': 349.5689865798077, 'secim_yumusak': 350.5036396076646, 'secim_ayrik_norm': np.float64(0.3875)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-6x1024_k256t_tau8_s2",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 6,
+    "width": 1024,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 452.56841313886105,
+  "test_R_std": 46.01221128455505,
+  "test_norm": 0.5081,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1352,
+  "sure_dk": 0.8
+}
+=== B. kapi 8x1024 tau 8 tohum 2 adim 5000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2735, 'secim_ayrik': 86.6352094484012, 'secim_yumusak': 89.23356955689037, 'secim_ayrik_norm': np.float64(0.0796)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.386, 'secim_ayrik': 330.5324558929124, 'secim_yumusak': 329.2677868617281, 'secim_ayrik_norm': np.float64(0.3652)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.4652, 'secim_ayrik': 409.4176376961735, 'secim_yumusak': 365.8296686129495, 'secim_ayrik_norm': np.float64(0.4575)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.4722, 'secim_ayrik': 399.90447149047577, 'secim_yumusak': 404.0320796293758, 'secim_ayrik_norm': np.float64(0.4464)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.5396, 'secim_ayrik': 363.85947904803254, 'secim_yumusak': 351.9966526091094, 'secim_ayrik_norm': np.float64(0.4042)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-8x1024_k256t_tau8_s2",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 8,
+    "width": 1024,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 404.24610460080237,
+  "test_R_std": 31.97960584900058,
+  "test_norm": 0.4515,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.0796,
+  "sure_dk": 0.9
+}
+=== B. kapi 4x1024 tau 8 tohum 2 adim 20000 (K=256t) ===
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.343, 'secim_ayrik': 124.42956233810942, 'secim_yumusak': 108.7768800481516, 'secim_ayrik_norm': np.float64(0.1238)}
+{'tur': 1, 'veri': 70000, 'kayip': 0.4244, 'secim_ayrik': 269.6994336442233, 'secim_yumusak': 296.6845712668218, 'secim_ayrik_norm': np.float64(0.2939)}
+{'tur': 2, 'veri': 90000, 'kayip': 0.5234, 'secim_ayrik': 340.4687945410722, 'secim_yumusak': 313.0034204738974, 'secim_ayrik_norm': np.float64(0.3768)}
+{'tur': 3, 'veri': 110000, 'kayip': 0.5567, 'secim_ayrik': 248.6349739665102, 'secim_yumusak': 283.9963128419536, 'secim_ayrik_norm': np.float64(0.2693)}
+{'tur': 4, 'veri': 130000, 'kayip': 0.6061, 'secim_ayrik': 308.97613645185845, 'secim_yumusak': 343.7380154561922, 'secim_ayrik_norm': np.float64(0.3399)}
+{
+  "task": "PendubotT6-v0",
+  "net_id": "G-4x1024_k256t_tau8_s2_st20000",
+  "commit": "32afb1b",
+  "args": {
+    "task": "PendubotT6-v0",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 4,
+    "width": 1024,
+    "k": 256,
+    "esik": "t",
+    "tau": 8.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 20000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": 321.8561006783511,
+  "test_R_std": 53.57409555861093,
+  "test_norm": 0.355,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.1238,
+  "sure_dk": 2.0
+}
+Pendubot 6 Nm kapi aglari: buyutme (train/pendubot_kapi2.sh, pendubot_kapi satirlari dahil), usta R 872.7
+
+A. termometre bitleri uzerinde float MLP (64 gizli): kodlama yetiyor mu
+  k64u   test ort 0.6957  min 0.5522  0/3
+  k128t  test ort 0.7976  min 0.6171  1/3
+  k256t  test ort 0.9167  min 0.8190  2/3
+  k512t  test ort 0.9616  min 0.9297  3/3
+
+B. kapi aglari (u = %0.5-%99.5 yuzdelik aralik, t = tam aralik; K=64u satirlari pendubot_hassasiyet kosusundan)
+ag        esik   tau  adim   tohum  test ort   min    0.90'i gecen  kullanilan kapi (ort)
+2x1024   256t     16  5000   3      0.3266   0.2931  0/3           2010
+2x1024   64u      16  5000   3      0.2561   0.2423  0/3           2019
+3x1024   256t      8  5000   3      0.4403   0.3333  0/3           3010
+3x1024   256t     16  5000   3      0.3589   0.2826  0/3           2991
+3x1024   64u      16  5000   3      0.3655   0.3038  0/3           2985
+4x1024   256t      8  5000   3      0.4184   0.3433  0/3           3977
+4x1024   256t      8  20000  3      0.4162   0.3550  0/3           3953
+4x1024   256t     16  5000   3      0.3826   0.3602  0/3           3954
+4x1024   64u      16  5000   3      0.3988   0.3692  0/3           3954
+6x1024   256t      8  5000   3      0.4837   0.4628  0/3           5871
+4x2048   256t      8  5000   3      0.4376   0.3632  0/3           7972
+8x1024   256t      8  5000   3      0.4044   0.3728  0/3           7571
+
+Karsilastirma: 8 bit MLP 64 noron (--olcek max) 5/5 0.975, 960 MAC.

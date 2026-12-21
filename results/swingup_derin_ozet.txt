@@ -1,0 +1,10 @@
+Swing-up derin kapi aglari (K=64u, W=10), usta R 445.6; tau secim kumesiyle, secilene 5 tohum
+ag        tau  tohum  test ort   min    0.90'i gecen  kullanilan kapi (ort)
+3x256       8  5      0.7768   0.7004  0/5           756
+3x512       8  5      0.8699   0.6863  3/5           1510
+4x256       8  5      0.7845   0.7358  0/5           998
+4x512       8  5      0.9877   0.9601  5/5           1996
+3x1024      8  5      0.9629   0.8344  4/5           2982
+
+Yeten en kucuk derin kapi agi: 4x512, 1996 kapi
+Karsilastirma: 2 katman K=64u en iyi 2x1024 tau 8 0.87 (0/3); 16 noron 8 bit MLP 5/5 0.9998 (112 MAC).

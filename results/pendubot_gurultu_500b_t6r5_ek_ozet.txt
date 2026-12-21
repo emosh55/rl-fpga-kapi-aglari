@@ -1,0 +1,21 @@
+Dayaniklilik puaninin sayisal gurultusu (train/pendubot_gurultu.py): m1 * (1 + j*1e-12), j = 0..7
+on ek pendubot_t6r5; genel = robustness_v2; cev = j>0 olcumlerinde j=0'a gore sonucu degisen bolum orani
+
+== 100 Hz ==
+ag             tohum    j=0    ort    std    min    max    cev
+K-64x32_b8_m      s0  0.645  0.649  0.017  0.628  0.676  0.293
+K-64x32_b8_m      s1  0.753  0.735  0.027  0.681  0.762  0.205
+K-64x32_b8_m      s2  0.697  0.697  0.015  0.671  0.720  0.244
+K-64x32_b8_m      s3  0.643  0.617  0.030  0.567  0.646  0.316
+K-64x32_b8_m      s4  0.518  0.522  0.040  0.442  0.586  0.369
+K-64x32_b8_m     ort  0.651  0.644  0.016  0.625  0.666   <- 5 tohum ortalamasi
+
+== 500 Hz, olcume +8 ms ==
+ag             tohum    j=0    ort    std    min    max    cev
+K-64x32_b8_m      s0  0.577  0.597  0.030  0.572  0.646  0.320
+K-64x32_b8_m      s1  0.808  0.803  0.014  0.786  0.830  0.142
+K-64x32_b8_m      s2  0.748  0.742  0.016  0.711  0.758  0.185
+K-64x32_b8_m      s3  0.750  0.742  0.016  0.718  0.762  0.206
+K-64x32_b8_m      s4  0.398  0.383  0.026  0.337  0.415  0.310
+K-64x32_b8_m     ort  0.656  0.653  0.008  0.643  0.662   <- 5 tohum ortalamasi
+

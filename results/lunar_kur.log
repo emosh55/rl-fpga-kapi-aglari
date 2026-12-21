@@ -1,0 +1,35 @@
+LunarLander hazir: (8,) Discrete(4)
+LunarLander hazir: (8,) Discrete(4)
+LunarLander ustasi egitiliyor: 1000000 adim, 100k adimda bir satir
+  adim 100000/1000000  ort_odul -60.2  0.2 dk
+  adim 200000/1000000  ort_odul -6.0  0.6 dk
+  adim 300000/1000000  ort_odul 33.4  1.3 dk
+  adim 400000/1000000  ort_odul 89.7  2.1 dk
+  adim 500000/1000000  ort_odul 103.2  2.8 dk
+  adim 600000/1000000  ort_odul 123.6  3.5 dk
+  adim 700000/1000000  ort_odul 141.7  4.2 dk
+  adim 800000/1000000  ort_odul 150.2  4.9 dk
+  adim 900000/1000000  ort_odul 149.5  5.6 dk
+  adim 1000000/1000000  ort_odul 160.9  6.2 dk
+{
+  "task": "LunarLander-v3",
+  "seed": 0,
+  "commit": "00590b0",
+  "R_usta": 259.2167824613916,
+  "R_usta_std": 31.759792899712867,
+  "R_rastgele": -185.4745879646438,
+  "R_rastgele_std": 111.94737891691574,
+  "test_seeds": "20000-20099",
+  "sure_dk": 6.4
+}
+LunarLander-v3: 50000 durum, 152 bolum, 128 bit
+  boyut 0: aralik [-0.480, 0.422], farkli esik 16/16, sabit bit 0
+  boyut 1: aralik [-0.038, 1.527], farkli esik 16/16, sabit bit 0
+  boyut 2: aralik [-0.811, 0.800], farkli esik 16/16, sabit bit 0
+  boyut 3: aralik [-0.638, 0.509], farkli esik 16/16, sabit bit 0
+  boyut 4: aralik [-0.376, 0.492], farkli esik 16/16, sabit bit 0
+  boyut 5: aralik [-1.001, 1.094], farkli esik 16/16, sabit bit 0
+  boyut 6: aralik [0.000, 1.000], farkli esik 2/16, sabit bit 3
+  boyut 7: aralik [0.000, 1.000], farkli esik 2/16, sabit bit 4
+  ustanin eylem dagilimi: [0.33078 0.12366 0.40508 0.14048]
+LUNAR KURULUM BITTI

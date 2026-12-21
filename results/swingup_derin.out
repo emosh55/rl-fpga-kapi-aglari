@@ -1,0 +1,165 @@
+SWING-UP DERIN basladi 2026-11-24 14:55:36
+=== 3x256 tau 8 tohum 0 ===
+  "net_id": "G-3x256_k64u_tau8_s0",
+  "test_norm": 0.8758,
+  "sure_dk": 0.4
+=== 3x256 tau 16 tohum 0 ===
+  "net_id": "G-3x256_k64u_tau16_s0",
+  "test_norm": 0.6524,
+  "sure_dk": 0.3
+=== 3x512 tau 8 tohum 0 ===
+  "net_id": "G-3x512_k64u_tau8_s0",
+  "test_norm": 0.9368,
+  "sure_dk": 0.4
+=== 3x512 tau 16 tohum 0 ===
+  "net_id": "G-3x512_k64u_tau16_s0",
+  "test_norm": 0.7482,
+  "sure_dk": 0.4
+=== 4x256 tau 8 tohum 0 ===
+  "net_id": "G-4x256_k64u_tau8_s0",
+  "test_norm": 0.7881,
+  "sure_dk": 0.5
+=== 4x256 tau 16 tohum 0 ===
+  "net_id": "G-4x256_k64u_tau16_s0",
+  "test_norm": 0.6621,
+  "sure_dk": 0.5
+=== 4x512 tau 8 tohum 0 ===
+  "net_id": "G-4x512_k64u_tau8_s0",
+  "test_norm": 0.9876,
+  "sure_dk": 0.4
+=== 4x512 tau 16 tohum 0 ===
+  "net_id": "G-4x512_k64u_tau16_s0",
+  "test_norm": 0.8196,
+  "sure_dk": 0.4
+=== 3x1024 tau 8 tohum 0 ===
+  "net_id": "G-3x1024_k64u_tau8_s0",
+  "test_norm": 0.9996,
+  "sure_dk": 0.4
+=== 3x256 tau 8 tohum 1 ===
+  "net_id": "G-3x256_k64u_tau8_s1",
+  "test_norm": 0.7004,
+  "sure_dk": 0.4
+=== 3x256 tau 16 tohum 1 ===
+  "net_id": "G-3x256_k64u_tau16_s1",
+  "test_norm": 0.649,
+  "sure_dk": 0.4
+=== 3x512 tau 8 tohum 1 ===
+  "net_id": "G-3x512_k64u_tau8_s1",
+  "test_norm": 0.9877,
+  "sure_dk": 0.5
+=== 3x512 tau 16 tohum 1 ===
+  "net_id": "G-3x512_k64u_tau16_s1",
+  "test_norm": 0.6782,
+  "sure_dk": 0.4
+=== 4x256 tau 8 tohum 1 ===
+  "net_id": "G-4x256_k64u_tau8_s1",
+  "test_norm": 0.7358,
+  "sure_dk": 0.5
+=== 4x256 tau 16 tohum 1 ===
+  "net_id": "G-4x256_k64u_tau16_s1",
+  "test_norm": 0.6885,
+  "sure_dk": 0.4
+=== 4x512 tau 8 tohum 1 ===
+  "net_id": "G-4x512_k64u_tau8_s1",
+  "test_norm": 0.9993,
+  "sure_dk": 0.5
+=== 4x512 tau 16 tohum 1 ===
+  "net_id": "G-4x512_k64u_tau16_s1",
+  "test_norm": 0.8372,
+  "sure_dk": 0.5
+=== 3x1024 tau 8 tohum 1 ===
+  "net_id": "G-3x1024_k64u_tau8_s1",
+  "test_norm": 0.9909,
+  "sure_dk": 0.4
+=== 3x256 tau 8 tohum 2 ===
+  "net_id": "G-3x256_k64u_tau8_s2",
+  "test_norm": 0.7298,
+  "sure_dk": 0.4
+=== 3x256 tau 16 tohum 2 ===
+  "net_id": "G-3x256_k64u_tau16_s2",
+  "test_norm": 0.6216,
+  "sure_dk": 0.4
+=== 3x512 tau 8 tohum 2 ===
+  "net_id": "G-3x512_k64u_tau8_s2",
+  "test_norm": 0.7395,
+  "sure_dk": 0.4
+=== 3x512 tau 16 tohum 2 ===
+  "net_id": "G-3x512_k64u_tau16_s2",
+  "test_norm": 0.7182,
+  "sure_dk": 0.4
+=== 4x256 tau 8 tohum 2 ===
+  "net_id": "G-4x256_k64u_tau8_s2",
+  "test_norm": 0.865,
+  "sure_dk": 0.4
+=== 4x256 tau 16 tohum 2 ===
+  "net_id": "G-4x256_k64u_tau16_s2",
+  "test_norm": 0.5946,
+  "sure_dk": 0.5
+=== 4x512 tau 8 tohum 2 ===
+  "net_id": "G-4x512_k64u_tau8_s2",
+  "test_norm": 0.9919,
+  "sure_dk": 0.5
+=== 4x512 tau 16 tohum 2 ===
+  "net_id": "G-4x512_k64u_tau16_s2",
+  "test_norm": 0.9939,
+  "sure_dk": 0.5
+=== 3x1024 tau 8 tohum 2 ===
+  "net_id": "G-3x1024_k64u_tau8_s2",
+  "test_norm": 0.9997,
+  "sure_dk": 4.6
+Secilen tau (secim kumesi):
+3 256 8
+3 512 8
+4 256 8
+4 512 8
+3 1024 8
+=== 3x256 tau 8 tohum 3 ===
+  "net_id": "G-3x256_k64u_tau8_s3",
+  "test_norm": 0.8397,
+  "sure_dk": 6.6
+=== 3x256 tau 8 tohum 4 ===
+  "net_id": "G-3x256_k64u_tau8_s4",
+  "test_norm": 0.7385,
+  "sure_dk": 6.6
+=== 3x512 tau 8 tohum 3 ===
+  "net_id": "G-3x512_k64u_tau8_s3",
+  "test_norm": 0.6863,
+  "sure_dk": 6.6
+=== 3x512 tau 8 tohum 4 ===
+  "net_id": "G-3x512_k64u_tau8_s4",
+  "test_norm": 0.999,
+  "sure_dk": 6.9
+=== 4x256 tau 8 tohum 3 ===
+  "net_id": "G-4x256_k64u_tau8_s3",
+  "test_norm": 0.7854,
+  "sure_dk": 9.0
+=== 4x256 tau 8 tohum 4 ===
+  "net_id": "G-4x256_k64u_tau8_s4",
+  "test_norm": 0.7481,
+  "sure_dk": 8.8
+=== 4x512 tau 8 tohum 3 ===
+  "net_id": "G-4x512_k64u_tau8_s3",
+  "test_norm": 0.9601,
+  "sure_dk": 8.8
+=== 4x512 tau 8 tohum 4 ===
+  "net_id": "G-4x512_k64u_tau8_s4",
+  "test_norm": 0.9995,
+  "sure_dk": 8.9
+=== 3x1024 tau 8 tohum 3 ===
+  "net_id": "G-3x1024_k64u_tau8_s3",
+  "test_norm": 0.9901,
+  "sure_dk": 7.0
+=== 3x1024 tau 8 tohum 4 ===
+  "net_id": "G-3x1024_k64u_tau8_s4",
+  "test_norm": 0.8344,
+  "sure_dk": 5.2
+Swing-up derin kapi aglari (K=64u, W=10), usta R 445.6; tau secim kumesiyle, secilene 5 tohum
+ag        tau  tohum  test ort   min    0.90'i gecen  kullanilan kapi (ort)
+3x256       8  5      0.7768   0.7004  0/5           756
+3x512       8  5      0.8699   0.6863  3/5           1510
+4x256       8  5      0.7845   0.7358  0/5           998
+4x512       8  5      0.9877   0.9601  5/5           1996
+3x1024      8  5      0.9629   0.8344  4/5           2982
+
+Yeten en kucuk derin kapi agi: 4x512, 1996 kapi
+Karsilastirma: 2 katman K=64u en iyi 2x1024 tau 8 0.87 (0/3); 16 noron 8 bit MLP 5/5 0.9998 (112 MAC).

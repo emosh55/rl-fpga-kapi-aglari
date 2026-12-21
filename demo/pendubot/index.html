@@ -1,0 +1,465 @@
+<meta charset="utf-8">
+<title>İki Pendubot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Yerlesim: ust bant (baslik + karar sureleri), sekmeler, iki cihaz paneli yan yana (telefonda alt alta), altta yontem notu */
+:root {
+  --bg: #eef1f4; --panel: #ffffff; --ink: #15212c; --muted: #586674; --line: #d5dce3; --soft: #e4e9ee;
+  --sol: #2a78d6; --sag: #dd5f2a; --ok: #2e8a57; --dus: #b8432f; --warn: #8a6a12; --warnbg: #fbf1d6;
+  --f-head: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-text: "Inter", "Segoe UI", system-ui, sans-serif;
+  --f-data: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f151b; --panel: #161f28; --ink: #e5ecf2; --muted: #98a6b3; --line: #2b3742; --soft: #1d2833;
+    --sol: #62a2ec; --sag: #f2804f; --ok: #55c088; --dus: #e8735e; --warn: #e9c766; --warnbg: #2e2714;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f151b; --panel: #161f28; --ink: #e5ecf2; --muted: #98a6b3; --line: #2b3742; --soft: #1d2833;
+  --sol: #62a2ec; --sag: #f2804f; --ok: #55c088; --dus: #e8735e; --warn: #e9c766; --warnbg: #2e2714;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--f-text); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 20px 40px;
+}
+.wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+h1, h2, h3 { font-family: var(--f-head); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: 30px; font-weight: 700; }
+h2 { font-size: 19px; font-weight: 700; }
+p { margin: 0; max-width: 68ch; }
+.muted { color: var(--muted); }
+.num { font-family: var(--f-data); font-variant-numeric: tabular-nums; }
+header { display: flex; flex-direction: column; gap: 10px; }
+.lede { color: var(--muted); }
+.lede b { color: var(--ink); font-weight: 600; }
+.band { background: var(--warnbg); color: var(--warn); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font-size: 14px; }
+.lat { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.lat div { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.lat .k { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.lat .v { font-family: var(--f-data); font-size: 20px; font-weight: 600; }
+.lat .bar { height: 6px; border-radius: 3px; background: var(--soft); overflow: hidden; }
+.lat .bar i { display: block; height: 100%; border-radius: 3px; }
+.tabs { display: flex; gap: 6px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.tabs button { font: 600 14px var(--f-text); color: var(--muted); background: none; border: 0; border-bottom: 2px solid transparent; padding: 8px 12px; cursor: pointer; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.tabs button:focus-visible, .btn:focus-visible, .chk input:focus-visible { outline: 2px solid var(--sol); outline-offset: 2px; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 720px) { .duo { grid-template-columns: 1fr; } }
+.dev { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.dev .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.dev .name { font-family: var(--f-head); font-weight: 700; font-size: 17px; display: flex; align-items: center; gap: 8px; }
+.dev .name i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.dev .proc { font-size: 13px; color: var(--muted); }
+.dev canvas { width: 100%; aspect-ratio: 4 / 3; max-width: 100%; display: block; border-radius: 6px; background: var(--soft); touch-action: manipulation; }
+.dev.grid canvas { aspect-ratio: 15 / 14; }
+.pill { font: 600 12px var(--f-text); padding: 2px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.pill.ok { color: var(--ok); border-color: var(--ok); }
+.pill.dus { color: var(--dus); border-color: var(--dus); }
+.tally { display: flex; align-items: baseline; gap: 8px; font-size: 14px; color: var(--muted); }
+.tally .num { font-size: 22px; font-weight: 600; color: var(--ink); }
+.ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.btn { font: 700 16px var(--f-head); padding: 10px 22px; border-radius: 8px; border: 0; background: var(--ink); color: var(--panel); cursor: pointer; }
+.btn[disabled] { opacity: 0.45; cursor: default; }
+.btn.ghost { background: none; color: var(--ink); border: 1px solid var(--line); font-size: 14px; padding: 8px 14px; }
+.chk { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--muted); }
+.ctl .info { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 260px; }
+.ctl .info .num { font-size: 14px; }
+.time { height: 4px; background: var(--soft); border-radius: 2px; overflow: hidden; }
+.time i { display: block; height: 100%; width: 0; background: var(--muted); }
+.hist { display: flex; flex-wrap: wrap; gap: 3px; }
+.hist span { display: inline-flex; flex-direction: column; gap: 2px; }
+.hist b { width: 8px; height: 8px; border-radius: 2px; display: block; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.facts > div { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+td, th { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+td.r, th.r { text-align: right; }
+.note { font-size: 13px; color: var(--muted); }
+.hover { min-height: 1.5em; font-size: 14px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>İki Pendubot</h1>
+    <p class="lede">Arty Z7-10 kartının kendi kayıtları. Solda <b>gürbüz 8 bit 64</b> ağ kartın ARM NEON birimiyle, sağda <b>gürbüz 8 bit 64x32</b> ağ elle yazılmış FPGA çekirdeğiyle karar veriyor. Fizik iki tarafta da kartın ARM çekirdeğinde koşuyor (yarışmanın dayanıklılık benzetimi, 100 Hz kontrol). İkisi de aynı itmeyi, aynı pendubotu görüyor.</p>
+    <div class="band" id="band" hidden></div>
+    <div class="lat" id="lat"></div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-itme" aria-selected="true" aria-controls="v-itme">İtme</button>
+    <button role="tab" id="tab-model" aria-selected="false" aria-controls="v-model">210 farklı pendubot</button>
+  </nav>
+
+  <section id="v-itme" role="tabpanel" aria-labelledby="tab-itme" style="display:flex;flex-direction:column;gap:14px">
+    <div class="ctl">
+      <button class="btn" id="it">İt</button>
+      <div class="info">
+        <span id="sira" class="num"></span>
+        <div class="time"><i id="zaman"></i></div>
+        <span id="saat" class="num muted"></span>
+      </div>
+      <label class="chk"><input type="checkbox" id="bastan"> Kalkıştan izle</label>
+    </div>
+    <div class="duo">
+      <div class="dev" id="d0">
+        <div class="top"><span class="name"><i style="background:var(--sol)"></i>64</span><span class="pill" id="p0">hazır</span></div>
+        <span class="proc">ARM NEON · 960 çarpma-toplama</span>
+        <canvas id="c0" width="640" height="480" aria-label="Sol pendubot"></canvas>
+        <div class="tally">10. saniyede ayakta <span class="num" id="t0">0</span><span id="n0">/ 0 itme</span></div>
+      </div>
+      <div class="dev" id="d1">
+        <div class="top"><span class="name"><i style="background:var(--sag)"></i>64x32</span><span class="pill" id="p1">hazır</span></div>
+        <span class="proc">FPGA çekirdeği · 2.720 çarpma-toplama</span>
+        <canvas id="c1" width="640" height="480" aria-label="Sağ pendubot"></canvas>
+        <div class="tally">10. saniyede ayakta <span class="num" id="t1">0</span><span id="n1">/ 0 itme</span></div>
+      </div>
+    </div>
+    <div class="facts">
+      <div>
+        <h2>Basışların geçmişi</h2>
+        <div class="hist" id="hist"></div>
+        <p class="note" id="histnot">Her basış iki kare ekler: üstte sol, altta sağ. Yeşil 10. saniyede ayakta, kırmızı değil.</p>
+      </div>
+      <div>
+        <h2>144 itmenin tamamı</h2>
+        <table>
+          <thead><tr><th></th><th class="r">kart</th><th class="r">bulut beklentisi</th></tr></thead>
+          <tbody id="toplam"></tbody>
+        </table>
+        <p class="note">İtmelerin sırası kart koşusundan önce sabitlendi (tohum 20261129) ve sonuca bakılarak seçilmedi. Tek basışta sol da kazanabilir. Fark bir oran: aynı itmede sonucu m1'e 10<sup>-12</sup>'lik bir dokunuş bile çevirebiliyor. Bulut beklentisi her itmenin 16 ölçümdeki başarı oranının toplamı.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="v-model" role="tabpanel" aria-labelledby="tab-model" hidden style="flex-direction:column;gap:14px">
+    <div class="ctl">
+      <button class="btn" id="oynat">Oynat</button>
+      <div class="info">
+        <span>Yarışmanın model ölçütü: 10 parametre (Ir, m1r1, I1, b1, cf1, m2r2, m2, I2, b2, cf2), her biri 21 değer. Kütle ve eylemsizlik ±%25.</span>
+        <div class="time"><i id="zaman2"></i></div>
+        <span id="saat2" class="num muted"></span>
+      </div>
+    </div>
+    <div class="duo">
+      <div class="dev grid">
+        <div class="top"><span class="name"><i style="background:var(--sol)"></i>64 · NEON</span><span class="pill" id="g0">tepede 0</span></div>
+        <canvas id="m0" width="600" height="560" aria-label="Sol: 210 pendubot"></canvas>
+        <div class="tally">10. saniyede ayakta <span class="num" id="mt0">–</span><span>/ 210</span></div>
+      </div>
+      <div class="dev grid">
+        <div class="top"><span class="name"><i style="background:var(--sag)"></i>64x32 · FPGA</span><span class="pill" id="g1">tepede 0</span></div>
+        <canvas id="m1" width="600" height="560" aria-label="Sağ: 210 pendubot"></canvas>
+        <div class="tally">10. saniyede ayakta <span class="num" id="mt1">–</span><span>/ 210</span></div>
+      </div>
+    </div>
+    <p class="hover" id="hover">Bir hücrenin üstüne gelince o pendubotun parametresi burada yazar.</p>
+    <p class="note" id="modelnot"></p>
+  </section>
+
+  <div class="facts">
+    <div>
+      <h2>Kayıt nasıl alındı</h2>
+      <p class="note">Kart her senaryoyu iki politikayla 10 saniye koştu ve her 40 ms'de iki eklem açısını seri porttan yazdı (12 bit, yaklaşık 0,09°). Sayfa bu kareleri gerçek hızda oynatıyor, aradaki anları doğrusal dolduruyor. Başarı yarışmanın ölçütü: 10. saniyede iki kol tepede (±0,35 rad) ve hızlar 1 rad/s'nin altında. Her NEON ve FPGA kararı ayrıca ARM skaler C ile hesaplandı. <span id="capraz"></span> Aynı program bilgisayarda koşunca hareketler çoğunlukla 4. saniye civarında ayrışıyor: kartın matematik kütüphanesi sin ve cos'un son bitinde farklı, sistem de kaotik. Tek tek sonuçlar değişiyor, oranlar değişmiyor.</p>
+    </div>
+    <div>
+      <h2>Ne gösteriyor, ne göstermiyor</h2>
+      <p class="note">FPGA kararı değiştirmiyor: aynı ağ NEON'da da bit bit aynı eylemi veriyor. FPGA'nın katkısı büyük ağı küçük ağın NEON süresine yakın bir sürede çalıştırması. Bütün süreler 10 ms'lik kontrol aralığının çok altında, yani bu görevde karar süresi kontrolü sınırlamıyor. Kazanç işlemci zamanı ve enerji tarafında; enerji henüz ölçülmedi.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var V = null, TP = 2 * Math.PI;
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (x, d) { return x.toFixed(d).replace(".", ","); };
+
+  function renk(ad) { return getComputedStyle(document.documentElement).getPropertyValue(ad).trim(); }
+
+  /* 12 bitlik kodlar -> acilar (kare basina q1, q2) */
+  var onbellek = {};
+  function acilar(e, pol) {
+    var a = e + "," + pol;
+    if (onbellek[a]) return onbellek[a];
+    var s = V.kosu[e][pol].k, n = s.length / 3, out = new Float32Array(n);
+    for (var i = 0; i < n; i++) {
+      var k = parseInt(s.substr(3 * i, 3), 16);
+      if (k >= 2048) k -= 4096;
+      out[i] = k * TP / 4096;
+    }
+    return (onbellek[a] = out);
+  }
+  function sar(d) { return d - TP * Math.floor((d + Math.PI) / TP); }
+  function durum(e, pol, t) {
+    var A = acilar(e, pol), nk = V.meta.nkare, f = t / V.meta.kare_s;
+    var i = Math.max(0, Math.min(nk - 1, Math.floor(f))), j = Math.min(nk - 1, i + 1), u = Math.min(1, Math.max(0, f - i));
+    var q1 = A[2 * i] + sar(A[2 * j] - A[2 * i]) * u, q2 = A[2 * i + 1] + sar(A[2 * j + 1] - A[2 * i + 1]) * u;
+    return [q1, q2];
+  }
+  function ucY(q) { return -V.meta.l1 * Math.cos(q[0]) - V.meta.l2 * Math.cos(q[0] + q[1]); }
+  function itmeTork(sc, t) {
+    var p = sc.itme;
+    if (!p[2]) return 0;
+    var d = t - p[0];
+    return p[2] * Math.exp(-(d * d) / (2 * p[1] * p[1]));
+  }
+
+  function cizPendubot(g, cx, cy, sc, q, renkKol, lw, R) {
+    var l1 = V.meta.l1, l2 = V.meta.l2;
+    var ex = cx + sc * l1 * Math.sin(q[0]), ey = cy + sc * l1 * Math.cos(q[0]);
+    var tx = ex + sc * l2 * Math.sin(q[0] + q[1]), ty = ey + sc * l2 * Math.cos(q[0] + q[1]);
+    g.lineCap = "round";
+    g.strokeStyle = R.ink; g.lineWidth = lw * 1.25;
+    g.beginPath(); g.moveTo(cx, cy); g.lineTo(ex, ey); g.stroke();
+    g.strokeStyle = renkKol; g.lineWidth = lw;
+    g.beginPath(); g.moveTo(ex, ey); g.lineTo(tx, ty); g.stroke();
+    g.fillStyle = R.panel; g.strokeStyle = R.ink; g.lineWidth = Math.max(1, lw * 0.35);
+    g.beginPath(); g.arc(ex, ey, lw * 0.55, 0, TP); g.fill(); g.stroke();
+    g.fillStyle = R.ink;
+    g.beginPath(); g.arc(cx, cy, lw * 0.75, 0, TP); g.fill();
+    g.fillStyle = renkKol;
+    g.beginPath(); g.arc(tx, ty, lw * 0.6, 0, TP); g.fill();
+  }
+
+  function boyutla() {
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    ["c0", "c1", "m0", "m1"].forEach(function (id) {
+      var cv = $(id), w = Math.round(cv.clientWidth * dpr), h = Math.round(cv.clientHeight * dpr);
+      if (w > 0 && h > 0 && (cv.width !== w || cv.height !== h)) { cv.width = w; cv.height = h; }
+    });
+  }
+
+  function renkler() {
+    return { ink: renk("--ink"), panel: renk("--panel"), muted: renk("--muted"), line: renk("--line"), soft: renk("--soft"),
+             sol: renk("--sol"), sag: renk("--sag"), ok: renk("--ok"), dus: renk("--dus") };
+  }
+
+  /* ---------- Itme gorunumu ---------- */
+  var IT = { sira: 0, oynuyor: false, t0: 0, sonuc: [0, 0], n: 0, gecmis: [], goster: [0, 0, false] };
+
+  function cizBuyuk(pol, e, t, R) {
+    var cv = $("c" + pol), g = cv.getContext("2d"), W = cv.width, H = cv.height;
+    var k = W / 640, sc = H * 0.34 / (V.meta.l1 + V.meta.l2), cx = W / 2, cy = H * 0.54;
+    g.clearRect(0, 0, W, H);
+    g.fillStyle = R.soft; g.fillRect(0, 0, W, H);
+    // erisim cemberi, tepe hedefi, ayak
+    g.strokeStyle = R.line; g.lineWidth = 1.5 * k; g.setLineDash([5 * k, 6 * k]);
+    g.beginPath(); g.arc(cx, cy, sc * (V.meta.l1 + V.meta.l2), 0, TP); g.stroke();
+    g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx, cy - sc * (V.meta.l1 + V.meta.l2) - 14 * k); g.stroke();
+    g.setLineDash([]);
+    g.fillStyle = R.line;
+    g.beginPath(); g.moveTo(cx - 34 * k, H - 18 * k); g.lineTo(cx + 34 * k, H - 18 * k); g.lineTo(cx + 8 * k, cy + 6 * k); g.lineTo(cx - 8 * k, cy + 6 * k); g.closePath(); g.fill();
+    // itme oku (1. eklemde tork)
+    var sc_ = V.senaryo[e], tq = itmeTork(sc_, t);
+    if (Math.abs(tq) > 0.04 * Math.max(1e-9, Math.abs(sc_.itme[2]))) {
+      var a = Math.min(1, Math.abs(tq) / 6), r = sc * 0.16, yon = tq > 0 ? 1 : -1;
+      g.globalAlpha = 0.25 + 0.75 * a;
+      g.strokeStyle = R.dus; g.lineWidth = 5 * k;
+      var b0 = -Math.PI / 2 - 1.1, b1 = -Math.PI / 2 + 1.1;
+      g.beginPath(); g.arc(cx, cy, r, b0, b1, false); g.stroke();
+      var uc = yon > 0 ? b0 : b1, ux = cx + r * Math.cos(uc), uy = cy + r * Math.sin(uc), tang = uc + (yon > 0 ? -Math.PI / 2 : Math.PI / 2);
+      g.fillStyle = R.dus;
+      g.beginPath();
+      g.moveTo(ux + 14 * k * Math.cos(tang), uy + 14 * k * Math.sin(tang));
+      g.lineTo(ux + 10 * k * Math.cos(tang + 2.3), uy + 10 * k * Math.sin(tang + 2.3));
+      g.lineTo(ux + 10 * k * Math.cos(tang - 2.3), uy + 10 * k * Math.sin(tang - 2.3));
+      g.closePath(); g.fill();
+      g.globalAlpha = 1;
+      g.font = "600 " + Math.round(15 * k) + "px " + renk("--f-text"); g.fillStyle = R.dus; g.textAlign = "center";
+      g.fillText("itme " + fmt(Math.abs(tq), 1) + " Nm", cx, cy + r + 26 * k);
+    }
+    var q = durum(e, pol, t);
+    cizPendubot(g, cx, cy, sc, [q[0], q[1]], pol ? R.sag : R.sol, 11 * k, R);
+    return q;
+  }
+
+  function hapEtiket(pol, q, son, e) {
+    var p = $("p" + pol);
+    if (son) {
+      var b = V.kosu[e][pol].b;
+      p.textContent = b ? "10. s: ayakta" : "10. s: ayakta değil";
+      p.className = "pill " + (b ? "ok" : "dus");
+    } else {
+      var y = ucY(q), tepe = y >= 0.9 * (V.meta.l1 + V.meta.l2);
+      p.textContent = tepe ? "tepede" : (y < 0 ? "aşağıda" : "yolda");
+      p.className = "pill";
+    }
+  }
+
+  function siraYaz() {
+    if (IT.sira >= V.meta.n_itme) { $("sira").textContent = "144 itmenin hepsi oynatıldı. Baştan başlamak için İt'e bas."; return; }
+    var s = V.senaryo[IT.sira];
+    $("sira").textContent = "İtme " + (IT.sira + 1) + "/" + V.meta.n_itme + ": t = " + fmt(s.itme[0], 1) + " s, " +
+      fmt(Math.abs(s.itme[2]), 1) + " Nm " + (s.itme[2] > 0 ? "ileri" : "geri") + ", süre σ = " + fmt(s.itme[1], 2) + " s";
+  }
+
+  function itmeKare(e, t, son) {
+    IT.goster = [e, t, son];
+    var R = renkler();
+    for (var pol = 0; pol < 2; pol++) { var q = cizBuyuk(pol, e, t, R); hapEtiket(pol, q, son, e); }
+    $("zaman").style.width = (100 * t / 10) + "%";
+    $("saat").textContent = "t = " + fmt(t, 2) + " s / 10 s";
+  }
+
+  function gecmisCiz() {
+    var h = $("hist"), R = renkler();
+    h.innerHTML = "";
+    IT.gecmis.forEach(function (g) {
+      var s = document.createElement("span");
+      [0, 1].forEach(function (p) { var b = document.createElement("b"); b.style.background = g[p] ? R.ok : R.dus; s.appendChild(b); });
+      h.appendChild(s);
+    });
+  }
+
+  var rafIt = 0;
+  function itBas() {
+    if (IT.oynuyor) return;
+    if (IT.sira >= V.meta.n_itme) { IT.sira = 0; IT.sonuc = [0, 0]; IT.n = 0; IT.gecmis = []; gecmisCiz(); sayacYaz(); }
+    siraYaz();
+    var s = V.senaryo[IT.sira];
+    IT.t0 = $("bastan").checked ? 0 : Math.max(0, s.itme[0] - 1.0);
+    IT.oynuyor = true; $("it").disabled = true; $("it").textContent = "izleniyor";
+    var bas = performance.now();
+    var adim = function (now) {
+      var t = Math.min(10, IT.t0 + (now - bas) / 1000);
+      var e = IT.sira;
+      itmeKare(e, t, false);
+      if (t < 10) { rafIt = requestAnimationFrame(adim); return; }
+      itmeKare(e, 10, true);
+      IT.sonuc[0] += V.kosu[e][0].b; IT.sonuc[1] += V.kosu[e][1].b; IT.n++;
+      IT.gecmis.push([V.kosu[e][0].b, V.kosu[e][1].b]);
+      IT.sira++; IT.oynuyor = false;
+      $("it").disabled = false; $("it").textContent = IT.sira >= V.meta.n_itme ? "Baştan" : "İt";
+      sayacYaz(); gecmisCiz();
+      if (IT.sira < V.meta.n_itme) siraYaz(); else $("sira").textContent = "144 itmenin hepsi oynatıldı.";
+    };
+    rafIt = requestAnimationFrame(adim);
+  }
+  function sayacYaz() {
+    for (var p = 0; p < 2; p++) { $("t" + p).textContent = IT.sonuc[p]; $("n" + p).textContent = "/ " + IT.n + " itme"; }
+  }
+
+  /* ---------- 210 pendubot gorunumu ---------- */
+  var MD = { oynuyor: false, t: 10, bitti: true };
+  var KOL = 15, SAT = 14;
+  function cizIzgara(pol, t, son, R) {
+    var cv = $("m" + pol), g = cv.getContext("2d"), W = cv.width, H = cv.height;
+    var cw = W / KOL, ch = H / SAT, sc = Math.min(cw, ch) * 0.44 / (V.meta.l1 + V.meta.l2), tepe = 0;
+    g.clearRect(0, 0, W, H);
+    for (var i = 0; i < 210; i++) {
+      var e = V.meta.n_itme + i, c = i % KOL, r = Math.floor(i / KOL), x0 = c * cw, y0 = r * ch;
+      var b = V.kosu[e][pol].b;
+      g.fillStyle = son ? (b ? R.ok : R.dus) : R.soft;
+      g.globalAlpha = son ? 0.18 : 1;
+      g.fillRect(x0 + 1, y0 + 1, cw - 2, ch - 2);
+      g.globalAlpha = 1;
+      var q = durum(e, pol, t);
+      if (ucY(q) >= 0.9 * (V.meta.l1 + V.meta.l2)) tepe++;
+      cizPendubot(g, x0 + cw / 2, y0 + ch * 0.5, sc, q, pol ? R.sag : R.sol, 2.4 * W / 600, R);
+    }
+    $("g" + pol).textContent = "tepede " + tepe;
+    return tepe;
+  }
+  function modelKare(t, son) {
+    var R = renkler();
+    for (var p = 0; p < 2; p++) cizIzgara(p, t, son, R);
+    $("zaman2").style.width = (100 * t / 10) + "%";
+    $("saat2").textContent = "t = " + fmt(t, 2) + " s / 10 s";
+    for (var q = 0; q < 2; q++) $("mt" + q).textContent = son ? V.meta.basari.model[q] : "–";
+  }
+  var rafM = 0;
+  function oynat() {
+    if (MD.oynuyor) return;
+    MD.oynuyor = true; $("oynat").disabled = true;
+    var bas = performance.now();
+    var adim = function (now) {
+      var t = Math.min(10, (now - bas) / 1000);
+      modelKare(t, t >= 10);
+      if (t < 10) { rafM = requestAnimationFrame(adim); return; }
+      MD.oynuyor = false; $("oynat").disabled = false; $("oynat").textContent = "Yeniden oynat";
+    };
+    rafM = requestAnimationFrame(adim);
+  }
+  function hucreAdi(ev, pol) {
+    var cv = $("m" + pol), r = cv.getBoundingClientRect();
+    var c = Math.floor((ev.clientX - r.left) / r.width * KOL), s = Math.floor((ev.clientY - r.top) / r.height * SAT), i = s * KOL + c;
+    if (c < 0 || c >= KOL || s < 0 || s >= SAT || i >= 210) return;
+    var e = V.meta.n_itme + i, sc = V.senaryo[e];
+    $("hover").textContent = sc.ad + ": sol " + (V.kosu[e][0].b ? "ayakta" : "ayakta değil") + ", sağ " +
+      (V.kosu[e][1].b ? "ayakta" : "ayakta değil") + " (bulutta 16 ölçümde " + sc.bek[0] + " / " + sc.bek[1] + ")";
+  }
+
+  /* ---------- sekmeler ---------- */
+  function sekme(ad) {
+    var itme = ad !== "model";
+    $("tab-itme").setAttribute("aria-selected", itme); $("tab-model").setAttribute("aria-selected", !itme);
+    $("v-itme").hidden = !itme; $("v-model").hidden = itme;
+    $("v-model").style.display = itme ? "" : "flex";
+    if (!itme) { boyutla(); if (!MD.oynuyor) modelKare(MD.t, true); }
+  }
+
+  function ust() {
+    var m = V.meta, s = m.sure_ns || {};
+    var kart = s.neon_64_karar != null;
+    var neon64 = kart ? s.neon_64_karar : 2136, fpga = kart ? s.fpga_64x32_karar : 2281.1, neon6432 = kart ? s.neon_64x32_karar : 3944.4;
+    var en = Math.max(neon64, fpga, neon6432);
+    var kutu = [["Sol: 64, NEON", neon64, "--sol"], ["Sağ: 64x32, FPGA", fpga, "--sag"], ["Aynı 64x32, NEON'da olsaydı", neon6432, "--muted"]];
+    $("lat").innerHTML = kutu.map(function (k) {
+      return '<div><span class="k">' + k[0] + '</span><span class="v">' + fmt(k[1] / 1000, 2) + ' µs</span>' +
+        '<span class="bar"><i style="width:' + (100 * k[1] / en) + '%;background:var(' + k[2] + ')"></i></span>' +
+        '<span class="note">gözlemden eyleme karar süresi' + (kart ? ", bu kayıtta ölçüldü" : ", 29 Kasım kart ölçümü") + '</span></div>';
+    }).join("");
+    if (m.kaynak !== "kart") {
+      $("band").hidden = false;
+      $("band").textContent = "Deneme verisi: bu sürümdeki hareketler bilgisayardaki benzetimden. Kartın kaydı gelince yerini alacak.";
+    }
+    var bi = m.basari.itme, bm = m.basari.model;
+    var bek = function (a, b, p) { var t = 0; for (var e = a; e < b; e++) t += V.senaryo[e].bek[p] / 16; return t; };
+    $("toplam").innerHTML =
+      '<tr><td>Sol, 64</td><td class="r num">' + bi[0] + " / " + m.n_itme + '</td><td class="r num">' + fmt(bek(0, m.n_itme, 0), 1) + '</td></tr>' +
+      '<tr><td>Sağ, 64x32</td><td class="r num">' + bi[1] + " / " + m.n_itme + '</td><td class="r num">' + fmt(bek(0, m.n_itme, 1), 1) + '</td></tr>';
+    $("modelnot").textContent = "Kartta 10. saniyede ayakta: sol " + bm[0] + ", sağ " + bm[1] + " / 210. Bulut beklentisi (16 ölçüm): sol " +
+      fmt(bek(m.n_itme, m.ns, 0), 1) + ", sağ " + fmt(bek(m.n_itme, m.ns, 1), 1) + ". Hücre rengi oynatma bitince yarışma ölçütünü gösterir.";
+    $("capraz").textContent = m.capraz === 0 ? "Kayıttaki " + (2 * m.ns * 1000).toLocaleString("tr-TR") + " kararın hiçbirinde NEON ya da FPGA skalerden ayrılmadı." :
+      "Dikkat: " + m.capraz + " kararda NEON ya da FPGA skalerden ayrıldı.";
+  }
+
+  function basla(v) {
+    V = v;
+    ust(); siraYaz(); sayacYaz(); boyutla();
+    itmeKare(0, Math.max(0, V.senaryo[0].itme[0] - 1.0), false);
+    $("it").addEventListener("click", itBas);
+    $("oynat").addEventListener("click", oynat);
+    $("tab-itme").addEventListener("click", function () { location.hash = "itme"; sekme("itme"); });
+    $("tab-model").addEventListener("click", function () { location.hash = "model"; sekme("model"); });
+    [0, 1].forEach(function (p) { $("m" + p).addEventListener("pointermove", function (ev) { hucreAdi(ev, p); }); });
+    window.addEventListener("hashchange", function () { sekme(location.hash.slice(1)); });
+    var tema = function () {
+      boyutla();
+      if (!IT.oynuyor) itmeKare(IT.goster[0], IT.goster[1], IT.goster[2]);
+      if (!MD.oynuyor && !$("v-model").hidden) modelKare(MD.t, true);
+      gecmisCiz();
+    };
+    window.addEventListener("resize", tema);
+    try { window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", tema); } catch (e) {}
+    new MutationObserver(tema).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    sekme(location.hash.slice(1));
+  }
+
+  fetch("veri.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(basla).catch(function (e) {
+    $("band").hidden = false; $("band").textContent = "Kayıt dosyası (veri.json) yüklenemedi: " + e.message + ". Sayfayı yenileyin.";
+  });
+})();
+</script>

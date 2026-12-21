@@ -1,0 +1,15 @@
+/* Otomatik uretildi: gen/gen_c.py (commit 2204cdc). Elle degistirmeyin.
+ * Ag: LunarLander-v3 G-2x128_k4_tau8_s1  giris 8x4 bit = 1 kelime, katmanlar [128, 128], eylem 4 */
+#ifndef LUNARLANDER_G_2X128_K4_TAU8_S1_POLICY_H
+#define LUNARLANDER_G_2X128_K4_TAU8_S1_POLICY_H
+#include <stdint.h>
+#define POLICY_D 8
+#define POLICY_K 4
+#define POLICY_W 1
+#define POLICY_A 4
+#define POLICY_NET_ID "G-2x128_k4_tau8_s1"
+extern const float policy_thresholds[POLICY_D * POLICY_K];
+void policy_scores(const uint32_t in[POLICY_W], int s[POLICY_A]);
+int policy(const uint32_t in[POLICY_W]);
+int policy_from_obs(const float x[POLICY_D]);
+#endif

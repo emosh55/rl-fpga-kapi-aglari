@@ -1,0 +1,14 @@
+Demo kart kaydi pbdemo_2026-11-30.txt (708 kosu, 251 kare, kare 40 ms) karsilastirmasi (analysis/pb_demo_karsilastir.py)
+
+1. Ayni C programi baska libm ile (kart: newlib; x86 ve qemu-arm: glibc)
+   kart vs x86 glibc, skaler karar: son durum bit bit ayni 0/708, basari ayni 514/708; kare kodlari tamamen ayni 3/708; ayrisan kosularda ilk farkli kare medyan 3.96 s (en erken 2.36 s)
+   kart vs qemu-arm glibc, NEON karar: son durum bit bit ayni 0/708, basari ayni 534/708; kare kodlari tamamen ayni 2/708; ayrisan kosularda ilk farkli kare medyan 3.96 s (en erken 2.36 s)
+   (x86 vs qemu-arm: son durum ayni 387/708, basari ayni 642/708)
+
+2. Bulutun 16 olcumlu beklentisiyle (m1 x (1 + j 1e-12), j 0..7 x iki ters matris yolu)
+   itme  64 NEON   : kart 100/144, beklenen  104.4 +-  5.1 (z -0.86); kesin basarili 3 senaryonun 3'i kartta basarili, kesin basarisiz 0 senaryonun 0'i kartta basarisiz; belirsiz 141
+   itme  64x32 FPGA: kart 120/144, beklenen  117.7 +-  4.4 (z +0.52); kesin basarili 11 senaryonun 10'i kartta basarili, kesin basarisiz 0 senaryonun 0'i kartta basarisiz; belirsiz 133
+   itme  kartta: yalniz 64x32 ayakta 38, yalniz 64 ayakta 18, ikisi 82, hicbiri 6
+   model 64 NEON   : kart  99/210, beklenen  101.8 +-  5.2 (z -0.54); kesin basarili 2 senaryonun 2'i kartta basarili, kesin basarisiz 58 senaryonun 57'i kartta basarisiz; belirsiz 150
+   model 64x32 FPGA: kart 116/210, beklenen  119.4 +-  4.4 (z -0.76); kesin basarili 15 senaryonun 13'i kartta basarili, kesin basarisiz 51 senaryonun 51'i kartta basarisiz; belirsiz 144
+   model kartta: yalniz 64x32 ayakta 37, yalniz 64 ayakta 20, ikisi 79, hicbiri 74

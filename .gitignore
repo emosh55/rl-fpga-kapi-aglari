@@ -1,0 +1,14 @@
+data/experts/
+data/states/
+*.zip
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
+build/
+# gen/gen_vhdl.py ciktilari: her an yeniden uretilir (check_vhdl.py). Karta giden IP'ler elle eklenir: git add -f
+hw/ip/gatenet/axi_gn_*.vhd
+hw/tb/tb_gn_*.vhd
+# gen/hls4ml_cevir.py ciktilari (hls4ml projeleri): yeniden uretilir, laptop paketleri ayri zip'lerde
+gen/out/hls4ml/
+# analysis/proje_gorsel_veri.py ciktisi (1.3 MB denetim vektorleri, gen/check_proje_motor.py okur): yeniden uretilir
+demo/proje/denetim.json

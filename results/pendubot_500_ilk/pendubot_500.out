@@ -1,0 +1,525 @@
+PENDUBOT 500 Hz basladi 2026-11-27 13:48:12; usta 40000000 adim; ayni anda 1 is; yalnizca islemci
+=== A. 500 Hz gurbuz usta (40000000 adim, 100 Hz gurbuz ustadan devam) ===
+Gurbuz Pendubot ustasi 500 Hz (100 Hz gurbuz ustadan devam, gamma 0.99900, n_steps 1280) egitiliyor: 40000000 adim, 100k adimda bir satir
+  adim 100000/40000000  ort_odul 720.0  0.1 dk
+  adim 200000/40000000  ort_odul 685.9  0.2 dk
+  adim 300000/40000000  ort_odul 673.6  0.3 dk
+  adim 400000/40000000  ort_odul 651.4  0.4 dk
+  adim 500000/40000000  ort_odul 664.7  0.5 dk
+  adim 600000/40000000  ort_odul 628.6  0.7 dk
+  adim 700000/40000000  ort_odul 615.6  0.8 dk
+  adim 800000/40000000  ort_odul 589.9  0.9 dk
+  adim 900000/40000000  ort_odul 547.1  1.0 dk
+  adim 1000000/40000000  ort_odul 525.9  1.1 dk
+  adim 1100000/40000000  ort_odul 519.9  1.2 dk
+  adim 1200000/40000000  ort_odul 484.9  1.3 dk
+  adim 1300000/40000000  ort_odul 469.8  1.4 dk
+  adim 1400000/40000000  ort_odul 428.7  1.5 dk
+  adim 1500000/40000000  ort_odul 420.6  1.6 dk
+  adim 1600000/40000000  ort_odul 405.5  1.7 dk
+  adim 1700000/40000000  ort_odul 399.3  1.8 dk
+  adim 1800000/40000000  ort_odul 391.4  1.9 dk
+  adim 1900000/40000000  ort_odul 385.7  2.1 dk
+  adim 2000000/40000000  ort_odul 380.0  2.2 dk
+  adim 2100000/40000000  ort_odul 360.9  2.3 dk
+  adim 2200000/40000000  ort_odul 354.0  2.4 dk
+  adim 2300000/40000000  ort_odul 352.8  2.5 dk
+  adim 2400000/40000000  ort_odul 349.4  2.6 dk
+  adim 2500000/40000000  ort_odul 345.4  2.7 dk
+  adim 2600000/40000000  ort_odul 353.0  2.8 dk
+  adim 2700000/40000000  ort_odul 356.8  2.9 dk
+  adim 2800000/40000000  ort_odul 364.2  3.1 dk
+  adim 2900000/40000000  ort_odul 369.6  3.2 dk
+  adim 3000000/40000000  ort_odul 379.9  3.3 dk
+  adim 3100000/40000000  ort_odul 372.0  3.4 dk
+  adim 3200000/40000000  ort_odul 377.3  3.5 dk
+  adim 3300000/40000000  ort_odul 378.2  3.6 dk
+  adim 3400000/40000000  ort_odul 387.9  3.7 dk
+  adim 3500000/40000000  ort_odul 388.1  3.8 dk
+  adim 3600000/40000000  ort_odul 392.2  3.9 dk
+  adim 3700000/40000000  ort_odul 391.3  4.0 dk
+  adim 3800000/40000000  ort_odul 398.6  4.2 dk
+  adim 3900000/40000000  ort_odul 394.4  4.3 dk
+  adim 4000000/40000000  ort_odul 396.2  4.4 dk
+  adim 4100000/40000000  ort_odul 398.3  4.5 dk
+  adim 4200000/40000000  ort_odul 400.8  4.6 dk
+  adim 4300000/40000000  ort_odul 401.5  4.7 dk
+  adim 4400000/40000000  ort_odul 408.8  4.8 dk
+  adim 4500000/40000000  ort_odul 417.9  4.9 dk
+  adim 4600000/40000000  ort_odul 414.2  5.0 dk
+  adim 4700000/40000000  ort_odul 407.2  5.1 dk
+  adim 4800000/40000000  ort_odul 406.5  5.3 dk
+  adim 4900000/40000000  ort_odul 395.0  5.4 dk
+  adim 5000000/40000000  ort_odul 396.5  5.5 dk
+  adim 5100000/40000000  ort_odul 405.3  5.6 dk
+  adim 5200000/40000000  ort_odul 413.8  5.7 dk
+  adim 5300000/40000000  ort_odul 417.2  5.8 dk
+  adim 5400000/40000000  ort_odul 421.2  5.9 dk
+  adim 5500000/40000000  ort_odul 415.6  6.0 dk
+  adim 5600000/40000000  ort_odul 419.5  6.1 dk
+  adim 5700000/40000000  ort_odul 435.5  6.3 dk
+  adim 5800000/40000000  ort_odul 419.2  6.4 dk
+  adim 5900000/40000000  ort_odul 406.7  6.5 dk
+  adim 6000000/40000000  ort_odul 397.2  6.6 dk
+  adim 6100000/40000000  ort_odul 395.9  6.7 dk
+  adim 6200000/40000000  ort_odul 389.8  6.8 dk
+  adim 6300000/40000000  ort_odul 384.9  6.9 dk
+  adim 6400000/40000000  ort_odul 404.8  7.0 dk
+  adim 6500000/40000000  ort_odul 425.5  7.1 dk
+  adim 6600000/40000000  ort_odul 422.8  7.2 dk
+  adim 6700000/40000000  ort_odul 426.4  7.4 dk
+  adim 6800000/40000000  ort_odul 444.2  7.5 dk
+  adim 6900000/40000000  ort_odul 431.0  7.6 dk
+  adim 7000000/40000000  ort_odul 419.7  7.7 dk
+  adim 7100000/40000000  ort_odul 417.3  7.8 dk
+  adim 7200000/40000000  ort_odul 414.1  7.9 dk
+  adim 7300000/40000000  ort_odul 409.8  8.0 dk
+  adim 7400000/40000000  ort_odul 425.0  8.1 dk
+  adim 7500000/40000000  ort_odul 436.2  8.2 dk
+  adim 7600000/40000000  ort_odul 438.3  8.3 dk
+  adim 7700000/40000000  ort_odul 441.3  8.4 dk
+  adim 7800000/40000000  ort_odul 436.6  8.5 dk
+  adim 7900000/40000000  ort_odul 436.5  8.6 dk
+  adim 8000000/40000000  ort_odul 438.4  8.7 dk
+  adim 8100000/40000000  ort_odul 437.6  8.8 dk
+  adim 8200000/40000000  ort_odul 432.1  9.0 dk
+  adim 8300000/40000000  ort_odul 444.9  9.1 dk
+  adim 8400000/40000000  ort_odul 437.7  9.2 dk
+  adim 8500000/40000000  ort_odul 438.1  9.3 dk
+  adim 8600000/40000000  ort_odul 437.1  9.4 dk
+  adim 8700000/40000000  ort_odul 425.5  9.5 dk
+  adim 8800000/40000000  ort_odul 410.3  9.6 dk
+  adim 8900000/40000000  ort_odul 403.4  9.7 dk
+  adim 9000000/40000000  ort_odul 392.4  9.8 dk
+  adim 9100000/40000000  ort_odul 385.0  9.9 dk
+  adim 9200000/40000000  ort_odul 379.1  10.0 dk
+  adim 9300000/40000000  ort_odul 375.8  10.2 dk
+  adim 9400000/40000000  ort_odul 368.3  10.3 dk
+  adim 9500000/40000000  ort_odul 360.9  10.4 dk
+  adim 9600000/40000000  ort_odul 369.4  10.5 dk
+  adim 9700000/40000000  ort_odul 373.1  10.6 dk
+  adim 9800000/40000000  ort_odul 388.4  10.7 dk
+  adim 9900000/40000000  ort_odul 402.6  10.8 dk
+  adim 10000000/40000000  ort_odul 410.5  10.9 dk
+  adim 10100000/40000000  ort_odul 416.7  11.0 dk
+  adim 10200000/40000000  ort_odul 417.7  11.1 dk
+  adim 10300000/40000000  ort_odul 425.2  11.2 dk
+  adim 10400000/40000000  ort_odul 423.9  11.4 dk
+  adim 10500000/40000000  ort_odul 421.9  11.5 dk
+  adim 10600000/40000000  ort_odul 417.9  11.6 dk
+  adim 10700000/40000000  ort_odul 409.1  11.7 dk
+  adim 10800000/40000000  ort_odul 397.9  11.8 dk
+  adim 10900000/40000000  ort_odul 411.3  11.9 dk
+  adim 11000000/40000000  ort_odul 418.3  12.0 dk
+  adim 11100000/40000000  ort_odul 422.4  12.1 dk
+  adim 11200000/40000000  ort_odul 434.1  12.2 dk
+  adim 11300000/40000000  ort_odul 441.6  12.3 dk
+  adim 11400000/40000000  ort_odul 436.3  12.4 dk
+  adim 11500000/40000000  ort_odul 439.4  12.6 dk
+  adim 11600000/40000000  ort_odul 432.1  12.7 dk
+  adim 11700000/40000000  ort_odul 431.1  12.8 dk
+  adim 11800000/40000000  ort_odul 434.6  12.9 dk
+  adim 11900000/40000000  ort_odul 422.7  13.0 dk
+  adim 12000000/40000000  ort_odul 418.9  13.1 dk
+  adim 12100000/40000000  ort_odul 425.9  13.2 dk
+  adim 12200000/40000000  ort_odul 421.4  13.3 dk
+  adim 12300000/40000000  ort_odul 419.9  13.4 dk
+  adim 12400000/40000000  ort_odul 428.6  13.5 dk
+  adim 12500000/40000000  ort_odul 432.0  13.7 dk
+  adim 12600000/40000000  ort_odul 423.2  13.8 dk
+  adim 12700000/40000000  ort_odul 431.0  13.9 dk
+  adim 12800000/40000000  ort_odul 425.1  14.0 dk
+  adim 12900000/40000000  ort_odul 434.4  14.1 dk
+  adim 13000000/40000000  ort_odul 422.1  14.2 dk
+  adim 13100000/40000000  ort_odul 425.5  14.3 dk
+  adim 13200000/40000000  ort_odul 429.6  14.4 dk
+  adim 13300000/40000000  ort_odul 438.5  14.5 dk
+  adim 13400000/40000000  ort_odul 430.6  14.6 dk
+  adim 13500000/40000000  ort_odul 443.7  14.7 dk
+  adim 13600000/40000000  ort_odul 451.6  14.8 dk
+  adim 13700000/40000000  ort_odul 442.0  14.9 dk
+  adim 13800000/40000000  ort_odul 437.2  15.1 dk
+  adim 13900000/40000000  ort_odul 438.1  15.2 dk
+  adim 14000000/40000000  ort_odul 434.7  15.3 dk
+  adim 14100000/40000000  ort_odul 418.2  15.4 dk
+  adim 14200000/40000000  ort_odul 411.2  15.5 dk
+  adim 14300000/40000000  ort_odul 397.6  15.6 dk
+  adim 14400000/40000000  ort_odul 405.4  15.7 dk
+  adim 14500000/40000000  ort_odul 401.5  15.8 dk
+  adim 14600000/40000000  ort_odul 422.9  15.9 dk
+  adim 14700000/40000000  ort_odul 421.9  16.0 dk
+  adim 14800000/40000000  ort_odul 430.3  16.1 dk
+  adim 14900000/40000000  ort_odul 424.8  16.3 dk
+  adim 15000000/40000000  ort_odul 409.4  16.4 dk
+  adim 15100000/40000000  ort_odul 397.4  16.5 dk
+  adim 15200000/40000000  ort_odul 394.9  16.6 dk
+  adim 15300000/40000000  ort_odul 384.5  16.7 dk
+  adim 15400000/40000000  ort_odul 385.2  16.8 dk
+  adim 15500000/40000000  ort_odul 396.6  16.9 dk
+  adim 15600000/40000000  ort_odul 391.7  17.0 dk
+  adim 15700000/40000000  ort_odul 392.1  17.1 dk
+  adim 15800000/40000000  ort_odul 408.5  17.2 dk
+  adim 15900000/40000000  ort_odul 403.6  17.3 dk
+  adim 16000000/40000000  ort_odul 399.5  17.5 dk
+  adim 16100000/40000000  ort_odul 408.7  17.6 dk
+  adim 16200000/40000000  ort_odul 413.7  17.7 dk
+  adim 16300000/40000000  ort_odul 420.9  17.8 dk
+  adim 16400000/40000000  ort_odul 415.9  17.9 dk
+  adim 16500000/40000000  ort_odul 417.8  18.0 dk
+  adim 16600000/40000000  ort_odul 403.4  18.1 dk
+  adim 16700000/40000000  ort_odul 407.7  18.2 dk
+  adim 16800000/40000000  ort_odul 404.9  18.3 dk
+  adim 16900000/40000000  ort_odul 402.8  18.4 dk
+  adim 17000000/40000000  ort_odul 407.4  18.5 dk
+  adim 17100000/40000000  ort_odul 411.5  18.6 dk
+  adim 17200000/40000000  ort_odul 412.7  18.8 dk
+  adim 17300000/40000000  ort_odul 404.9  18.9 dk
+  adim 17400000/40000000  ort_odul 409.2  19.0 dk
+  adim 17500000/40000000  ort_odul 402.5  19.1 dk
+  adim 17600000/40000000  ort_odul 401.8  19.2 dk
+  adim 17700000/40000000  ort_odul 399.7  19.3 dk
+  adim 17800000/40000000  ort_odul 400.0  19.4 dk
+  adim 17900000/40000000  ort_odul 408.4  19.5 dk
+  adim 18000000/40000000  ort_odul 402.5  19.6 dk
+  adim 18100000/40000000  ort_odul 401.1  19.7 dk
+  adim 18200000/40000000  ort_odul 406.1  19.8 dk
+  adim 18300000/40000000  ort_odul 391.0  20.0 dk
+  adim 18400000/40000000  ort_odul 380.9  20.1 dk
+  adim 18500000/40000000  ort_odul 365.8  20.2 dk
+  adim 18600000/40000000  ort_odul 348.0  20.3 dk
+  adim 18700000/40000000  ort_odul 331.6  20.4 dk
+  adim 18800000/40000000  ort_odul 337.1  20.5 dk
+  adim 18900000/40000000  ort_odul 347.5  20.6 dk
+  adim 19000000/40000000  ort_odul 349.2  20.7 dk
+  adim 19100000/40000000  ort_odul 366.5  20.8 dk
+  adim 19200000/40000000  ort_odul 365.5  20.9 dk
+  adim 19300000/40000000  ort_odul 378.2  21.1 dk
+  adim 19400000/40000000  ort_odul 378.4  21.2 dk
+  adim 19500000/40000000  ort_odul 386.8  21.3 dk
+  adim 19600000/40000000  ort_odul 390.0  21.4 dk
+  adim 19700000/40000000  ort_odul 397.4  21.5 dk
+  adim 19800000/40000000  ort_odul 391.9  21.6 dk
+  adim 19900000/40000000  ort_odul 390.1  21.7 dk
+  adim 20000000/40000000  ort_odul 371.5  21.8 dk
+  adim 20100000/40000000  ort_odul 378.9  21.9 dk
+  adim 20200000/40000000  ort_odul 363.8  22.1 dk
+  adim 20300000/40000000  ort_odul 353.1  22.2 dk
+  adim 20400000/40000000  ort_odul 344.8  22.3 dk
+  adim 20500000/40000000  ort_odul 336.4  22.4 dk
+  adim 20600000/40000000  ort_odul 325.6  22.5 dk
+  adim 20700000/40000000  ort_odul 323.9  22.6 dk
+  adim 20800000/40000000  ort_odul 332.6  22.7 dk
+  adim 20900000/40000000  ort_odul 344.9  22.8 dk
+  adim 21000000/40000000  ort_odul 362.2  22.9 dk
+  adim 21100000/40000000  ort_odul 387.3  23.0 dk
+  adim 21200000/40000000  ort_odul 395.1  23.1 dk
+  adim 21300000/40000000  ort_odul 401.5  23.2 dk
+  adim 21400000/40000000  ort_odul 406.5  23.3 dk
+  adim 21500000/40000000  ort_odul 405.0  23.5 dk
+  adim 21600000/40000000  ort_odul 387.0  23.6 dk
+  adim 21700000/40000000  ort_odul 383.7  23.7 dk
+  adim 21800000/40000000  ort_odul 381.9  23.8 dk
+  adim 21900000/40000000  ort_odul 388.5  23.9 dk
+  adim 22000000/40000000  ort_odul 399.7  24.0 dk
+  adim 22100000/40000000  ort_odul 410.1  24.1 dk
+  adim 22200000/40000000  ort_odul 400.6  24.2 dk
+  adim 22300000/40000000  ort_odul 388.3  24.3 dk
+  adim 22400000/40000000  ort_odul 370.6  24.4 dk
+  adim 22500000/40000000  ort_odul 356.9  24.5 dk
+  adim 22600000/40000000  ort_odul 347.2  24.7 dk
+  adim 22700000/40000000  ort_odul 351.5  24.8 dk
+  adim 22800000/40000000  ort_odul 350.5  24.9 dk
+  adim 22900000/40000000  ort_odul 364.4  25.0 dk
+  adim 23000000/40000000  ort_odul 378.0  25.1 dk
+  adim 23100000/40000000  ort_odul 386.4  25.2 dk
+  adim 23200000/40000000  ort_odul 391.7  25.3 dk
+  adim 23300000/40000000  ort_odul 391.8  25.4 dk
+  adim 23400000/40000000  ort_odul 375.8  25.5 dk
+  adim 23500000/40000000  ort_odul 369.3  25.6 dk
+  adim 23600000/40000000  ort_odul 371.1  25.7 dk
+  adim 23700000/40000000  ort_odul 386.1  25.9 dk
+  adim 23800000/40000000  ort_odul 389.4  26.0 dk
+  adim 23900000/40000000  ort_odul 390.9  26.1 dk
+  adim 24000000/40000000  ort_odul 400.0  26.2 dk
+  adim 24100000/40000000  ort_odul 377.5  26.3 dk
+  adim 24200000/40000000  ort_odul 370.5  26.4 dk
+  adim 24300000/40000000  ort_odul 373.0  26.5 dk
+  adim 24400000/40000000  ort_odul 361.2  26.6 dk
+  adim 24500000/40000000  ort_odul 347.5  26.7 dk
+  adim 24600000/40000000  ort_odul 365.9  26.9 dk
+  adim 24700000/40000000  ort_odul 354.6  27.0 dk
+  adim 24800000/40000000  ort_odul 347.1  27.1 dk
+  adim 24900000/40000000  ort_odul 357.1  27.2 dk
+  adim 25000000/40000000  ort_odul 358.9  27.3 dk
+  adim 25100000/40000000  ort_odul 349.4  27.4 dk
+  adim 25200000/40000000  ort_odul 360.7  27.5 dk
+  adim 25300000/40000000  ort_odul 372.4  27.6 dk
+  adim 25400000/40000000  ort_odul 381.1  27.7 dk
+  adim 25500000/40000000  ort_odul 388.5  27.9 dk
+  adim 25600000/40000000  ort_odul 404.1  28.0 dk
+  adim 25700000/40000000  ort_odul 396.7  28.1 dk
+  adim 25800000/40000000  ort_odul 397.2  28.2 dk
+  adim 25900000/40000000  ort_odul 392.3  28.3 dk
+  adim 26000000/40000000  ort_odul 393.4  28.4 dk
+  adim 26100000/40000000  ort_odul 382.1  28.5 dk
+  adim 26200000/40000000  ort_odul 380.2  28.6 dk
+  adim 26300000/40000000  ort_odul 362.5  28.7 dk
+  adim 26400000/40000000  ort_odul 359.0  28.9 dk
+  adim 26500000/40000000  ort_odul 342.3  29.0 dk
+  adim 26600000/40000000  ort_odul 339.1  29.1 dk
+  adim 26700000/40000000  ort_odul 340.3  29.2 dk
+  adim 26800000/40000000  ort_odul 354.2  29.3 dk
+  adim 26900000/40000000  ort_odul 341.9  29.4 dk
+  adim 27000000/40000000  ort_odul 352.9  29.5 dk
+  adim 27100000/40000000  ort_odul 348.0  29.6 dk
+  adim 27200000/40000000  ort_odul 346.6  29.7 dk
+  adim 27300000/40000000  ort_odul 337.9  29.8 dk
+  adim 27400000/40000000  ort_odul 349.8  29.9 dk
+  adim 27500000/40000000  ort_odul 356.2  30.0 dk
+  adim 27600000/40000000  ort_odul 360.9  30.1 dk
+  adim 27700000/40000000  ort_odul 379.5  30.2 dk
+  adim 27800000/40000000  ort_odul 392.3  30.4 dk
+  adim 27900000/40000000  ort_odul 397.9  30.5 dk
+  adim 28000000/40000000  ort_odul 403.4  30.6 dk
+  adim 28100000/40000000  ort_odul 409.4  30.7 dk
+  adim 28200000/40000000  ort_odul 403.5  30.8 dk
+  adim 28300000/40000000  ort_odul 401.0  30.9 dk
+  adim 28400000/40000000  ort_odul 400.6  31.0 dk
+  adim 28500000/40000000  ort_odul 406.4  31.1 dk
+  adim 28600000/40000000  ort_odul 394.8  31.2 dk
+  adim 28700000/40000000  ort_odul 396.1  31.3 dk
+  adim 28800000/40000000  ort_odul 390.6  31.4 dk
+  adim 28900000/40000000  ort_odul 391.6  31.5 dk
+  adim 29000000/40000000  ort_odul 388.5  31.7 dk
+  adim 29100000/40000000  ort_odul 383.2  31.7 dk
+  adim 29200000/40000000  ort_odul 382.2  31.9 dk
+  adim 29300000/40000000  ort_odul 382.5  32.0 dk
+  adim 29400000/40000000  ort_odul 374.6  32.1 dk
+  adim 29500000/40000000  ort_odul 372.1  32.2 dk
+  adim 29600000/40000000  ort_odul 378.5  32.3 dk
+  adim 29700000/40000000  ort_odul 371.2  32.4 dk
+  adim 29800000/40000000  ort_odul 358.7  32.5 dk
+  adim 29900000/40000000  ort_odul 355.7  32.6 dk
+  adim 30000000/40000000  ort_odul 342.1  32.7 dk
+  adim 30100000/40000000  ort_odul 334.9  32.8 dk
+  adim 30200000/40000000  ort_odul 331.7  32.9 dk
+  adim 30300000/40000000  ort_odul 331.8  33.0 dk
+  adim 30400000/40000000  ort_odul 337.9  33.2 dk
+  adim 30500000/40000000  ort_odul 339.2  33.3 dk
+  adim 30600000/40000000  ort_odul 330.9  33.4 dk
+  adim 30700000/40000000  ort_odul 335.1  33.5 dk
+  adim 30800000/40000000  ort_odul 345.0  33.6 dk
+  adim 30900000/40000000  ort_odul 340.0  33.7 dk
+  adim 31000000/40000000  ort_odul 351.6  33.8 dk
+  adim 31100000/40000000  ort_odul 358.0  33.9 dk
+  adim 31200000/40000000  ort_odul 352.2  34.0 dk
+  adim 31300000/40000000  ort_odul 351.7  34.1 dk
+  adim 31400000/40000000  ort_odul 360.4  34.2 dk
+  adim 31500000/40000000  ort_odul 355.6  34.3 dk
+  adim 31600000/40000000  ort_odul 367.3  34.4 dk
+  adim 31700000/40000000  ort_odul 380.5  34.5 dk
+  adim 31800000/40000000  ort_odul 375.8  34.7 dk
+  adim 31900000/40000000  ort_odul 378.4  34.8 dk
+  adim 32000000/40000000  ort_odul 371.9  34.9 dk
+  adim 32100000/40000000  ort_odul 360.8  35.0 dk
+  adim 32200000/40000000  ort_odul 352.6  35.1 dk
+  adim 32300000/40000000  ort_odul 360.7  35.2 dk
+  adim 32400000/40000000  ort_odul 356.2  35.3 dk
+  adim 32500000/40000000  ort_odul 353.9  35.4 dk
+  adim 32600000/40000000  ort_odul 360.6  35.5 dk
+  adim 32700000/40000000  ort_odul 364.6  35.6 dk
+  adim 32800000/40000000  ort_odul 366.8  35.7 dk
+  adim 32900000/40000000  ort_odul 370.0  35.9 dk
+  adim 33000000/40000000  ort_odul 380.1  36.0 dk
+  adim 33100000/40000000  ort_odul 378.7  36.1 dk
+  adim 33200000/40000000  ort_odul 372.1  36.2 dk
+  adim 33300000/40000000  ort_odul 359.2  36.3 dk
+  adim 33400000/40000000  ort_odul 359.6  36.4 dk
+  adim 33500000/40000000  ort_odul 347.0  36.5 dk
+  adim 33600000/40000000  ort_odul 344.8  36.6 dk
+  adim 33700000/40000000  ort_odul 337.7  36.7 dk
+  adim 33800000/40000000  ort_odul 343.7  36.8 dk
+  adim 33900000/40000000  ort_odul 340.1  37.0 dk
+  adim 34000000/40000000  ort_odul 355.4  37.1 dk
+  adim 34100000/40000000  ort_odul 354.4  37.2 dk
+  adim 34200000/40000000  ort_odul 363.9  37.3 dk
+  adim 34300000/40000000  ort_odul 369.2  37.4 dk
+  adim 34400000/40000000  ort_odul 368.0  37.5 dk
+  adim 34500000/40000000  ort_odul 369.7  37.6 dk
+  adim 34600000/40000000  ort_odul 376.6  37.7 dk
+  adim 34700000/40000000  ort_odul 383.5  37.8 dk
+  adim 34800000/40000000  ort_odul 377.5  37.9 dk
+  adim 34900000/40000000  ort_odul 391.2  38.0 dk
+  adim 35000000/40000000  ort_odul 394.7  38.1 dk
+  adim 35100000/40000000  ort_odul 401.0  38.2 dk
+  adim 35200000/40000000  ort_odul 403.7  38.4 dk
+  adim 35300000/40000000  ort_odul 422.0  38.5 dk
+  adim 35400000/40000000  ort_odul 418.3  38.6 dk
+  adim 35500000/40000000  ort_odul 409.2  38.7 dk
+  adim 35600000/40000000  ort_odul 408.2  38.8 dk
+  adim 35700000/40000000  ort_odul 409.6  38.9 dk
+  adim 35800000/40000000  ort_odul 406.9  39.0 dk
+  adim 35900000/40000000  ort_odul 409.4  39.1 dk
+  adim 36000000/40000000  ort_odul 423.5  39.2 dk
+  adim 36100000/40000000  ort_odul 420.6  39.3 dk
+  adim 36200000/40000000  ort_odul 418.5  39.4 dk
+  adim 36300000/40000000  ort_odul 416.0  39.6 dk
+  adim 36400000/40000000  ort_odul 410.1  39.7 dk
+  adim 36500000/40000000  ort_odul 406.2  39.8 dk
+  adim 36600000/40000000  ort_odul 404.6  39.9 dk
+  adim 36700000/40000000  ort_odul 409.8  40.0 dk
+  adim 36800000/40000000  ort_odul 411.9  40.1 dk
+  adim 36900000/40000000  ort_odul 412.1  40.2 dk
+  adim 37000000/40000000  ort_odul 412.1  40.3 dk
+  adim 37100000/40000000  ort_odul 417.7  40.4 dk
+  adim 37200000/40000000  ort_odul 414.7  40.5 dk
+  adim 37300000/40000000  ort_odul 408.8  40.6 dk
+  adim 37400000/40000000  ort_odul 400.9  40.7 dk
+  adim 37500000/40000000  ort_odul 384.3  40.9 dk
+  adim 37600000/40000000  ort_odul 360.0  41.0 dk
+  adim 37700000/40000000  ort_odul 327.6  41.1 dk
+  adim 37800000/40000000  ort_odul 317.1  41.2 dk
+  adim 37900000/40000000  ort_odul 306.6  41.3 dk
+  adim 38000000/40000000  ort_odul 295.6  41.4 dk
+  adim 38100000/40000000  ort_odul 297.2  41.5 dk
+  adim 38200000/40000000  ort_odul 310.7  41.6 dk
+  adim 38300000/40000000  ort_odul 308.2  41.7 dk
+  adim 38400000/40000000  ort_odul 308.4  41.8 dk
+  adim 38500000/40000000  ort_odul 310.9  41.9 dk
+  adim 38600000/40000000  ort_odul 313.8  42.0 dk
+  adim 38700000/40000000  ort_odul 317.9  42.2 dk
+  adim 38800000/40000000  ort_odul 322.4  42.3 dk
+  adim 38900000/40000000  ort_odul 331.1  42.4 dk
+  adim 39000000/40000000  ort_odul 347.8  42.5 dk
+  adim 39100000/40000000  ort_odul 350.3  42.6 dk
+  adim 39200000/40000000  ort_odul 347.7  42.7 dk
+  adim 39300000/40000000  ort_odul 362.6  42.8 dk
+  adim 39400000/40000000  ort_odul 378.2  42.9 dk
+  adim 39500000/40000000  ort_odul 367.6  43.0 dk
+  adim 39600000/40000000  ort_odul 376.0  43.1 dk
+  adim 39700000/40000000  ort_odul 381.9  43.2 dk
+  adim 39800000/40000000  ort_odul 374.4  43.4 dk
+  adim 39900000/40000000  ort_odul 357.8  43.5 dk
+  adim 40000000/40000000  ort_odul 368.7  43.6 dk
+{
+  "task": "PendubotT6R5-v0",
+  "seed": 0,
+  "commit": "b58b90e",
+  "R_usta": 317.448951628976,
+  "R_usta_std": 96.3387943496233,
+  "R_rastgele": 11.165278525693736,
+  "R_rastgele_std": 11.37817005655292,
+  "test_seeds": "20000-20099",
+  "sure_dk": 44.5
+}
+=== B. durum toplama ===
+  boyut 5: aralik [-22.463, 19.760], farkli esik 16/16, sabit bit 0
+  ustanin eylem dagilimi: [0.152368 0.057792 0.056788 0.0572   0.276168 0.083988 0.017996 0.085576
+ 0.212124]
+=== C. ogrenciler ===
+K-64_b8_m s0: "test_norm": 1.021, "sure_dk": 0.9
+K-64x32_b8_m s0: "test_norm": 0.9799, "sure_dk": 1.0
+K-64x64_b8_m s0: "test_norm": 0.9793, "sure_dk": 1.0
+K-64_b0 s0: "test_norm": 0.9114, "sure_dk": 0.8
+K-64_b8_m s1: "test_norm": 1.0642, "sure_dk": 0.9
+K-64x32_b8_m s1: "test_norm": 0.99, "sure_dk": 1.0
+K-64x64_b8_m s1: "test_norm": 1.0243, "sure_dk": 1.0
+K-64_b0 s1: "test_norm": 0.9274, "sure_dk": 0.8
+K-64_b8_m s2: "test_norm": 0.8881, "sure_dk": 0.9
+K-64x32_b8_m s2: "test_norm": 1.0108, "sure_dk": 1.0
+K-64x64_b8_m s2: "test_norm": 0.9524, "sure_dk": 1.0
+K-64_b0 s2: "test_norm": 0.9121, "sure_dk": 0.8
+K-64_b8_m s3: "test_norm": 0.9449, "sure_dk": 0.9
+K-64x32_b8_m s3: "test_norm": 0.9918, "sure_dk": 1.0
+K-64x64_b8_m s3: "test_norm": 0.9883, "sure_dk": 1.0
+K-64_b0 s3: "test_norm": 0.889, "sure_dk": 0.8
+K-64_b8_m s4: "test_norm": 0.8507, "sure_dk": 0.9
+K-64x32_b8_m s4: "test_norm": 0.9739, "sure_dk": 1.0
+K-64x64_b8_m s4: "test_norm": 0.9208, "sure_dk": 1.0
+K-64_b0 s4: "test_norm": 0.9436, "sure_dk": 0.8
+=== D. dayaniklilik testi ===
+usta                 500 Hz  genel 0.000  nominal H  (6.6 s, toplam 7 s)
+K-64_b8_m_s0         500 Hz  genel 0.000  nominal H  (5.4 s, toplam 12 s)
+K-64_b8_m_s1         500 Hz  genel 0.000  nominal H  (5.4 s, toplam 17 s)
+K-64_b8_m_s2         500 Hz  genel 0.000  nominal H  (5.4 s, toplam 23 s)
+K-64_b8_m_s3         500 Hz  genel 0.000  nominal H  (5.4 s, toplam 28 s)
+K-64_b8_m_s4         500 Hz  genel 0.008  nominal H  (5.4 s, toplam 34 s)
+K-64x32_b8_m_s0      500 Hz  genel 0.000  nominal H  (7.5 s, toplam 41 s)
+K-64x32_b8_m_s1      500 Hz  genel 0.001  nominal H  (7.4 s, toplam 49 s)
+K-64x32_b8_m_s2      500 Hz  genel 0.000  nominal H  (7.5 s, toplam 56 s)
+K-64x32_b8_m_s3      500 Hz  genel 0.000  nominal H  (7.5 s, toplam 64 s)
+K-64x32_b8_m_s4      500 Hz  genel 0.000  nominal H  (7.4 s, toplam 71 s)
+K-64x64_b8_m_s0      500 Hz  genel 0.000  nominal H  (9.8 s, toplam 81 s)
+K-64x64_b8_m_s1      500 Hz  genel 0.010  nominal H  (9.8 s, toplam 91 s)
+K-64x64_b8_m_s2      500 Hz  genel 0.000  nominal H  (9.6 s, toplam 100 s)
+K-64x64_b8_m_s3      500 Hz  genel 0.000  nominal H  (9.7 s, toplam 110 s)
+K-64x64_b8_m_s4      500 Hz  genel 0.000  nominal H  (9.5 s, toplam 119 s)
+K-64_b0_s0           500 Hz  genel 0.000  nominal H  (6.7 s, toplam 126 s)
+K-64_b0_s1           500 Hz  genel 0.016  nominal H  (6.8 s, toplam 133 s)
+K-64_b0_s2           500 Hz  genel 0.000  nominal H  (6.7 s, toplam 140 s)
+K-64_b0_s3           500 Hz  genel 0.000  nominal H  (6.7 s, toplam 146 s)
+K-64_b0_s4           500 Hz  genel 0.000  nominal H  (6.8 s, toplam 153 s)
+usta                 100 Hz  genel 0.012  nominal H  (3.8 s, toplam 157 s)
+K-64_b8_m_s0         100 Hz  genel 0.003  nominal H  (3.8 s, toplam 161 s)
+K-64_b8_m_s1         100 Hz  genel 0.007  nominal H  (3.8 s, toplam 164 s)
+K-64_b8_m_s2         100 Hz  genel 0.000  nominal H  (3.8 s, toplam 168 s)
+K-64_b8_m_s3         100 Hz  genel 0.000  nominal H  (3.8 s, toplam 172 s)
+K-64_b8_m_s4         100 Hz  genel 0.001  nominal H  (3.8 s, toplam 176 s)
+K-64x32_b8_m_s0      100 Hz  genel 0.000  nominal H  (4.2 s, toplam 180 s)
+K-64x32_b8_m_s1      100 Hz  genel 0.001  nominal H  (4.2 s, toplam 184 s)
+K-64x32_b8_m_s2      100 Hz  genel 0.001  nominal H  (4.2 s, toplam 188 s)
+K-64x32_b8_m_s3      100 Hz  genel 0.000  nominal H  (4.2 s, toplam 193 s)
+K-64x32_b8_m_s4      100 Hz  genel 0.000  nominal H  (4.2 s, toplam 197 s)
+K-64x64_b8_m_s0      100 Hz  genel 0.000  nominal H  (4.7 s, toplam 201 s)
+K-64x64_b8_m_s1      100 Hz  genel 0.003  nominal H  (4.7 s, toplam 206 s)
+K-64x64_b8_m_s2      100 Hz  genel 0.000  nominal H  (4.7 s, toplam 211 s)
+K-64x64_b8_m_s3      100 Hz  genel 0.000  nominal H  (4.7 s, toplam 215 s)
+K-64x64_b8_m_s4      100 Hz  genel 0.000  nominal H  (4.7 s, toplam 220 s)
+K-64_b0_s0           100 Hz  genel 0.000  nominal H  (4.1 s, toplam 224 s)
+K-64_b0_s1           100 Hz  genel 0.008  nominal H  (4.0 s, toplam 228 s)
+K-64_b0_s2           100 Hz  genel 0.000  nominal H  (4.1 s, toplam 232 s)
+K-64_b0_s3           100 Hz  genel 0.000  nominal H  (4.1 s, toplam 236 s)
+K-64_b0_s4           100 Hz  genel 0.000  nominal H  (4.1 s, toplam 240 s)
+Her hucre tohum ortalamasi (usta: tek); genel = 6 olcutun ortalamasi; nominal = bozulmasiz x0 = 0 bolumu basarili
+Kontrol 100 Hz (egitim ve kart hizi)
+ag             tohum  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+Kontrol 500 Hz (paket gibi her benzetim adiminda cagri)
+ag             tohum  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+=== E. ozet ===
+Pendubot gurbuz egitim: 100 Hz'de egitilen (pendubot_t6r) ile 500 Hz'de egitilen (pendubot_t6r5) aglar
+Yarisma dayaniklilik testi (train/pendubot_saglam.py), genel = 6 olcut ortalamasi; ogrenciler tohum ortalamasi,
+usta tek; nominal = bozulmasiz x0 = 0 bolumu basarili olan tohum sayisi
+
+Test hizi 100 Hz
+ag              egitim  n  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+usta            100 Hz  1     1/1      0.676     0.476     1.000     1.000     0.619     0.780   0.759  0.759
+usta            500 Hz  1     0/1      0.010     0.000     0.000     0.000     0.000     0.060   0.012  0.012
+K-64_b8_m       100 Hz  5     3/5      0.365     0.295     0.581     0.524     0.514     0.516   0.466  0.300
+K-64_b8_m       500 Hz  5     0/5      0.002     0.000     0.000     0.000     0.000     0.012   0.002  0.000
+K-64x32_b8_m    100 Hz  5     4/5      0.543     0.486     0.981     0.800     0.600     0.652   0.677  0.649
+K-64x32_b8_m    500 Hz  5     0/5      0.002     0.000     0.000     0.000     0.000     0.000   0.000  0.000
+K-64x64_b8_m    100 Hz  5     5/5      0.590     0.486     0.981     0.876     0.533     0.680   0.691  0.614
+K-64x64_b8_m    500 Hz  5     0/5      0.000     0.000     0.000     0.000     0.000     0.004   0.001  0.000
+K-64_b0         100 Hz  5     5/5      0.646     0.419     1.000     0.981     0.600     0.768   0.736  0.720
+K-64_b0         500 Hz  5     0/5      0.000     0.000     0.000     0.000     0.010     0.000   0.002  0.000
+
+Test hizi 500 Hz
+ag              egitim  n  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+usta            100 Hz  1     1/1      0.214     0.571     0.571     0.429     0.619     0.300   0.451  0.451
+usta            500 Hz  1     0/1      0.000     0.000     0.000     0.000     0.000     0.000   0.000  0.000
+K-64_b8_m       100 Hz  5     0/5      0.065     0.086     0.019     0.048     0.533     0.092   0.140  0.097
+K-64_b8_m       500 Hz  5     0/5      0.000     0.000     0.000     0.000     0.010     0.000   0.002  0.000
+K-64x32_b8_m    100 Hz  5     1/5      0.167     0.476     0.219     0.248     0.638     0.164   0.319  0.182
+K-64x32_b8_m    500 Hz  5     0/5      0.001     0.000     0.000     0.000     0.000     0.000   0.000  0.000
+K-64x64_b8_m    100 Hz  5     2/5      0.202     0.448     0.190     0.295     0.533     0.204   0.312  0.217
+K-64x64_b8_m    500 Hz  5     0/5      0.003     0.000     0.000     0.010     0.000     0.000   0.002  0.000
+K-64_b0         100 Hz  5     0/5      0.110     0.457     0.057     0.095     0.571     0.056   0.224  0.207
+K-64_b0         500 Hz  5     0/5      0.000     0.000     0.000     0.000     0.019     0.000   0.003  0.000
+
+Ogrenciler, 500 Hz bozulmali ortamda test puani (100 test tohumu, 500 Hz gurbuz ustaya gore normalize)
+  K-64_b8_m      0.954 (en kotu 0.851), 0.90 gecen 3/5, egitim 0.9 dk
+  K-64x32_b8_m   0.989 (en kotu 0.974), 0.90 gecen 5/5, egitim 1.0 dk
+  K-64x64_b8_m   0.973 (en kotu 0.921), 0.90 gecen 5/5, egitim 1.0 dk
+  K-64_b0        0.917 (en kotu 0.889), 0.90 gecen 4/5, egitim 0.8 dk
+500 Hz gurbuz usta: R 317.4 (rastgele 11.2; odul x 1/5, 100 Hz ile ayni olcek), 44.5 dk
+

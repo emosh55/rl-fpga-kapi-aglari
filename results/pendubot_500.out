@@ -1,0 +1,1043 @@
+PENDUBOT 500 Hz (2. deneme) basladi 2026-11-30 10:00:19; usta 40000000 adim, ogrenme hizi 1e-4 3e-4 paralel; ayni anda 12 is; yalnizca islemci
+1. deneme saklandi: data/experts/ppo_pendubot_t6r5_s0_ilk.zip
+1. deneme saklandi: data/experts/pendubot_t6r5_s0_vecnormalize_ilk.pkl
+1. deneme saklandi: data/states/pendubot_t6r5_expert_s0_ilk.npz
+1. deneme saklandi: data/thresholds_pendubot_t6r5_k16_ilk.json
+=== A. 500 Hz gurbuz usta (40000000 adim, 100 Hz gurbuz ustadan devam; ogrenme hizi 1e-4 3e-4 paralel, satir basinda [lr ...]) ===
+[lr 1e-4] Gurbuz Pendubot ustasi 500 Hz, 2. deneme, ogrenme hizi 0.0001: 2000000 adim yalnizca deger agi, sonra 40000000 adim; 5000000 adimda ort_odul < 600.0 ise durur; her 2500000 adimda dogrulama
+[lr 1e-4]   etkin PPO ayarlari: gamma 0.998998, gae_lambda 0.989794, n_steps 1280, batch_size 1280, learning_rate 0.0001, clip_range 0.1, target_kl 0.02, n_epochs 10, ent_coef 0, n_envs 16
+[lr 3e-4] Gurbuz Pendubot ustasi 500 Hz, 2. deneme, ogrenme hizi 0.0003: 2000000 adim yalnizca deger agi, sonra 40000000 adim; 5000000 adimda ort_odul < 600.0 ise durur; her 2500000 adimda dogrulama
+[lr 3e-4]   etkin PPO ayarlari: gamma 0.998998, gae_lambda 0.989794, n_steps 1280, batch_size 1280, learning_rate 0.0003, clip_range 0.1, target_kl 0.02, n_epochs 10, ent_coef 0, n_envs 16
+[lr 3e-4]   isinma adim 100000/2000000  ort_odul 717.2  ev 0.975  kl 0  kirpma 0  0.1 dk
+[lr 1e-4]   isinma adim 100000/2000000  ort_odul 717.2  ev 0.975  kl 0  kirpma 0  0.1 dk
+[lr 3e-4]   isinma adim 200000/2000000  ort_odul 672.5  ev 0.881  kl 0  kirpma 0  0.1 dk
+[lr 1e-4]   isinma adim 200000/2000000  ort_odul 672.5  ev 0.894  kl 0  kirpma 0  0.1 dk
+[lr 3e-4]   isinma adim 300000/2000000  ort_odul 639.8  ev 0.967  kl 0  kirpma 0  0.2 dk
+[lr 1e-4]   isinma adim 300000/2000000  ort_odul 639.8  ev 0.97  kl 0  kirpma 0  0.2 dk
+[lr 3e-4]   isinma adim 400000/2000000  ort_odul 645.9  ev 0.973  kl 0  kirpma 0  0.2 dk
+[lr 1e-4]   isinma adim 400000/2000000  ort_odul 645.9  ev 0.973  kl 0  kirpma 0  0.2 dk
+[lr 3e-4]   isinma adim 500000/2000000  ort_odul 649.6  ev 0.957  kl 0  kirpma 0  0.3 dk
+[lr 1e-4]   isinma adim 500000/2000000  ort_odul 649.6  ev 0.96  kl 0  kirpma 0  0.3 dk
+[lr 3e-4]   isinma adim 600000/2000000  ort_odul 632.0  ev 0.951  kl 0  kirpma 0  0.4 dk
+[lr 1e-4]   isinma adim 600000/2000000  ort_odul 632.0  ev 0.949  kl 0  kirpma 0  0.4 dk
+[lr 3e-4]   isinma adim 700000/2000000  ort_odul 641.1  ev 0.958  kl 0  kirpma 0  0.4 dk
+[lr 1e-4]   isinma adim 700000/2000000  ort_odul 641.1  ev 0.956  kl 0  kirpma 0  0.4 dk
+[lr 3e-4]   isinma adim 800000/2000000  ort_odul 648.2  ev 0.966  kl 0  kirpma 0  0.5 dk
+[lr 1e-4]   isinma adim 800000/2000000  ort_odul 648.2  ev 0.966  kl 0  kirpma 0  0.5 dk
+[lr 3e-4]   isinma adim 900000/2000000  ort_odul 631.2  ev 0.977  kl 0  kirpma 0  0.5 dk
+[lr 1e-4]   isinma adim 900000/2000000  ort_odul 631.2  ev 0.977  kl 0  kirpma 0  0.5 dk
+[lr 3e-4]   isinma adim 1000000/2000000  ort_odul 640.9  ev 0.921  kl 0  kirpma 0  0.6 dk
+[lr 1e-4]   isinma adim 1000000/2000000  ort_odul 640.9  ev 0.921  kl 0  kirpma 0  0.6 dk
+[lr 3e-4]   isinma adim 1100000/2000000  ort_odul 645.2  ev 0.973  kl 0  kirpma 0  0.7 dk
+[lr 1e-4]   isinma adim 1100000/2000000  ort_odul 645.2  ev 0.976  kl 0  kirpma 0  0.7 dk
+[lr 3e-4]   isinma adim 1200000/2000000  ort_odul 660.5  ev 0.952  kl 0  kirpma 0  0.7 dk
+[lr 1e-4]   isinma adim 1200000/2000000  ort_odul 660.5  ev 0.952  kl 0  kirpma 0  0.7 dk
+[lr 3e-4]   isinma adim 1300000/2000000  ort_odul 669.2  ev 0.952  kl 0  kirpma 0  0.8 dk
+[lr 1e-4]   isinma adim 1300000/2000000  ort_odul 669.2  ev 0.953  kl 0  kirpma 0  0.8 dk
+[lr 3e-4]   isinma adim 1400000/2000000  ort_odul 654.6  ev 0.958  kl 0  kirpma 0  0.8 dk
+[lr 1e-4]   isinma adim 1400000/2000000  ort_odul 654.6  ev 0.959  kl 0  kirpma 0  0.8 dk
+[lr 3e-4]   isinma adim 1500000/2000000  ort_odul 648.7  ev 0.97  kl 0  kirpma 0  0.9 dk
+[lr 1e-4]   isinma adim 1500000/2000000  ort_odul 648.7  ev 0.969  kl 0  kirpma 0  0.9 dk
+[lr 3e-4]   isinma adim 1600000/2000000  ort_odul 646.2  ev 0.967  kl 0  kirpma 0  1.0 dk
+[lr 1e-4]   isinma adim 1600000/2000000  ort_odul 646.2  ev 0.968  kl 0  kirpma 0  1.0 dk
+[lr 3e-4]   isinma adim 1700000/2000000  ort_odul 632.6  ev 0.953  kl 0  kirpma 0  1.0 dk
+[lr 1e-4]   isinma adim 1700000/2000000  ort_odul 632.6  ev 0.956  kl 0  kirpma 0  1.0 dk
+[lr 3e-4]   isinma adim 1800000/2000000  ort_odul 613.6  ev 0.936  kl 0  kirpma 0  1.1 dk
+[lr 1e-4]   isinma adim 1800000/2000000  ort_odul 613.6  ev 0.942  kl 0  kirpma 0  1.1 dk
+[lr 3e-4]   isinma adim 1900000/2000000  ort_odul 646.2  ev 0.953  kl 0  kirpma 0  1.1 dk
+[lr 1e-4]   isinma adim 1900000/2000000  ort_odul 646.2  ev 0.952  kl 0  kirpma 0  1.2 dk
+[lr 3e-4]   isinma adim 2000000/2000000  ort_odul 641.1  ev 0.975  kl 0  kirpma 0  1.2 dk
+[lr 1e-4]   isinma adim 2000000/2000000  ort_odul 641.1  ev 0.974  kl 0  kirpma 0  1.2 dk
+[lr 3e-4]   dogrulama adim 0: R 711.5 (en iyi 711.5, adim 0)
+[lr 1e-4]   dogrulama adim 0: R 711.5 (en iyi 711.5, adim 0)
+[lr 3e-4]   adim 100000/40000000  ort_odul 632.1  ev 0.962  kl 0.00121  kirpma 0.0504  0.1 dk
+[lr 1e-4]   adim 100000/40000000  ort_odul 631.0  ev 0.961  kl 0.00096  kirpma 0.0317  0.1 dk
+[lr 3e-4]   adim 200000/40000000  ort_odul 663.4  ev 0.963  kl 0.00107  kirpma 0.0383  0.2 dk
+[lr 1e-4]   adim 200000/40000000  ort_odul 661.5  ev 0.963  kl 0.000788  kirpma 0.0229  0.2 dk
+[lr 3e-4]   adim 300000/40000000  ort_odul 668.4  ev 0.959  kl 0.00132  kirpma 0.0479  0.2 dk
+[lr 1e-4]   adim 300000/40000000  ort_odul 659.6  ev 0.958  kl 0.000718  kirpma 0.0209  0.2 dk
+[lr 3e-4]   adim 400000/40000000  ort_odul 648.0  ev 0.951  kl 0.00204  kirpma 0.0759  0.3 dk
+[lr 1e-4]   adim 400000/40000000  ort_odul 626.9  ev 0.939  kl 0.00103  kirpma 0.0307  0.3 dk
+[lr 3e-4]   adim 500000/40000000  ort_odul 650.5  ev 0.959  kl 0.00139  kirpma 0.0604  0.4 dk
+[lr 1e-4]   adim 500000/40000000  ort_odul 631.7  ev 0.954  kl 0.00101  kirpma 0.0272  0.4 dk
+[lr 3e-4]   adim 600000/40000000  ort_odul 641.3  ev 0.955  kl 0.00167  kirpma 0.0664  0.4 dk
+[lr 1e-4]   adim 600000/40000000  ort_odul 619.1  ev 0.965  kl 0.000939  kirpma 0.0312  0.4 dk
+[lr 3e-4]   adim 700000/40000000  ort_odul 619.3  ev 0.956  kl 0.00129  kirpma 0.0485  0.5 dk
+[lr 1e-4]   adim 700000/40000000  ort_odul 598.2  ev 0.932  kl 0.000802  kirpma 0.0264  0.5 dk
+[lr 3e-4]   adim 800000/40000000  ort_odul 615.0  ev 0.939  kl 0.00167  kirpma 0.0705  0.6 dk
+[lr 1e-4]   adim 800000/40000000  ort_odul 600.5  ev 0.955  kl 0.00102  kirpma 0.031  0.6 dk
+[lr 3e-4]   adim 900000/40000000  ort_odul 616.1  ev 0.92  kl 0.00143  kirpma 0.0589  0.6 dk
+[lr 1e-4]   adim 900000/40000000  ort_odul 603.3  ev 0.963  kl 0.000745  kirpma 0.0212  0.6 dk
+[lr 3e-4]   adim 1000000/40000000  ort_odul 606.9  ev 0.975  kl 0.00137  kirpma 0.0558  0.7 dk
+[lr 1e-4]   adim 1000000/40000000  ort_odul 599.3  ev 0.969  kl 0.000819  kirpma 0.0282  0.7 dk
+[lr 3e-4]   adim 1100000/40000000  ort_odul 633.7  ev 0.975  kl 0.00217  kirpma 0.07  0.8 dk
+[lr 1e-4]   adim 1100000/40000000  ort_odul 616.7  ev 0.969  kl 0.000655  kirpma 0.023  0.8 dk
+[lr 3e-4]   adim 1200000/40000000  ort_odul 641.1  ev 0.969  kl 0.0018  kirpma 0.0704  0.9 dk
+[lr 1e-4]   adim 1200000/40000000  ort_odul 635.2  ev 0.972  kl 0.000693  kirpma 0.0225  0.9 dk
+[lr 3e-4]   adim 1300000/40000000  ort_odul 649.1  ev 0.908  kl 0.00121  kirpma 0.0527  0.9 dk
+[lr 1e-4]   adim 1300000/40000000  ort_odul 661.9  ev 0.956  kl 0.000766  kirpma 0.0238  0.9 dk
+[lr 3e-4]   adim 1400000/40000000  ort_odul 653.9  ev 0.949  kl 0.00133  kirpma 0.058  1.0 dk
+[lr 1e-4]   adim 1400000/40000000  ort_odul 685.4  ev 0.945  kl 0.000678  kirpma 0.0188  1.0 dk
+[lr 3e-4]   adim 1500000/40000000  ort_odul 656.4  ev 0.966  kl 0.00122  kirpma 0.0583  1.1 dk
+[lr 1e-4]   adim 1500000/40000000  ort_odul 688.4  ev 0.961  kl 0.000653  kirpma 0.0181  1.1 dk
+[lr 3e-4]   adim 1600000/40000000  ort_odul 631.3  ev 0.949  kl 0.00242  kirpma 0.0776  1.1 dk
+[lr 1e-4]   adim 1600000/40000000  ort_odul 695.0  ev 0.904  kl 0.000934  kirpma 0.0301  1.1 dk
+[lr 3e-4]   adim 1700000/40000000  ort_odul 649.6  ev 0.951  kl 0.000998  kirpma 0.0693  1.2 dk
+[lr 1e-4]   adim 1700000/40000000  ort_odul 700.4  ev 0.97  kl 0.000677  kirpma 0.0246  1.2 dk
+[lr 3e-4]   adim 1800000/40000000  ort_odul 659.8  ev 0.972  kl 0.00156  kirpma 0.0646  1.3 dk
+[lr 1e-4]   adim 1800000/40000000  ort_odul 684.1  ev 0.971  kl 0.000754  kirpma 0.0273  1.3 dk
+[lr 3e-4]   adim 1900000/40000000  ort_odul 645.0  ev 0.962  kl 0.00122  kirpma 0.05  1.3 dk
+[lr 1e-4]   adim 1900000/40000000  ort_odul 683.0  ev 0.956  kl 0.000841  kirpma 0.0284  1.3 dk
+[lr 3e-4]   adim 2000000/40000000  ort_odul 673.0  ev 0.938  kl 0.00116  kirpma 0.0652  1.4 dk
+[lr 1e-4]   adim 2000000/40000000  ort_odul 707.1  ev 0.959  kl 0.00101  kirpma 0.0369  1.4 dk
+[lr 3e-4]   adim 2100000/40000000  ort_odul 678.5  ev 0.934  kl 0.00147  kirpma 0.0602  1.5 dk
+[lr 1e-4]   adim 2100000/40000000  ort_odul 697.3  ev 0.959  kl 0.000722  kirpma 0.0245  1.5 dk
+[lr 3e-4]   adim 2200000/40000000  ort_odul 673.0  ev 0.967  kl 0.00187  kirpma 0.0774  1.5 dk
+[lr 1e-4]   adim 2200000/40000000  ort_odul 689.8  ev 0.959  kl 0.00102  kirpma 0.0328  1.5 dk
+[lr 3e-4]   adim 2300000/40000000  ort_odul 651.7  ev 0.958  kl 0.00153  kirpma 0.0591  1.6 dk
+[lr 1e-4]   adim 2300000/40000000  ort_odul 676.5  ev 0.959  kl 0.000773  kirpma 0.0268  1.6 dk
+[lr 3e-4]   adim 2400000/40000000  ort_odul 649.3  ev 0.971  kl 0.00176  kirpma 0.0623  1.7 dk
+[lr 1e-4]   adim 2400000/40000000  ort_odul 649.5  ev 0.97  kl 0.000668  kirpma 0.021  1.7 dk
+[lr 3e-4]   adim 2500000/40000000  ort_odul 626.9  ev 0.94  kl 0.00119  kirpma 0.0479  1.8 dk
+[lr 1e-4]   adim 2500000/40000000  ort_odul 618.8  ev 0.942  kl 0.000634  kirpma 0.0221  1.8 dk
+[lr 3e-4]   dogrulama adim 2500000: R 770.7 (en iyi 770.7, adim 2500000)
+[lr 1e-4]   dogrulama adim 2500000: R 694.9 (en iyi 711.5, adim 0)
+[lr 3e-4]   adim 2600000/40000000  ort_odul 620.4  ev 0.912  kl 0.00133  kirpma 0.0557  1.9 dk
+[lr 1e-4]   adim 2600000/40000000  ort_odul 620.2  ev 0.948  kl 0.000954  kirpma 0.0338  1.9 dk
+[lr 3e-4]   adim 2700000/40000000  ort_odul 599.7  ev 0.966  kl 0.00137  kirpma 0.0585  1.9 dk
+[lr 1e-4]   adim 2700000/40000000  ort_odul 649.0  ev 0.964  kl 0.000602  kirpma 0.0179  1.9 dk
+[lr 3e-4]   adim 2800000/40000000  ort_odul 631.6  ev 0.92  kl 0.00124  kirpma 0.0539  2.0 dk
+[lr 1e-4]   adim 2800000/40000000  ort_odul 675.1  ev 0.948  kl 0.000804  kirpma 0.0261  2.0 dk
+[lr 1e-4]   adim 2900000/40000000  ort_odul 691.9  ev 0.955  kl 0.000782  kirpma 0.0251  2.1 dk
+[lr 3e-4]   adim 2900000/40000000  ort_odul 632.0  ev 0.945  kl 0.00136  kirpma 0.0633  2.1 dk
+[lr 1e-4]   adim 3000000/40000000  ort_odul 709.6  ev 0.983  kl 0.000666  kirpma 0.0231  2.1 dk
+[lr 3e-4]   adim 3000000/40000000  ort_odul 622.5  ev 0.928  kl 0.00159  kirpma 0.0675  2.1 dk
+[lr 1e-4]   adim 3100000/40000000  ort_odul 703.8  ev 0.958  kl 0.000971  kirpma 0.0293  2.2 dk
+[lr 3e-4]   adim 3100000/40000000  ort_odul 618.4  ev 0.945  kl 0.00144  kirpma 0.0683  2.2 dk
+[lr 1e-4]   adim 3200000/40000000  ort_odul 649.4  ev 0.972  kl 0.000704  kirpma 0.0241  2.3 dk
+[lr 3e-4]   adim 3200000/40000000  ort_odul 609.3  ev 0.964  kl 0.00166  kirpma 0.0719  2.3 dk
+[lr 1e-4]   adim 3300000/40000000  ort_odul 647.2  ev 0.941  kl 0.000603  kirpma 0.0219  2.3 dk
+[lr 3e-4]   adim 3300000/40000000  ort_odul 601.8  ev 0.925  kl 0.00146  kirpma 0.0477  2.4 dk
+[lr 1e-4]   adim 3400000/40000000  ort_odul 646.4  ev 0.903  kl 0.00101  kirpma 0.0333  2.4 dk
+[lr 3e-4]   adim 3400000/40000000  ort_odul 611.6  ev 0.941  kl 0.00132  kirpma 0.0471  2.4 dk
+[lr 1e-4]   adim 3500000/40000000  ort_odul 615.8  ev 0.939  kl 0.000864  kirpma 0.031  2.5 dk
+[lr 3e-4]   adim 3500000/40000000  ort_odul 643.6  ev 0.946  kl 0.00121  kirpma 0.0544  2.5 dk
+[lr 1e-4]   adim 3600000/40000000  ort_odul 625.5  ev 0.982  kl 0.000985  kirpma 0.0368  2.5 dk
+[lr 3e-4]   adim 3600000/40000000  ort_odul 662.7  ev 0.931  kl 0.0013  kirpma 0.0604  2.6 dk
+[lr 1e-4]   adim 3700000/40000000  ort_odul 631.6  ev 0.936  kl 0.0007  kirpma 0.019  2.6 dk
+[lr 3e-4]   adim 3700000/40000000  ort_odul 671.8  ev 0.953  kl 0.00113  kirpma 0.0441  2.6 dk
+[lr 1e-4]   adim 3800000/40000000  ort_odul 627.1  ev 0.971  kl 0.000663  kirpma 0.0218  2.7 dk
+[lr 3e-4]   adim 3800000/40000000  ort_odul 684.3  ev 0.961  kl 0.00136  kirpma 0.0552  2.7 dk
+[lr 1e-4]   adim 3900000/40000000  ort_odul 633.8  ev 0.965  kl 0.000651  kirpma 0.0189  2.8 dk
+[lr 3e-4]   adim 3900000/40000000  ort_odul 682.5  ev 0.952  kl 0.00146  kirpma 0.0506  2.8 dk
+[lr 3e-4]   adim 4000000/40000000  ort_odul 687.1  ev 0.945  kl 0.00136  kirpma 0.0556  2.8 dk
+[lr 1e-4]   adim 4000000/40000000  ort_odul 700.5  ev 0.957  kl 0.000787  kirpma 0.0273  2.8 dk
+[lr 3e-4]   adim 4100000/40000000  ort_odul 673.3  ev 0.969  kl 0.00133  kirpma 0.0523  2.9 dk
+[lr 1e-4]   adim 4100000/40000000  ort_odul 687.4  ev 0.933  kl 0.000888  kirpma 0.0297  2.9 dk
+[lr 3e-4]   adim 4200000/40000000  ort_odul 693.9  ev 0.949  kl 0.00129  kirpma 0.0596  3.0 dk
+[lr 1e-4]   adim 4200000/40000000  ort_odul 688.0  ev 0.967  kl 0.00112  kirpma 0.0549  3.0 dk
+[lr 3e-4]   adim 4300000/40000000  ort_odul 689.2  ev 0.981  kl 0.00143  kirpma 0.0582  3.0 dk
+[lr 1e-4]   adim 4300000/40000000  ort_odul 696.1  ev 0.946  kl 0.000845  kirpma 0.0398  3.0 dk
+[lr 3e-4]   adim 4400000/40000000  ort_odul 688.9  ev 0.967  kl 0.00148  kirpma 0.0589  3.1 dk
+[lr 1e-4]   adim 4400000/40000000  ort_odul 685.2  ev 0.959  kl 0.000712  kirpma 0.0227  3.1 dk
+[lr 3e-4]   adim 4500000/40000000  ort_odul 677.0  ev 0.957  kl 0.00137  kirpma 0.0512  3.2 dk
+[lr 1e-4]   adim 4500000/40000000  ort_odul 664.4  ev 0.965  kl 0.000639  kirpma 0.0254  3.2 dk
+[lr 3e-4]   adim 4600000/40000000  ort_odul 692.1  ev 0.953  kl 0.00142  kirpma 0.0554  3.2 dk
+[lr 1e-4]   adim 4600000/40000000  ort_odul 662.9  ev 0.87  kl 0.000828  kirpma 0.0208  3.2 dk
+[lr 3e-4]   adim 4700000/40000000  ort_odul 683.8  ev 0.952  kl 0.00121  kirpma 0.0521  3.3 dk
+[lr 1e-4]   adim 4700000/40000000  ort_odul 682.4  ev 0.953  kl 0.000718  kirpma 0.0168  3.3 dk
+[lr 3e-4]   adim 4800000/40000000  ort_odul 661.6  ev 0.974  kl 0.00128  kirpma 0.047  3.4 dk
+[lr 1e-4]   adim 4800000/40000000  ort_odul 651.8  ev 0.968  kl 0.000831  kirpma 0.0268  3.4 dk
+[lr 3e-4]   adim 4900000/40000000  ort_odul 641.7  ev 0.938  kl 0.00147  kirpma 0.0532  3.4 dk
+[lr 1e-4]   adim 4900000/40000000  ort_odul 656.6  ev 0.955  kl 0.000777  kirpma 0.0278  3.4 dk
+[lr 3e-4]   adim 5000000/40000000  ort_odul 640.2  ev 0.948  kl 0.0016  kirpma 0.0636  3.5 dk
+[lr 1e-4]   adim 5000000/40000000  ort_odul 650.1  ev 0.96  kl 0.000896  kirpma 0.03  3.5 dk
+[lr 3e-4]   dogrulama adim 5000000: R 684.1 (en iyi 770.7, adim 2500000)
+[lr 3e-4]   durma kurali denetlendi: 5000000 adimda ort_odul 640.2 >= 600.0, devam
+[lr 1e-4]   dogrulama adim 5000000: R 692.0 (en iyi 711.5, adim 0)
+[lr 1e-4]   durma kurali denetlendi: 5000000 adimda ort_odul 650.1 >= 600.0, devam
+[lr 3e-4]   adim 5100000/40000000  ort_odul 612.2  ev 0.944  kl 0.00106  kirpma 0.0496  3.6 dk
+[lr 1e-4]   adim 5100000/40000000  ort_odul 635.9  ev 0.966  kl 0.000678  kirpma 0.0248  3.6 dk
+[lr 3e-4]   adim 5200000/40000000  ort_odul 594.7  ev 0.961  kl 0.00146  kirpma 0.0606  3.7 dk
+[lr 1e-4]   adim 5200000/40000000  ort_odul 635.9  ev 0.967  kl 0.000976  kirpma 0.0337  3.7 dk
+[lr 3e-4]   adim 5300000/40000000  ort_odul 610.9  ev 0.969  kl 0.00161  kirpma 0.0694  3.7 dk
+[lr 1e-4]   adim 5300000/40000000  ort_odul 649.1  ev 0.971  kl 0.000944  kirpma 0.0331  3.7 dk
+[lr 3e-4]   adim 5400000/40000000  ort_odul 615.8  ev 0.943  kl 0.00131  kirpma 0.0574  3.8 dk
+[lr 1e-4]   adim 5400000/40000000  ort_odul 664.3  ev 0.943  kl 0.0009  kirpma 0.031  3.8 dk
+[lr 3e-4]   adim 5500000/40000000  ort_odul 634.4  ev 0.955  kl 0.00111  kirpma 0.0422  3.9 dk
+[lr 1e-4]   adim 5500000/40000000  ort_odul 647.5  ev 0.977  kl 0.000885  kirpma 0.0272  3.9 dk
+[lr 3e-4]   adim 5600000/40000000  ort_odul 647.6  ev 0.942  kl 0.00137  kirpma 0.0549  4.0 dk
+[lr 1e-4]   adim 5600000/40000000  ort_odul 680.0  ev 0.973  kl 0.000751  kirpma 0.0256  4.0 dk
+[lr 1e-4]   adim 5700000/40000000  ort_odul 671.4  ev 0.962  kl 0.000862  kirpma 0.0246  4.0 dk
+[lr 3e-4]   adim 5700000/40000000  ort_odul 655.3  ev 0.938  kl 0.00189  kirpma 0.0634  4.0 dk
+[lr 1e-4]   adim 5800000/40000000  ort_odul 649.9  ev 0.93  kl 0.000827  kirpma 0.0274  4.1 dk
+[lr 3e-4]   adim 5800000/40000000  ort_odul 656.8  ev 0.962  kl 0.00127  kirpma 0.0611  4.1 dk
+[lr 1e-4]   adim 5900000/40000000  ort_odul 641.2  ev 0.961  kl 0.000825  kirpma 0.0284  4.2 dk
+[lr 3e-4]   adim 5900000/40000000  ort_odul 642.2  ev 0.955  kl 0.00152  kirpma 0.0627  4.2 dk
+[lr 3e-4]   adim 6000000/40000000  ort_odul 647.2  ev 0.94  kl 0.0013  kirpma 0.0492  4.2 dk
+[lr 1e-4]   adim 6000000/40000000  ort_odul 653.1  ev 0.943  kl 0.000844  kirpma 0.0262  4.2 dk
+[lr 3e-4]   adim 6100000/40000000  ort_odul 621.8  ev 0.979  kl 0.00127  kirpma 0.0525  4.3 dk
+[lr 1e-4]   adim 6100000/40000000  ort_odul 648.6  ev 0.949  kl 0.000754  kirpma 0.0229  4.3 dk
+[lr 3e-4]   adim 6200000/40000000  ort_odul 633.7  ev 0.952  kl 0.00112  kirpma 0.0502  4.4 dk
+[lr 1e-4]   adim 6200000/40000000  ort_odul 633.4  ev 0.945  kl 0.000767  kirpma 0.0291  4.4 dk
+[lr 3e-4]   adim 6300000/40000000  ort_odul 624.0  ev 0.931  kl 0.00137  kirpma 0.0593  4.4 dk
+[lr 1e-4]   adim 6300000/40000000  ort_odul 660.6  ev 0.962  kl 0.000813  kirpma 0.0281  4.4 dk
+[lr 3e-4]   adim 6400000/40000000  ort_odul 632.5  ev 0.956  kl 0.00136  kirpma 0.0598  4.5 dk
+[lr 1e-4]   adim 6400000/40000000  ort_odul 660.0  ev 0.961  kl 0.000825  kirpma 0.0281  4.5 dk
+[lr 3e-4]   adim 6500000/40000000  ort_odul 628.4  ev 0.954  kl 0.00137  kirpma 0.064  4.6 dk
+[lr 1e-4]   adim 6500000/40000000  ort_odul 652.5  ev 0.915  kl 0.000826  kirpma 0.0325  4.6 dk
+[lr 3e-4]   adim 6600000/40000000  ort_odul 639.6  ev 0.959  kl 0.00128  kirpma 0.0542  4.6 dk
+[lr 1e-4]   adim 6600000/40000000  ort_odul 650.3  ev 0.962  kl 0.00101  kirpma 0.0344  4.6 dk
+[lr 3e-4]   adim 6700000/40000000  ort_odul 673.7  ev 0.97  kl 0.00148  kirpma 0.0626  4.7 dk
+[lr 1e-4]   adim 6700000/40000000  ort_odul 678.1  ev 0.955  kl 0.000695  kirpma 0.023  4.7 dk
+[lr 3e-4]   adim 6800000/40000000  ort_odul 682.4  ev 0.946  kl 0.00129  kirpma 0.0554  4.8 dk
+[lr 1e-4]   adim 6800000/40000000  ort_odul 656.9  ev 0.942  kl 0.000755  kirpma 0.0271  4.8 dk
+[lr 3e-4]   adim 6900000/40000000  ort_odul 699.7  ev 0.964  kl 0.00125  kirpma 0.052  4.8 dk
+[lr 1e-4]   adim 6900000/40000000  ort_odul 642.5  ev 0.957  kl 0.00089  kirpma 0.0266  4.9 dk
+[lr 3e-4]   adim 7000000/40000000  ort_odul 706.9  ev 0.959  kl 0.00154  kirpma 0.0609  4.9 dk
+[lr 1e-4]   adim 7000000/40000000  ort_odul 637.2  ev 0.939  kl 0.000737  kirpma 0.0207  4.9 dk
+[lr 3e-4]   adim 7100000/40000000  ort_odul 687.5  ev 0.98  kl 0.00141  kirpma 0.0646  5.0 dk
+[lr 1e-4]   adim 7100000/40000000  ort_odul 629.1  ev 0.954  kl 0.00093  kirpma 0.0289  5.0 dk
+[lr 3e-4]   adim 7200000/40000000  ort_odul 672.4  ev 0.963  kl 0.00111  kirpma 0.0408  5.1 dk
+[lr 1e-4]   adim 7200000/40000000  ort_odul 623.6  ev 0.965  kl 0.000946  kirpma 0.0288  5.1 dk
+[lr 3e-4]   adim 7300000/40000000  ort_odul 673.2  ev 0.962  kl 0.00189  kirpma 0.061  5.1 dk
+[lr 1e-4]   adim 7300000/40000000  ort_odul 628.3  ev 0.959  kl 0.00093  kirpma 0.0271  5.1 dk
+[lr 3e-4]   adim 7400000/40000000  ort_odul 647.1  ev 0.977  kl 0.00152  kirpma 0.0537  5.2 dk
+[lr 1e-4]   adim 7400000/40000000  ort_odul 647.7  ev 0.981  kl 0.000907  kirpma 0.0312  5.2 dk
+[lr 3e-4]   adim 7500000/40000000  ort_odul 624.1  ev 0.968  kl 0.000924  kirpma 0.042  5.3 dk
+[lr 1e-4]   adim 7500000/40000000  ort_odul 657.5  ev 0.968  kl 0.000811  kirpma 0.0251  5.3 dk
+[lr 3e-4]   dogrulama adim 7500000: R 710.8 (en iyi 770.7, adim 2500000)
+[lr 1e-4]   dogrulama adim 7500000: R 710.9 (en iyi 711.5, adim 0)
+[lr 3e-4]   adim 7600000/40000000  ort_odul 636.1  ev 0.978  kl 0.00125  kirpma 0.0517  5.4 dk
+[lr 1e-4]   adim 7600000/40000000  ort_odul 652.4  ev 0.97  kl 0.00102  kirpma 0.0273  5.4 dk
+[lr 3e-4]   adim 7700000/40000000  ort_odul 623.7  ev 0.958  kl 0.00126  kirpma 0.0544  5.4 dk
+[lr 1e-4]   adim 7700000/40000000  ort_odul 650.9  ev 0.953  kl 0.000992  kirpma 0.0365  5.5 dk
+[lr 3e-4]   adim 7800000/40000000  ort_odul 641.2  ev 0.893  kl 0.00134  kirpma 0.0564  5.5 dk
+[lr 1e-4]   adim 7800000/40000000  ort_odul 649.7  ev 0.958  kl 0.000841  kirpma 0.0201  5.5 dk
+[lr 3e-4]   adim 7900000/40000000  ort_odul 651.4  ev 0.978  kl 0.00177  kirpma 0.0641  5.6 dk
+[lr 1e-4]   adim 7900000/40000000  ort_odul 662.5  ev 0.955  kl 0.000991  kirpma 0.0285  5.6 dk
+[lr 3e-4]   adim 8000000/40000000  ort_odul 660.7  ev 0.972  kl 0.00123  kirpma 0.0577  5.6 dk
+[lr 1e-4]   adim 8000000/40000000  ort_odul 642.3  ev 0.961  kl 0.000764  kirpma 0.0209  5.7 dk
+[lr 3e-4]   adim 8100000/40000000  ort_odul 643.8  ev 0.963  kl 0.00132  kirpma 0.0526  5.7 dk
+[lr 1e-4]   adim 8100000/40000000  ort_odul 666.0  ev 0.969  kl 0.00094  kirpma 0.0394  5.7 dk
+[lr 3e-4]   adim 8200000/40000000  ort_odul 644.0  ev 0.942  kl 0.00119  kirpma 0.0478  5.8 dk
+[lr 1e-4]   adim 8200000/40000000  ort_odul 638.7  ev 0.965  kl 0.000959  kirpma 0.0287  5.8 dk
+[lr 3e-4]   adim 8300000/40000000  ort_odul 612.9  ev 0.962  kl 0.0017  kirpma 0.0581  5.9 dk
+[lr 1e-4]   adim 8300000/40000000  ort_odul 661.9  ev 0.969  kl 0.000829  kirpma 0.0268  5.9 dk
+[lr 3e-4]   adim 8400000/40000000  ort_odul 632.0  ev 0.953  kl 0.00121  kirpma 0.0541  5.9 dk
+[lr 1e-4]   adim 8400000/40000000  ort_odul 632.2  ev 0.976  kl 0.000996  kirpma 0.0327  5.9 dk
+[lr 3e-4]   adim 8500000/40000000  ort_odul 637.9  ev 0.958  kl 0.00155  kirpma 0.0563  6.0 dk
+[lr 1e-4]   adim 8500000/40000000  ort_odul 629.3  ev 0.938  kl 0.000764  kirpma 0.0205  6.0 dk
+[lr 3e-4]   adim 8600000/40000000  ort_odul 635.5  ev 0.968  kl 0.00135  kirpma 0.0583  6.1 dk
+[lr 1e-4]   adim 8600000/40000000  ort_odul 612.0  ev 0.961  kl 0.000615  kirpma 0.0188  6.1 dk
+[lr 3e-4]   adim 8700000/40000000  ort_odul 612.4  ev 0.963  kl 0.00154  kirpma 0.0634  6.1 dk
+[lr 1e-4]   adim 8700000/40000000  ort_odul 644.1  ev 0.948  kl 0.00106  kirpma 0.0421  6.1 dk
+[lr 3e-4]   adim 8800000/40000000  ort_odul 589.0  ev 0.949  kl 0.00135  kirpma 0.0581  6.2 dk
+[lr 1e-4]   adim 8800000/40000000  ort_odul 632.5  ev 0.925  kl 0.000646  kirpma 0.0159  6.2 dk
+[lr 3e-4]   adim 8900000/40000000  ort_odul 599.6  ev 0.933  kl 0.00121  kirpma 0.0472  6.3 dk
+[lr 1e-4]   adim 8900000/40000000  ort_odul 677.6  ev 0.97  kl 0.000549  kirpma 0.0161  6.3 dk
+[lr 3e-4]   adim 9000000/40000000  ort_odul 602.6  ev 0.952  kl 0.00166  kirpma 0.0664  6.4 dk
+[lr 1e-4]   adim 9000000/40000000  ort_odul 713.4  ev 0.931  kl 0.000818  kirpma 0.0253  6.4 dk
+[lr 3e-4]   adim 9100000/40000000  ort_odul 612.6  ev 0.936  kl 0.00147  kirpma 0.0625  6.4 dk
+[lr 1e-4]   adim 9100000/40000000  ort_odul 720.8  ev 0.955  kl 0.0007  kirpma 0.0244  6.4 dk
+[lr 3e-4]   adim 9200000/40000000  ort_odul 643.5  ev 0.95  kl 0.00112  kirpma 0.0374  6.5 dk
+[lr 1e-4]   adim 9200000/40000000  ort_odul 710.9  ev 0.963  kl 0.000694  kirpma 0.0225  6.5 dk
+[lr 3e-4]   adim 9300000/40000000  ort_odul 672.4  ev 0.953  kl 0.00147  kirpma 0.0646  6.6 dk
+[lr 1e-4]   adim 9300000/40000000  ort_odul 725.9  ev 0.976  kl 0.000767  kirpma 0.0258  6.6 dk
+[lr 3e-4]   adim 9400000/40000000  ort_odul 663.8  ev 0.955  kl 0.00153  kirpma 0.0605  6.6 dk
+[lr 1e-4]   adim 9400000/40000000  ort_odul 723.7  ev 0.94  kl 0.000708  kirpma 0.0312  6.6 dk
+[lr 3e-4]   adim 9500000/40000000  ort_odul 653.4  ev 0.972  kl 0.00129  kirpma 0.0526  6.7 dk
+[lr 1e-4]   adim 9500000/40000000  ort_odul 708.7  ev 0.944  kl 0.000819  kirpma 0.0285  6.7 dk
+[lr 3e-4]   adim 9600000/40000000  ort_odul 654.5  ev 0.959  kl 0.00153  kirpma 0.0594  6.8 dk
+[lr 1e-4]   adim 9600000/40000000  ort_odul 695.0  ev 0.956  kl 0.00101  kirpma 0.0276  6.8 dk
+[lr 3e-4]   adim 9700000/40000000  ort_odul 658.9  ev 0.961  kl 0.00111  kirpma 0.046  6.8 dk
+[lr 1e-4]   adim 9700000/40000000  ort_odul 689.6  ev 0.966  kl 0.000818  kirpma 0.0286  6.8 dk
+[lr 3e-4]   adim 9800000/40000000  ort_odul 650.2  ev 0.951  kl 0.00148  kirpma 0.0529  6.9 dk
+[lr 1e-4]   adim 9800000/40000000  ort_odul 692.3  ev 0.946  kl 0.000629  kirpma 0.0238  6.9 dk
+[lr 3e-4]   adim 9900000/40000000  ort_odul 619.0  ev 0.966  kl 0.00107  kirpma 0.0473  7.0 dk
+[lr 1e-4]   adim 9900000/40000000  ort_odul 698.9  ev 0.959  kl 0.000752  kirpma 0.0275  7.0 dk
+[lr 3e-4]   adim 10000000/40000000  ort_odul 634.3  ev 0.965  kl 0.00118  kirpma 0.0455  7.0 dk
+[lr 1e-4]   adim 10000000/40000000  ort_odul 687.8  ev 0.966  kl 0.000741  kirpma 0.0202  7.0 dk
+[lr 3e-4]   dogrulama adim 10000000: R 696.7 (en iyi 770.7, adim 2500000)
+[lr 1e-4]   dogrulama adim 10000000: R 767.8 (en iyi 767.8, adim 10000000)
+[lr 3e-4]   adim 10100000/40000000  ort_odul 643.3  ev 0.962  kl 0.00147  kirpma 0.0566  7.1 dk
+[lr 1e-4]   adim 10100000/40000000  ort_odul 705.0  ev 0.958  kl 0.00106  kirpma 0.042  7.1 dk
+[lr 3e-4]   adim 10200000/40000000  ort_odul 651.7  ev 0.948  kl 0.00129  kirpma 0.0552  7.2 dk
+[lr 1e-4]   adim 10200000/40000000  ort_odul 713.5  ev 0.95  kl 0.00096  kirpma 0.036  7.2 dk
+[lr 3e-4]   adim 10300000/40000000  ort_odul 640.9  ev 0.97  kl 0.00119  kirpma 0.0477  7.3 dk
+[lr 1e-4]   adim 10300000/40000000  ort_odul 710.1  ev 0.956  kl 0.000594  kirpma 0.0181  7.3 dk
+[lr 3e-4]   adim 10400000/40000000  ort_odul 669.7  ev 0.974  kl 0.00144  kirpma 0.0624  7.3 dk
+[lr 1e-4]   adim 10400000/40000000  ort_odul 705.7  ev 0.966  kl 0.000945  kirpma 0.0293  7.3 dk
+[lr 3e-4]   adim 10500000/40000000  ort_odul 641.1  ev 0.951  kl 0.00139  kirpma 0.0564  7.4 dk
+[lr 1e-4]   adim 10500000/40000000  ort_odul 694.8  ev 0.969  kl 0.00084  kirpma 0.0248  7.4 dk
+[lr 3e-4]   adim 10600000/40000000  ort_odul 621.7  ev 0.959  kl 0.00181  kirpma 0.0649  7.5 dk
+[lr 1e-4]   adim 10600000/40000000  ort_odul 695.1  ev 0.944  kl 0.000949  kirpma 0.029  7.5 dk
+[lr 3e-4]   adim 10700000/40000000  ort_odul 615.1  ev 0.964  kl 0.00181  kirpma 0.063  7.6 dk
+[lr 1e-4]   adim 10700000/40000000  ort_odul 692.5  ev 0.953  kl 0.000651  kirpma 0.0192  7.6 dk
+[lr 3e-4]   adim 10800000/40000000  ort_odul 602.5  ev 0.977  kl 0.00132  kirpma 0.0531  7.6 dk
+[lr 1e-4]   adim 10800000/40000000  ort_odul 666.1  ev 0.945  kl 0.000921  kirpma 0.0337  7.6 dk
+[lr 3e-4]   adim 10900000/40000000  ort_odul 601.8  ev 0.943  kl 0.00146  kirpma 0.061  7.7 dk
+[lr 1e-4]   adim 10900000/40000000  ort_odul 677.8  ev 0.929  kl 0.000818  kirpma 0.0274  7.7 dk
+[lr 3e-4]   adim 11000000/40000000  ort_odul 600.8  ev 0.937  kl 0.00159  kirpma 0.0576  7.8 dk
+[lr 1e-4]   adim 11000000/40000000  ort_odul 653.6  ev 0.965  kl 0.00101  kirpma 0.0317  7.8 dk
+[lr 3e-4]   adim 11100000/40000000  ort_odul 604.2  ev 0.977  kl 0.00137  kirpma 0.0481  7.8 dk
+[lr 1e-4]   adim 11100000/40000000  ort_odul 680.3  ev 0.968  kl 0.000908  kirpma 0.0263  7.8 dk
+[lr 3e-4]   adim 11200000/40000000  ort_odul 616.1  ev 0.974  kl 0.0013  kirpma 0.0517  7.9 dk
+[lr 1e-4]   adim 11200000/40000000  ort_odul 670.0  ev 0.978  kl 0.000806  kirpma 0.0265  7.9 dk
+[lr 3e-4]   adim 11300000/40000000  ort_odul 609.0  ev 0.955  kl 0.00125  kirpma 0.048  8.0 dk
+[lr 1e-4]   adim 11300000/40000000  ort_odul 673.1  ev 0.927  kl 0.00139  kirpma 0.0362  8.0 dk
+[lr 3e-4]   adim 11400000/40000000  ort_odul 626.2  ev 0.966  kl 0.00143  kirpma 0.0641  8.0 dk
+[lr 1e-4]   adim 11400000/40000000  ort_odul 685.9  ev 0.931  kl 0.000917  kirpma 0.0305  8.0 dk
+[lr 3e-4]   adim 11500000/40000000  ort_odul 633.4  ev 0.96  kl 0.00118  kirpma 0.0478  8.1 dk
+[lr 1e-4]   adim 11500000/40000000  ort_odul 699.9  ev 0.952  kl 0.000846  kirpma 0.0288  8.1 dk
+[lr 3e-4]   adim 11600000/40000000  ort_odul 629.6  ev 0.965  kl 0.00151  kirpma 0.0593  8.2 dk
+[lr 1e-4]   adim 11600000/40000000  ort_odul 687.5  ev 0.954  kl 0.000855  kirpma 0.0284  8.2 dk
+[lr 3e-4]   adim 11700000/40000000  ort_odul 632.7  ev 0.963  kl 0.00124  kirpma 0.0469  8.2 dk
+[lr 1e-4]   adim 11700000/40000000  ort_odul 682.6  ev 0.948  kl 0.000662  kirpma 0.0273  8.3 dk
+[lr 3e-4]   adim 11800000/40000000  ort_odul 627.0  ev 0.966  kl 0.00134  kirpma 0.0509  8.3 dk
+[lr 1e-4]   adim 11800000/40000000  ort_odul 699.0  ev 0.942  kl 0.00106  kirpma 0.0348  8.3 dk
+[lr 3e-4]   adim 11900000/40000000  ort_odul 617.2  ev 0.957  kl 0.00149  kirpma 0.06  8.4 dk
+[lr 1e-4]   adim 11900000/40000000  ort_odul 684.3  ev 0.961  kl 0.000792  kirpma 0.024  8.4 dk
+[lr 3e-4]   adim 12000000/40000000  ort_odul 619.9  ev 0.926  kl 0.0014  kirpma 0.0611  8.4 dk
+[lr 1e-4]   adim 12000000/40000000  ort_odul 685.9  ev 0.966  kl 0.000963  kirpma 0.0319  8.5 dk
+[lr 3e-4]   adim 12100000/40000000  ort_odul 627.4  ev 0.945  kl 0.00121  kirpma 0.0473  8.5 dk
+[lr 1e-4]   adim 12100000/40000000  ort_odul 667.0  ev 0.944  kl 0.000827  kirpma 0.0275  8.5 dk
+[lr 3e-4]   adim 12200000/40000000  ort_odul 624.2  ev 0.95  kl 0.00144  kirpma 0.0516  8.6 dk
+[lr 1e-4]   adim 12200000/40000000  ort_odul 653.6  ev 0.961  kl 0.000841  kirpma 0.0249  8.6 dk
+[lr 3e-4]   adim 12300000/40000000  ort_odul 601.7  ev 0.932  kl 0.00167  kirpma 0.0635  8.7 dk
+[lr 1e-4]   adim 12300000/40000000  ort_odul 662.3  ev 0.948  kl 0.000814  kirpma 0.0358  8.7 dk
+[lr 3e-4]   adim 12400000/40000000  ort_odul 584.0  ev 0.961  kl 0.00138  kirpma 0.0534  8.7 dk
+[lr 1e-4]   adim 12400000/40000000  ort_odul 655.8  ev 0.976  kl 0.000825  kirpma 0.0314  8.7 dk
+[lr 3e-4]   adim 12500000/40000000  ort_odul 591.8  ev 0.968  kl 0.00137  kirpma 0.0638  8.8 dk
+[lr 1e-4]   adim 12500000/40000000  ort_odul 658.5  ev 0.965  kl 0.000808  kirpma 0.0299  8.8 dk
+[lr 3e-4]   dogrulama adim 12500000: R 674.3 (en iyi 770.7, adim 2500000)
+[lr 1e-4]   dogrulama adim 12500000: R 837.3 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 12600000/40000000  ort_odul 564.6  ev 0.954  kl 0.00181  kirpma 0.0761  8.9 dk
+[lr 1e-4]   adim 12600000/40000000  ort_odul 671.6  ev 0.952  kl 0.000612  kirpma 0.0324  8.9 dk
+[lr 3e-4]   adim 12700000/40000000  ort_odul 577.2  ev 0.96  kl 0.00133  kirpma 0.0516  9.0 dk
+[lr 1e-4]   adim 12700000/40000000  ort_odul 697.3  ev 0.958  kl 0.000742  kirpma 0.0305  9.0 dk
+[lr 3e-4]   adim 12800000/40000000  ort_odul 587.1  ev 0.961  kl 0.00134  kirpma 0.0543  9.0 dk
+[lr 1e-4]   adim 12800000/40000000  ort_odul 684.1  ev 0.966  kl 0.000656  kirpma 0.0239  9.0 dk
+[lr 3e-4]   adim 12900000/40000000  ort_odul 597.9  ev 0.963  kl 0.0012  kirpma 0.0534  9.1 dk
+[lr 1e-4]   adim 12900000/40000000  ort_odul 684.1  ev 0.92  kl 0.00104  kirpma 0.0366  9.1 dk
+[lr 3e-4]   adim 13000000/40000000  ort_odul 614.1  ev 0.935  kl 0.00146  kirpma 0.0594  9.2 dk
+[lr 1e-4]   adim 13000000/40000000  ort_odul 662.0  ev 0.934  kl 0.000526  kirpma 0.0257  9.2 dk
+[lr 3e-4]   adim 13100000/40000000  ort_odul 620.8  ev 0.968  kl 0.00131  kirpma 0.0558  9.2 dk
+[lr 1e-4]   adim 13100000/40000000  ort_odul 677.1  ev 0.952  kl 0.000767  kirpma 0.0226  9.3 dk
+[lr 3e-4]   adim 13200000/40000000  ort_odul 641.6  ev 0.956  kl 0.00167  kirpma 0.0704  9.3 dk
+[lr 1e-4]   adim 13200000/40000000  ort_odul 679.3  ev 0.958  kl 0.000638  kirpma 0.0179  9.3 dk
+[lr 3e-4]   adim 13300000/40000000  ort_odul 638.4  ev 0.974  kl 0.00118  kirpma 0.0513  9.4 dk
+[lr 1e-4]   adim 13300000/40000000  ort_odul 689.2  ev 0.961  kl 0.000733  kirpma 0.0225  9.4 dk
+[lr 3e-4]   adim 13400000/40000000  ort_odul 660.3  ev 0.95  kl 0.00149  kirpma 0.0619  9.5 dk
+[lr 1e-4]   adim 13400000/40000000  ort_odul 691.5  ev 0.944  kl 0.000731  kirpma 0.0276  9.5 dk
+[lr 3e-4]   adim 13500000/40000000  ort_odul 637.0  ev 0.967  kl 0.00136  kirpma 0.0579  9.5 dk
+[lr 1e-4]   adim 13500000/40000000  ort_odul 701.9  ev 0.946  kl 0.000832  kirpma 0.0279  9.6 dk
+[lr 3e-4]   adim 13600000/40000000  ort_odul 637.4  ev 0.923  kl 0.00162  kirpma 0.0595  9.6 dk
+[lr 1e-4]   adim 13600000/40000000  ort_odul 690.2  ev 0.964  kl 0.000703  kirpma 0.0239  9.6 dk
+[lr 3e-4]   adim 13700000/40000000  ort_odul 613.9  ev 0.943  kl 0.00149  kirpma 0.0635  9.7 dk
+[lr 1e-4]   adim 13700000/40000000  ort_odul 656.6  ev 0.972  kl 0.000895  kirpma 0.0288  9.7 dk
+[lr 3e-4]   adim 13800000/40000000  ort_odul 619.9  ev 0.968  kl 0.00129  kirpma 0.051  9.7 dk
+[lr 1e-4]   adim 13800000/40000000  ort_odul 659.7  ev 0.961  kl 0.00104  kirpma 0.0399  9.8 dk
+[lr 3e-4]   adim 13900000/40000000  ort_odul 589.7  ev 0.956  kl 0.00156  kirpma 0.0553  9.8 dk
+[lr 1e-4]   adim 13900000/40000000  ort_odul 676.9  ev 0.959  kl 0.00119  kirpma 0.0339  9.9 dk
+[lr 3e-4]   adim 14000000/40000000  ort_odul 605.9  ev 0.97  kl 0.00185  kirpma 0.0659  9.9 dk
+[lr 1e-4]   adim 14000000/40000000  ort_odul 665.0  ev 0.955  kl 0.000938  kirpma 0.0323  9.9 dk
+[lr 3e-4]   adim 14100000/40000000  ort_odul 616.1  ev 0.951  kl 0.00145  kirpma 0.05  10.0 dk
+[lr 1e-4]   adim 14100000/40000000  ort_odul 671.8  ev 0.965  kl 0.000562  kirpma 0.0195  10.0 dk
+[lr 3e-4]   adim 14200000/40000000  ort_odul 626.8  ev 0.959  kl 0.00175  kirpma 0.0641  10.0 dk
+[lr 1e-4]   adim 14200000/40000000  ort_odul 697.7  ev 0.969  kl 0.000584  kirpma 0.0252  10.1 dk
+[lr 3e-4]   adim 14300000/40000000  ort_odul 617.1  ev 0.965  kl 0.00183  kirpma 0.0727  10.1 dk
+[lr 1e-4]   adim 14300000/40000000  ort_odul 697.0  ev 0.945  kl 0.000913  kirpma 0.0309  10.2 dk
+[lr 3e-4]   adim 14400000/40000000  ort_odul 638.6  ev 0.93  kl 0.0011  kirpma 0.0475  10.2 dk
+[lr 1e-4]   adim 14400000/40000000  ort_odul 674.6  ev 0.958  kl 0.0009  kirpma 0.0336  10.2 dk
+[lr 3e-4]   adim 14500000/40000000  ort_odul 617.6  ev 0.949  kl 0.00147  kirpma 0.0543  10.2 dk
+[lr 1e-4]   adim 14500000/40000000  ort_odul 670.0  ev 0.96  kl 0.000958  kirpma 0.0343  10.3 dk
+[lr 3e-4]   adim 14600000/40000000  ort_odul 629.6  ev 0.962  kl 0.00137  kirpma 0.0553  10.3 dk
+[lr 1e-4]   adim 14600000/40000000  ort_odul 666.7  ev 0.966  kl 0.000817  kirpma 0.03  10.4 dk
+[lr 3e-4]   adim 14700000/40000000  ort_odul 634.9  ev 0.973  kl 0.00114  kirpma 0.0505  10.4 dk
+[lr 1e-4]   adim 14700000/40000000  ort_odul 665.0  ev 0.969  kl 0.000853  kirpma 0.0264  10.4 dk
+[lr 3e-4]   adim 14800000/40000000  ort_odul 605.2  ev 0.958  kl 0.00142  kirpma 0.0557  10.4 dk
+[lr 1e-4]   adim 14800000/40000000  ort_odul 643.3  ev 0.959  kl 0.000786  kirpma 0.0246  10.5 dk
+[lr 3e-4]   adim 14900000/40000000  ort_odul 620.6  ev 0.954  kl 0.00156  kirpma 0.052  10.5 dk
+[lr 1e-4]   adim 14900000/40000000  ort_odul 667.2  ev 0.961  kl 0.00116  kirpma 0.0426  10.6 dk
+[lr 3e-4]   adim 15000000/40000000  ort_odul 630.3  ev 0.956  kl 0.00161  kirpma 0.0603  10.6 dk
+[lr 3e-4]   dogrulama adim 15000000: R 776.9 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 15000000/40000000  ort_odul 665.5  ev 0.924  kl 0.000754  kirpma 0.0247  10.6 dk
+[lr 1e-4]   dogrulama adim 15000000: R 747.0 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 15100000/40000000  ort_odul 625.3  ev 0.967  kl 0.00132  kirpma 0.0499  10.7 dk
+[lr 1e-4]   adim 15100000/40000000  ort_odul 660.6  ev 0.949  kl 0.000986  kirpma 0.034  10.7 dk
+[lr 3e-4]   adim 15200000/40000000  ort_odul 628.3  ev 0.942  kl 0.00125  kirpma 0.0489  10.8 dk
+[lr 1e-4]   adim 15200000/40000000  ort_odul 679.2  ev 0.978  kl 0.000764  kirpma 0.0239  10.8 dk
+[lr 3e-4]   adim 15300000/40000000  ort_odul 658.7  ev 0.934  kl 0.00134  kirpma 0.0606  10.8 dk
+[lr 1e-4]   adim 15300000/40000000  ort_odul 692.6  ev 0.905  kl 0.001  kirpma 0.0333  10.9 dk
+[lr 3e-4]   adim 15400000/40000000  ort_odul 650.1  ev 0.934  kl 0.00167  kirpma 0.0621  10.9 dk
+[lr 1e-4]   adim 15400000/40000000  ort_odul 694.2  ev 0.949  kl 0.000848  kirpma 0.0278  10.9 dk
+[lr 3e-4]   adim 15500000/40000000  ort_odul 664.0  ev 0.951  kl 0.00177  kirpma 0.0632  11.0 dk
+[lr 1e-4]   adim 15500000/40000000  ort_odul 686.5  ev 0.972  kl 0.00105  kirpma 0.0391  11.0 dk
+[lr 3e-4]   adim 15600000/40000000  ort_odul 670.7  ev 0.974  kl 0.0015  kirpma 0.061  11.0 dk
+[lr 1e-4]   adim 15600000/40000000  ort_odul 702.0  ev 0.934  kl 0.000676  kirpma 0.0222  11.1 dk
+[lr 3e-4]   adim 15700000/40000000  ort_odul 653.2  ev 0.961  kl 0.00142  kirpma 0.0641  11.1 dk
+[lr 1e-4]   adim 15700000/40000000  ort_odul 695.7  ev 0.971  kl 0.000795  kirpma 0.0258  11.2 dk
+[lr 3e-4]   adim 15800000/40000000  ort_odul 650.3  ev 0.967  kl 0.00219  kirpma 0.0698  11.2 dk
+[lr 1e-4]   adim 15800000/40000000  ort_odul 660.5  ev 0.962  kl 0.000792  kirpma 0.0245  11.2 dk
+[lr 3e-4]   adim 15900000/40000000  ort_odul 633.1  ev 0.964  kl 0.0013  kirpma 0.0566  11.2 dk
+[lr 3e-4]   adim 16000000/40000000  ort_odul 620.3  ev 0.951  kl 0.0014  kirpma 0.0583  11.3 dk
+[lr 1e-4]   adim 15900000/40000000  ort_odul 642.2  ev 0.944  kl 0.00105  kirpma 0.0285  11.3 dk
+[lr 3e-4]   adim 16100000/40000000  ort_odul 609.7  ev 0.966  kl 0.00151  kirpma 0.0588  11.4 dk
+[lr 1e-4]   adim 16000000/40000000  ort_odul 649.8  ev 0.952  kl 0.000953  kirpma 0.0202  11.4 dk
+[lr 3e-4]   adim 16200000/40000000  ort_odul 610.4  ev 0.958  kl 0.00161  kirpma 0.0653  11.4 dk
+[lr 1e-4]   adim 16100000/40000000  ort_odul 659.7  ev 0.961  kl 0.000752  kirpma 0.0207  11.4 dk
+[lr 3e-4]   adim 16300000/40000000  ort_odul 615.1  ev 0.951  kl 0.0014  kirpma 0.0632  11.5 dk
+[lr 1e-4]   adim 16200000/40000000  ort_odul 655.6  ev 0.941  kl 0.000984  kirpma 0.0326  11.5 dk
+[lr 3e-4]   adim 16400000/40000000  ort_odul 632.7  ev 0.954  kl 0.00134  kirpma 0.0549  11.6 dk
+[lr 1e-4]   adim 16300000/40000000  ort_odul 691.9  ev 0.955  kl 0.000794  kirpma 0.0241  11.6 dk
+[lr 3e-4]   adim 16500000/40000000  ort_odul 620.4  ev 0.95  kl 0.00144  kirpma 0.0631  11.7 dk
+[lr 1e-4]   adim 16400000/40000000  ort_odul 687.8  ev 0.942  kl 0.000801  kirpma 0.0257  11.7 dk
+[lr 3e-4]   adim 16600000/40000000  ort_odul 639.0  ev 0.954  kl 0.00143  kirpma 0.0553  11.7 dk
+[lr 1e-4]   adim 16500000/40000000  ort_odul 672.0  ev 0.975  kl 0.000932  kirpma 0.0269  11.7 dk
+[lr 3e-4]   adim 16700000/40000000  ort_odul 633.7  ev 0.97  kl 0.00123  kirpma 0.0479  11.8 dk
+[lr 1e-4]   adim 16600000/40000000  ort_odul 658.6  ev 0.972  kl 0.000804  kirpma 0.0347  11.8 dk
+[lr 3e-4]   adim 16800000/40000000  ort_odul 622.3  ev 0.979  kl 0.00143  kirpma 0.054  11.9 dk
+[lr 1e-4]   adim 16700000/40000000  ort_odul 653.8  ev 0.967  kl 0.000785  kirpma 0.0251  11.9 dk
+[lr 3e-4]   adim 16900000/40000000  ort_odul 646.0  ev 0.956  kl 0.00122  kirpma 0.0549  11.9 dk
+[lr 1e-4]   adim 16800000/40000000  ort_odul 653.3  ev 0.947  kl 0.000912  kirpma 0.0323  11.9 dk
+[lr 3e-4]   adim 17000000/40000000  ort_odul 666.4  ev 0.96  kl 0.00127  kirpma 0.0526  12.0 dk
+[lr 1e-4]   adim 16900000/40000000  ort_odul 677.4  ev 0.943  kl 0.000702  kirpma 0.0224  12.0 dk
+[lr 3e-4]   adim 17100000/40000000  ort_odul 683.1  ev 0.975  kl 0.00131  kirpma 0.0545  12.1 dk
+[lr 1e-4]   adim 17000000/40000000  ort_odul 670.1  ev 0.947  kl 0.000731  kirpma 0.0236  12.1 dk
+[lr 3e-4]   adim 17200000/40000000  ort_odul 669.6  ev 0.971  kl 0.00165  kirpma 0.07  12.1 dk
+[lr 1e-4]   adim 17100000/40000000  ort_odul 681.6  ev 0.97  kl 0.00072  kirpma 0.0216  12.1 dk
+[lr 3e-4]   adim 17300000/40000000  ort_odul 664.1  ev 0.96  kl 0.00179  kirpma 0.0559  12.2 dk
+[lr 1e-4]   adim 17200000/40000000  ort_odul 700.2  ev 0.93  kl 0.000867  kirpma 0.0225  12.2 dk
+[lr 3e-4]   adim 17400000/40000000  ort_odul 634.4  ev 0.964  kl 0.0014  kirpma 0.056  12.3 dk
+[lr 1e-4]   adim 17300000/40000000  ort_odul 720.1  ev 0.953  kl 0.000875  kirpma 0.028  12.3 dk
+[lr 3e-4]   adim 17500000/40000000  ort_odul 620.1  ev 0.979  kl 0.00181  kirpma 0.0671  12.3 dk
+[lr 1e-4]   adim 17400000/40000000  ort_odul 692.3  ev 0.966  kl 0.000759  kirpma 0.0261  12.4 dk
+[lr 3e-4]   dogrulama adim 17500000: R 683.5 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 17500000/40000000  ort_odul 702.8  ev 0.96  kl 0.000844  kirpma 0.0254  12.4 dk
+[lr 3e-4]   adim 17600000/40000000  ort_odul 594.2  ev 0.944  kl 0.00129  kirpma 0.0534  12.4 dk
+[lr 1e-4]   dogrulama adim 17500000: R 647.5 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 17700000/40000000  ort_odul 616.6  ev 0.947  kl 0.0017  kirpma 0.0635  12.5 dk
+[lr 1e-4]   adim 17600000/40000000  ort_odul 694.5  ev 0.968  kl 0.000992  kirpma 0.0314  12.5 dk
+[lr 3e-4]   adim 17800000/40000000  ort_odul 618.9  ev 0.976  kl 0.00107  kirpma 0.0522  12.6 dk
+[lr 1e-4]   adim 17700000/40000000  ort_odul 679.1  ev 0.959  kl 0.000768  kirpma 0.0238  12.6 dk
+[lr 3e-4]   adim 17900000/40000000  ort_odul 647.4  ev 0.965  kl 0.00173  kirpma 0.0719  12.6 dk
+[lr 1e-4]   adim 17800000/40000000  ort_odul 662.6  ev 0.945  kl 0.000901  kirpma 0.0286  12.7 dk
+[lr 3e-4]   adim 18000000/40000000  ort_odul 643.2  ev 0.97  kl 0.00107  kirpma 0.0536  12.7 dk
+[lr 1e-4]   adim 17900000/40000000  ort_odul 665.2  ev 0.948  kl 0.00105  kirpma 0.0377  12.7 dk
+[lr 3e-4]   adim 18100000/40000000  ort_odul 632.3  ev 0.955  kl 0.00173  kirpma 0.0672  12.8 dk
+[lr 1e-4]   adim 18000000/40000000  ort_odul 674.5  ev 0.938  kl 0.00116  kirpma 0.0352  12.8 dk
+[lr 3e-4]   adim 18200000/40000000  ort_odul 653.9  ev 0.977  kl 0.00126  kirpma 0.0482  12.8 dk
+[lr 1e-4]   adim 18100000/40000000  ort_odul 668.8  ev 0.964  kl 0.000871  kirpma 0.0256  12.9 dk
+[lr 3e-4]   adim 18300000/40000000  ort_odul 665.5  ev 0.966  kl 0.00142  kirpma 0.0596  12.9 dk
+[lr 1e-4]   adim 18200000/40000000  ort_odul 669.7  ev 0.958  kl 0.00113  kirpma 0.0368  12.9 dk
+[lr 3e-4]   adim 18400000/40000000  ort_odul 651.2  ev 0.961  kl 0.00178  kirpma 0.067  13.0 dk
+[lr 1e-4]   adim 18300000/40000000  ort_odul 678.4  ev 0.965  kl 0.00105  kirpma 0.036  13.0 dk
+[lr 3e-4]   adim 18500000/40000000  ort_odul 664.1  ev 0.946  kl 0.00111  kirpma 0.0473  13.1 dk
+[lr 1e-4]   adim 18400000/40000000  ort_odul 690.1  ev 0.953  kl 0.00083  kirpma 0.0243  13.1 dk
+[lr 3e-4]   adim 18600000/40000000  ort_odul 689.9  ev 0.949  kl 0.00187  kirpma 0.068  13.1 dk
+[lr 1e-4]   adim 18500000/40000000  ort_odul 678.5  ev 0.963  kl 0.000965  kirpma 0.0255  13.1 dk
+[lr 3e-4]   adim 18700000/40000000  ort_odul 661.4  ev 0.931  kl 0.00119  kirpma 0.0481  13.2 dk
+[lr 1e-4]   adim 18600000/40000000  ort_odul 680.7  ev 0.957  kl 0.000753  kirpma 0.0232  13.2 dk
+[lr 3e-4]   adim 18800000/40000000  ort_odul 649.6  ev 0.964  kl 0.00135  kirpma 0.0542  13.3 dk
+[lr 1e-4]   adim 18700000/40000000  ort_odul 671.5  ev 0.952  kl 0.000875  kirpma 0.0241  13.3 dk
+[lr 3e-4]   adim 18900000/40000000  ort_odul 646.1  ev 0.967  kl 0.00134  kirpma 0.0579  13.3 dk
+[lr 1e-4]   adim 18800000/40000000  ort_odul 678.0  ev 0.957  kl 0.000972  kirpma 0.0272  13.3 dk
+[lr 3e-4]   adim 19000000/40000000  ort_odul 615.1  ev 0.955  kl 0.00138  kirpma 0.0542  13.4 dk
+[lr 1e-4]   adim 18900000/40000000  ort_odul 653.2  ev 0.942  kl 0.000954  kirpma 0.0252  13.4 dk
+[lr 3e-4]   adim 19100000/40000000  ort_odul 588.5  ev 0.951  kl 0.00148  kirpma 0.0674  13.5 dk
+[lr 1e-4]   adim 19000000/40000000  ort_odul 669.5  ev 0.962  kl 0.000751  kirpma 0.0221  13.5 dk
+[lr 3e-4]   adim 19200000/40000000  ort_odul 593.3  ev 0.959  kl 0.00159  kirpma 0.0596  13.5 dk
+[lr 1e-4]   adim 19100000/40000000  ort_odul 667.5  ev 0.956  kl 0.000664  kirpma 0.0174  13.6 dk
+[lr 3e-4]   adim 19300000/40000000  ort_odul 589.1  ev 0.951  kl 0.00156  kirpma 0.0632  13.6 dk
+[lr 1e-4]   adim 19200000/40000000  ort_odul 651.8  ev 0.941  kl 0.000967  kirpma 0.0328  13.6 dk
+[lr 3e-4]   adim 19400000/40000000  ort_odul 586.4  ev 0.961  kl 0.00158  kirpma 0.0644  13.7 dk
+[lr 1e-4]   adim 19300000/40000000  ort_odul 638.5  ev 0.946  kl 0.000834  kirpma 0.0227  13.7 dk
+[lr 3e-4]   adim 19500000/40000000  ort_odul 604.5  ev 0.974  kl 0.00148  kirpma 0.0571  13.7 dk
+[lr 1e-4]   adim 19400000/40000000  ort_odul 607.5  ev 0.965  kl 0.000777  kirpma 0.024  13.8 dk
+[lr 3e-4]   adim 19600000/40000000  ort_odul 611.8  ev 0.958  kl 0.00165  kirpma 0.0662  13.8 dk
+[lr 1e-4]   adim 19500000/40000000  ort_odul 599.3  ev 0.961  kl 0.000812  kirpma 0.0269  13.8 dk
+[lr 3e-4]   adim 19700000/40000000  ort_odul 603.2  ev 0.941  kl 0.0016  kirpma 0.0564  13.9 dk
+[lr 1e-4]   adim 19600000/40000000  ort_odul 589.3  ev 0.962  kl 0.000907  kirpma 0.0294  13.9 dk
+[lr 3e-4]   adim 19800000/40000000  ort_odul 595.0  ev 0.951  kl 0.00148  kirpma 0.0638  13.9 dk
+[lr 1e-4]   adim 19700000/40000000  ort_odul 625.5  ev 0.973  kl 0.000625  kirpma 0.0211  14.0 dk
+[lr 3e-4]   adim 19900000/40000000  ort_odul 594.4  ev 0.951  kl 0.00141  kirpma 0.0526  14.0 dk
+[lr 1e-4]   adim 19800000/40000000  ort_odul 608.3  ev 0.948  kl 0.00085  kirpma 0.0239  14.1 dk
+[lr 3e-4]   adim 20000000/40000000  ort_odul 617.2  ev 0.957  kl 0.00156  kirpma 0.0531  14.1 dk
+[lr 3e-4]   dogrulama adim 20000000: R 646.6 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 19900000/40000000  ort_odul 654.2  ev 0.963  kl 0.000857  kirpma 0.0308  14.1 dk
+[lr 3e-4]   adim 20100000/40000000  ort_odul 611.3  ev 0.956  kl 0.00167  kirpma 0.0652  14.2 dk
+[lr 1e-4]   adim 20000000/40000000  ort_odul 663.2  ev 0.948  kl 0.000878  kirpma 0.0266  14.2 dk
+[lr 1e-4]   dogrulama adim 20000000: R 757.7 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 20200000/40000000  ort_odul 624.4  ev 0.965  kl 0.00137  kirpma 0.0582  14.3 dk
+[lr 1e-4]   adim 20100000/40000000  ort_odul 666.6  ev 0.95  kl 0.000789  kirpma 0.0236  14.3 dk
+[lr 3e-4]   adim 20300000/40000000  ort_odul 650.1  ev 0.96  kl 0.00158  kirpma 0.0639  14.3 dk
+[lr 1e-4]   adim 20200000/40000000  ort_odul 644.5  ev 0.954  kl 0.000882  kirpma 0.0288  14.4 dk
+[lr 3e-4]   adim 20400000/40000000  ort_odul 643.7  ev 0.95  kl 0.00124  kirpma 0.0482  14.4 dk
+[lr 1e-4]   adim 20300000/40000000  ort_odul 671.0  ev 0.976  kl 0.000765  kirpma 0.0261  14.4 dk
+[lr 3e-4]   adim 20500000/40000000  ort_odul 624.6  ev 0.977  kl 0.00155  kirpma 0.0627  14.5 dk
+[lr 1e-4]   adim 20400000/40000000  ort_odul 670.3  ev 0.978  kl 0.000785  kirpma 0.0234  14.5 dk
+[lr 3e-4]   adim 20600000/40000000  ort_odul 604.6  ev 0.956  kl 0.00147  kirpma 0.062  14.5 dk
+[lr 1e-4]   adim 20500000/40000000  ort_odul 681.7  ev 0.962  kl 0.000921  kirpma 0.0291  14.6 dk
+[lr 3e-4]   adim 20700000/40000000  ort_odul 594.9  ev 0.966  kl 0.00148  kirpma 0.0556  14.6 dk
+[lr 1e-4]   adim 20600000/40000000  ort_odul 672.1  ev 0.956  kl 0.00091  kirpma 0.0271  14.6 dk
+[lr 3e-4]   adim 20800000/40000000  ort_odul 558.8  ev 0.941  kl 0.00184  kirpma 0.0686  14.7 dk
+[lr 1e-4]   adim 20700000/40000000  ort_odul 679.7  ev 0.974  kl 0.00128  kirpma 0.0405  14.7 dk
+[lr 3e-4]   adim 20900000/40000000  ort_odul 577.5  ev 0.956  kl 0.00124  kirpma 0.0538  14.7 dk
+[lr 1e-4]   adim 20800000/40000000  ort_odul 640.9  ev 0.952  kl 0.000796  kirpma 0.0293  14.8 dk
+[lr 3e-4]   adim 21000000/40000000  ort_odul 573.4  ev 0.963  kl 0.00152  kirpma 0.0587  14.8 dk
+[lr 1e-4]   adim 20900000/40000000  ort_odul 631.5  ev 0.959  kl 0.000748  kirpma 0.0243  14.9 dk
+[lr 3e-4]   adim 21100000/40000000  ort_odul 570.4  ev 0.967  kl 0.00143  kirpma 0.0592  14.9 dk
+[lr 1e-4]   adim 21000000/40000000  ort_odul 607.1  ev 0.953  kl 0.000829  kirpma 0.0287  14.9 dk
+[lr 3e-4]   adim 21200000/40000000  ort_odul 565.9  ev 0.951  kl 0.00132  kirpma 0.0586  14.9 dk
+[lr 1e-4]   adim 21100000/40000000  ort_odul 606.4  ev 0.94  kl 0.000935  kirpma 0.0319  15.0 dk
+[lr 3e-4]   adim 21300000/40000000  ort_odul 589.4  ev 0.954  kl 0.00157  kirpma 0.0611  15.0 dk
+[lr 1e-4]   adim 21200000/40000000  ort_odul 609.1  ev 0.978  kl 0.000622  kirpma 0.0215  15.1 dk
+[lr 3e-4]   adim 21400000/40000000  ort_odul 590.1  ev 0.928  kl 0.00152  kirpma 0.065  15.1 dk
+[lr 1e-4]   adim 21300000/40000000  ort_odul 641.9  ev 0.969  kl 0.000982  kirpma 0.0391  15.1 dk
+[lr 3e-4]   adim 21500000/40000000  ort_odul 596.8  ev 0.938  kl 0.00151  kirpma 0.0627  15.1 dk
+[lr 1e-4]   adim 21400000/40000000  ort_odul 649.1  ev 0.946  kl 0.000909  kirpma 0.0304  15.2 dk
+[lr 3e-4]   adim 21600000/40000000  ort_odul 598.1  ev 0.948  kl 0.00133  kirpma 0.0601  15.2 dk
+[lr 1e-4]   adim 21500000/40000000  ort_odul 659.4  ev 0.951  kl 0.000658  kirpma 0.0229  15.3 dk
+[lr 3e-4]   adim 21700000/40000000  ort_odul 608.7  ev 0.967  kl 0.00145  kirpma 0.0613  15.3 dk
+[lr 1e-4]   adim 21600000/40000000  ort_odul 651.9  ev 0.964  kl 0.000835  kirpma 0.0233  15.3 dk
+[lr 3e-4]   adim 21800000/40000000  ort_odul 611.3  ev 0.959  kl 0.00108  kirpma 0.0566  15.4 dk
+[lr 1e-4]   adim 21700000/40000000  ort_odul 641.3  ev 0.963  kl 0.000839  kirpma 0.025  15.4 dk
+[lr 3e-4]   adim 21900000/40000000  ort_odul 622.0  ev 0.958  kl 0.00127  kirpma 0.053  15.4 dk
+[lr 1e-4]   adim 21800000/40000000  ort_odul 646.3  ev 0.944  kl 0.000743  kirpma 0.023  15.5 dk
+[lr 3e-4]   adim 22000000/40000000  ort_odul 603.9  ev 0.954  kl 0.0017  kirpma 0.0609  15.5 dk
+[lr 1e-4]   adim 21900000/40000000  ort_odul 647.8  ev 0.958  kl 0.00109  kirpma 0.0325  15.6 dk
+[lr 3e-4]   adim 22100000/40000000  ort_odul 645.4  ev 0.954  kl 0.00145  kirpma 0.0543  15.6 dk
+[lr 1e-4]   adim 22000000/40000000  ort_odul 626.5  ev 0.971  kl 0.00093  kirpma 0.0319  15.6 dk
+[lr 3e-4]   adim 22200000/40000000  ort_odul 655.5  ev 0.965  kl 0.00124  kirpma 0.0506  15.6 dk
+[lr 1e-4]   adim 22100000/40000000  ort_odul 630.7  ev 0.95  kl 0.000874  kirpma 0.0298  15.7 dk
+[lr 3e-4]   adim 22300000/40000000  ort_odul 664.0  ev 0.972  kl 0.00103  kirpma 0.0456  15.7 dk
+[lr 1e-4]   adim 22200000/40000000  ort_odul 651.8  ev 0.965  kl 0.000874  kirpma 0.0297  15.8 dk
+[lr 3e-4]   adim 22400000/40000000  ort_odul 643.4  ev 0.96  kl 0.00154  kirpma 0.0615  15.8 dk
+[lr 1e-4]   adim 22300000/40000000  ort_odul 649.6  ev 0.964  kl 0.000774  kirpma 0.0247  15.8 dk
+[lr 3e-4]   adim 22500000/40000000  ort_odul 636.3  ev 0.946  kl 0.00208  kirpma 0.0678  15.8 dk
+[lr 3e-4]   dogrulama adim 22500000: R 721.3 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 22400000/40000000  ort_odul 667.7  ev 0.948  kl 0.000932  kirpma 0.0311  15.9 dk
+[lr 3e-4]   adim 22600000/40000000  ort_odul 630.2  ev 0.947  kl 0.00187  kirpma 0.0639  15.9 dk
+[lr 1e-4]   adim 22500000/40000000  ort_odul 682.5  ev 0.961  kl 0.000787  kirpma 0.0225  16.0 dk
+[lr 1e-4]   dogrulama adim 22500000: R 640.3 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 22700000/40000000  ort_odul 622.2  ev 0.966  kl 0.00137  kirpma 0.0531  16.0 dk
+[lr 1e-4]   adim 22600000/40000000  ort_odul 679.7  ev 0.952  kl 0.000779  kirpma 0.0267  16.1 dk
+[lr 3e-4]   adim 22800000/40000000  ort_odul 612.5  ev 0.975  kl 0.00141  kirpma 0.0583  16.1 dk
+[lr 1e-4]   adim 22700000/40000000  ort_odul 677.6  ev 0.961  kl 0.00072  kirpma 0.0211  16.1 dk
+[lr 3e-4]   adim 22900000/40000000  ort_odul 641.3  ev 0.948  kl 0.00157  kirpma 0.0596  16.1 dk
+[lr 1e-4]   adim 22800000/40000000  ort_odul 660.6  ev 0.913  kl 0.000789  kirpma 0.0258  16.2 dk
+[lr 3e-4]   adim 23000000/40000000  ort_odul 654.7  ev 0.935  kl 0.00132  kirpma 0.0619  16.2 dk
+[lr 3e-4]   adim 23100000/40000000  ort_odul 633.3  ev 0.943  kl 0.00132  kirpma 0.0478  16.3 dk
+[lr 1e-4]   adim 22900000/40000000  ort_odul 655.6  ev 0.955  kl 0.000943  kirpma 0.0337  16.3 dk
+[lr 3e-4]   adim 23200000/40000000  ort_odul 649.7  ev 0.965  kl 0.00127  kirpma 0.0528  16.3 dk
+[lr 1e-4]   adim 23000000/40000000  ort_odul 646.1  ev 0.966  kl 0.000867  kirpma 0.0204  16.3 dk
+[lr 3e-4]   adim 23300000/40000000  ort_odul 646.8  ev 0.969  kl 0.00116  kirpma 0.0542  16.4 dk
+[lr 1e-4]   adim 23100000/40000000  ort_odul 675.3  ev 0.952  kl 0.000718  kirpma 0.0239  16.4 dk
+[lr 3e-4]   adim 23400000/40000000  ort_odul 645.7  ev 0.959  kl 0.00148  kirpma 0.0563  16.5 dk
+[lr 1e-4]   adim 23200000/40000000  ort_odul 669.0  ev 0.953  kl 0.00104  kirpma 0.0315  16.5 dk
+[lr 3e-4]   adim 23500000/40000000  ort_odul 646.6  ev 0.951  kl 0.00125  kirpma 0.0483  16.6 dk
+[lr 1e-4]   adim 23300000/40000000  ort_odul 663.6  ev 0.967  kl 0.000817  kirpma 0.026  16.6 dk
+[lr 3e-4]   adim 23600000/40000000  ort_odul 661.6  ev 0.964  kl 0.00177  kirpma 0.0814  16.6 dk
+[lr 1e-4]   adim 23400000/40000000  ort_odul 673.8  ev 0.963  kl 0.000806  kirpma 0.0283  16.6 dk
+[lr 3e-4]   adim 23700000/40000000  ort_odul 651.7  ev 0.961  kl 0.00138  kirpma 0.0538  16.7 dk
+[lr 1e-4]   adim 23500000/40000000  ort_odul 633.2  ev 0.956  kl 0.000832  kirpma 0.0297  16.7 dk
+[lr 3e-4]   adim 23800000/40000000  ort_odul 663.7  ev 0.973  kl 0.00116  kirpma 0.046  16.8 dk
+[lr 1e-4]   adim 23600000/40000000  ort_odul 648.6  ev 0.971  kl 0.000869  kirpma 0.028  16.8 dk
+[lr 3e-4]   adim 23900000/40000000  ort_odul 667.0  ev 0.97  kl 0.00133  kirpma 0.0562  16.8 dk
+[lr 1e-4]   adim 23700000/40000000  ort_odul 648.3  ev 0.973  kl 0.000674  kirpma 0.0226  16.8 dk
+[lr 3e-4]   adim 24000000/40000000  ort_odul 629.0  ev 0.932  kl 0.00129  kirpma 0.0514  16.9 dk
+[lr 1e-4]   adim 23800000/40000000  ort_odul 654.8  ev 0.971  kl 0.00113  kirpma 0.0375  16.9 dk
+[lr 3e-4]   adim 24100000/40000000  ort_odul 608.2  ev 0.905  kl 0.00172  kirpma 0.0608  17.0 dk
+[lr 1e-4]   adim 23900000/40000000  ort_odul 656.5  ev 0.958  kl 0.00107  kirpma 0.0305  17.0 dk
+[lr 3e-4]   adim 24200000/40000000  ort_odul 583.2  ev 0.959  kl 0.00197  kirpma 0.067  17.0 dk
+[lr 1e-4]   adim 24000000/40000000  ort_odul 673.8  ev 0.958  kl 0.0009  kirpma 0.0311  17.0 dk
+[lr 3e-4]   adim 24300000/40000000  ort_odul 562.3  ev 0.953  kl 0.00142  kirpma 0.0663  17.1 dk
+[lr 1e-4]   adim 24100000/40000000  ort_odul 651.5  ev 0.947  kl 0.000778  kirpma 0.023  17.1 dk
+[lr 3e-4]   adim 24400000/40000000  ort_odul 551.2  ev 0.946  kl 0.00122  kirpma 0.0465  17.2 dk
+[lr 1e-4]   adim 24200000/40000000  ort_odul 650.6  ev 0.97  kl 0.000669  kirpma 0.0253  17.2 dk
+[lr 3e-4]   adim 24500000/40000000  ort_odul 550.4  ev 0.959  kl 0.00133  kirpma 0.0597  17.2 dk
+[lr 1e-4]   adim 24300000/40000000  ort_odul 649.8  ev 0.943  kl 0.000905  kirpma 0.0253  17.3 dk
+[lr 3e-4]   adim 24600000/40000000  ort_odul 568.2  ev 0.949  kl 0.00125  kirpma 0.0506  17.3 dk
+[lr 1e-4]   adim 24400000/40000000  ort_odul 628.1  ev 0.983  kl 0.00128  kirpma 0.048  17.3 dk
+[lr 3e-4]   adim 24700000/40000000  ort_odul 563.1  ev 0.964  kl 0.00128  kirpma 0.0482  17.4 dk
+[lr 1e-4]   adim 24500000/40000000  ort_odul 640.6  ev 0.975  kl 0.00104  kirpma 0.0405  17.4 dk
+[lr 3e-4]   adim 24800000/40000000  ort_odul 557.0  ev 0.934  kl 0.00133  kirpma 0.0518  17.5 dk
+[lr 1e-4]   adim 24600000/40000000  ort_odul 642.1  ev 0.967  kl 0.00154  kirpma 0.0297  17.5 dk
+[lr 3e-4]   adim 24900000/40000000  ort_odul 556.8  ev 0.964  kl 0.00151  kirpma 0.0571  17.5 dk
+[lr 1e-4]   adim 24700000/40000000  ort_odul 656.7  ev 0.963  kl 0.00111  kirpma 0.0385  17.5 dk
+[lr 3e-4]   adim 25000000/40000000  ort_odul 562.4  ev 0.954  kl 0.00116  kirpma 0.0514  17.6 dk
+[lr 1e-4]   adim 24800000/40000000  ort_odul 649.2  ev 0.944  kl 0.00106  kirpma 0.0426  17.6 dk
+[lr 3e-4]   dogrulama adim 25000000: R 638.3 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 24900000/40000000  ort_odul 665.7  ev 0.964  kl 0.000733  kirpma 0.0226  17.7 dk
+[lr 3e-4]   adim 25100000/40000000  ort_odul 567.2  ev 0.963  kl 0.00155  kirpma 0.0623  17.7 dk
+[lr 1e-4]   adim 25000000/40000000  ort_odul 658.9  ev 0.962  kl 0.00103  kirpma 0.0263  17.7 dk
+[lr 3e-4]   adim 25200000/40000000  ort_odul 605.8  ev 0.946  kl 0.00167  kirpma 0.0685  17.8 dk
+[lr 1e-4]   dogrulama adim 25000000: R 783.3 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 25300000/40000000  ort_odul 605.4  ev 0.948  kl 0.00148  kirpma 0.0632  17.8 dk
+[lr 1e-4]   adim 25100000/40000000  ort_odul 657.7  ev 0.959  kl 0.00102  kirpma 0.032  17.8 dk
+[lr 3e-4]   adim 25400000/40000000  ort_odul 614.3  ev 0.942  kl 0.00152  kirpma 0.0591  17.9 dk
+[lr 1e-4]   adim 25200000/40000000  ort_odul 653.6  ev 0.954  kl 0.000828  kirpma 0.0202  17.9 dk
+[lr 3e-4]   adim 25500000/40000000  ort_odul 639.5  ev 0.962  kl 0.00161  kirpma 0.0697  18.0 dk
+[lr 1e-4]   adim 25300000/40000000  ort_odul 661.6  ev 0.961  kl 0.00125  kirpma 0.0364  18.0 dk
+[lr 3e-4]   adim 25600000/40000000  ort_odul 645.3  ev 0.952  kl 0.00136  kirpma 0.0577  18.0 dk
+[lr 1e-4]   adim 25400000/40000000  ort_odul 663.5  ev 0.966  kl 0.00124  kirpma 0.0339  18.1 dk
+[lr 3e-4]   adim 25700000/40000000  ort_odul 642.5  ev 0.966  kl 0.00135  kirpma 0.0571  18.1 dk
+[lr 1e-4]   adim 25500000/40000000  ort_odul 664.7  ev 0.971  kl 0.000675  kirpma 0.0264  18.1 dk
+[lr 3e-4]   adim 25800000/40000000  ort_odul 629.2  ev 0.963  kl 0.00161  kirpma 0.0589  18.2 dk
+[lr 1e-4]   adim 25600000/40000000  ort_odul 672.1  ev 0.97  kl 0.00112  kirpma 0.0375  18.2 dk
+[lr 3e-4]   adim 25900000/40000000  ort_odul 633.1  ev 0.953  kl 0.00125  kirpma 0.0502  18.2 dk
+[lr 1e-4]   adim 25700000/40000000  ort_odul 645.0  ev 0.962  kl 0.000915  kirpma 0.0309  18.3 dk
+[lr 3e-4]   adim 26000000/40000000  ort_odul 631.3  ev 0.91  kl 0.00128  kirpma 0.055  18.3 dk
+[lr 1e-4]   adim 25800000/40000000  ort_odul 625.4  ev 0.962  kl 0.000863  kirpma 0.0278  18.3 dk
+[lr 3e-4]   adim 26100000/40000000  ort_odul 624.2  ev 0.974  kl 0.00155  kirpma 0.059  18.4 dk
+[lr 1e-4]   adim 25900000/40000000  ort_odul 639.1  ev 0.955  kl 0.000978  kirpma 0.0181  18.4 dk
+[lr 3e-4]   adim 26200000/40000000  ort_odul 593.0  ev 0.973  kl 0.00137  kirpma 0.0536  18.5 dk
+[lr 1e-4]   adim 26000000/40000000  ort_odul 647.1  ev 0.949  kl 0.000892  kirpma 0.0292  18.5 dk
+[lr 3e-4]   adim 26300000/40000000  ort_odul 605.8  ev 0.949  kl 0.00156  kirpma 0.0647  18.5 dk
+[lr 1e-4]   adim 26100000/40000000  ort_odul 638.7  ev 0.986  kl 0.000771  kirpma 0.0234  18.5 dk
+[lr 3e-4]   adim 26400000/40000000  ort_odul 595.6  ev 0.96  kl 0.00127  kirpma 0.0518  18.6 dk
+[lr 1e-4]   adim 26200000/40000000  ort_odul 664.5  ev 0.954  kl 0.000774  kirpma 0.0334  18.6 dk
+[lr 3e-4]   adim 26500000/40000000  ort_odul 590.7  ev 0.969  kl 0.00129  kirpma 0.0539  18.7 dk
+[lr 1e-4]   adim 26300000/40000000  ort_odul 679.5  ev 0.935  kl 0.00092  kirpma 0.0285  18.7 dk
+[lr 3e-4]   adim 26600000/40000000  ort_odul 587.8  ev 0.945  kl 0.0014  kirpma 0.0517  18.7 dk
+[lr 1e-4]   adim 26400000/40000000  ort_odul 677.2  ev 0.948  kl 0.000572  kirpma 0.0213  18.8 dk
+[lr 3e-4]   adim 26700000/40000000  ort_odul 618.6  ev 0.956  kl 0.00135  kirpma 0.0656  18.8 dk
+[lr 1e-4]   adim 26500000/40000000  ort_odul 690.6  ev 0.969  kl 0.000761  kirpma 0.0239  18.8 dk
+[lr 3e-4]   adim 26800000/40000000  ort_odul 632.4  ev 0.952  kl 0.00118  kirpma 0.0555  18.9 dk
+[lr 1e-4]   adim 26600000/40000000  ort_odul 702.3  ev 0.961  kl 0.000857  kirpma 0.0265  18.9 dk
+[lr 3e-4]   adim 26900000/40000000  ort_odul 649.6  ev 0.944  kl 0.00142  kirpma 0.0568  18.9 dk
+[lr 1e-4]   adim 26700000/40000000  ort_odul 690.2  ev 0.972  kl 0.00081  kirpma 0.0341  19.0 dk
+[lr 3e-4]   adim 27000000/40000000  ort_odul 637.9  ev 0.969  kl 0.00117  kirpma 0.0494  19.0 dk
+[lr 1e-4]   adim 26800000/40000000  ort_odul 675.2  ev 0.967  kl 0.00073  kirpma 0.0276  19.0 dk
+[lr 3e-4]   adim 27100000/40000000  ort_odul 673.9  ev 0.96  kl 0.00149  kirpma 0.062  19.1 dk
+[lr 1e-4]   adim 26900000/40000000  ort_odul 673.7  ev 0.935  kl 0.000916  kirpma 0.0235  19.1 dk
+[lr 3e-4]   adim 27200000/40000000  ort_odul 649.7  ev 0.941  kl 0.00148  kirpma 0.0554  19.1 dk
+[lr 1e-4]   adim 27000000/40000000  ort_odul 651.2  ev 0.966  kl 0.000939  kirpma 0.0298  19.2 dk
+[lr 3e-4]   adim 27300000/40000000  ort_odul 660.2  ev 0.961  kl 0.00149  kirpma 0.0604  19.2 dk
+[lr 1e-4]   adim 27100000/40000000  ort_odul 645.3  ev 0.963  kl 0.00143  kirpma 0.0507  19.2 dk
+[lr 3e-4]   adim 27400000/40000000  ort_odul 654.7  ev 0.951  kl 0.00127  kirpma 0.0565  19.3 dk
+[lr 1e-4]   adim 27200000/40000000  ort_odul 651.2  ev 0.964  kl 0.000892  kirpma 0.0281  19.3 dk
+[lr 3e-4]   adim 27500000/40000000  ort_odul 661.8  ev 0.949  kl 0.00151  kirpma 0.0612  19.4 dk
+[lr 3e-4]   dogrulama adim 27500000: R 615.9 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 27300000/40000000  ort_odul 656.7  ev 0.953  kl 0.000747  kirpma 0.027  19.4 dk
+[lr 3e-4]   adim 27600000/40000000  ort_odul 637.9  ev 0.967  kl 0.00131  kirpma 0.0578  19.5 dk
+[lr 1e-4]   adim 27400000/40000000  ort_odul 651.1  ev 0.918  kl 0.000789  kirpma 0.0235  19.4 dk
+[lr 3e-4]   adim 27700000/40000000  ort_odul 646.9  ev 0.972  kl 0.00198  kirpma 0.0753  19.5 dk
+[lr 1e-4]   adim 27500000/40000000  ort_odul 642.1  ev 0.961  kl 0.000843  kirpma 0.0258  19.5 dk
+[lr 1e-4]   dogrulama adim 27500000: R 651.9 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 27800000/40000000  ort_odul 629.8  ev 0.964  kl 0.00164  kirpma 0.0614  19.6 dk
+[lr 1e-4]   adim 27600000/40000000  ort_odul 654.8  ev 0.944  kl 0.000735  kirpma 0.0248  19.6 dk
+[lr 3e-4]   adim 27900000/40000000  ort_odul 609.1  ev 0.941  kl 0.00119  kirpma 0.0538  19.7 dk
+[lr 1e-4]   adim 27700000/40000000  ort_odul 655.6  ev 0.959  kl 0.000952  kirpma 0.0244  19.7 dk
+[lr 3e-4]   adim 28000000/40000000  ort_odul 607.8  ev 0.948  kl 0.00137  kirpma 0.0522  19.7 dk
+[lr 1e-4]   adim 27800000/40000000  ort_odul 655.8  ev 0.955  kl 0.000844  kirpma 0.0257  19.8 dk
+[lr 3e-4]   adim 28100000/40000000  ort_odul 596.7  ev 0.964  kl 0.00143  kirpma 0.0538  19.8 dk
+[lr 1e-4]   adim 27900000/40000000  ort_odul 658.3  ev 0.953  kl 0.000859  kirpma 0.0269  19.8 dk
+[lr 3e-4]   adim 28200000/40000000  ort_odul 611.4  ev 0.94  kl 0.00151  kirpma 0.0538  19.9 dk
+[lr 1e-4]   adim 28000000/40000000  ort_odul 670.7  ev 0.965  kl 0.000913  kirpma 0.0243  19.9 dk
+[lr 3e-4]   adim 28300000/40000000  ort_odul 605.4  ev 0.942  kl 0.00152  kirpma 0.0569  19.9 dk
+[lr 1e-4]   adim 28100000/40000000  ort_odul 659.2  ev 0.953  kl 0.000822  kirpma 0.025  20.0 dk
+[lr 3e-4]   adim 28400000/40000000  ort_odul 608.0  ev 0.959  kl 0.00135  kirpma 0.0527  20.0 dk
+[lr 1e-4]   adim 28200000/40000000  ort_odul 636.3  ev 0.959  kl 0.000891  kirpma 0.0312  20.0 dk
+[lr 3e-4]   adim 28500000/40000000  ort_odul 615.7  ev 0.956  kl 0.00151  kirpma 0.0678  20.1 dk
+[lr 1e-4]   adim 28300000/40000000  ort_odul 646.5  ev 0.961  kl 0.00104  kirpma 0.0293  20.1 dk
+[lr 3e-4]   adim 28600000/40000000  ort_odul 612.6  ev 0.939  kl 0.00165  kirpma 0.0646  20.1 dk
+[lr 1e-4]   adim 28400000/40000000  ort_odul 647.0  ev 0.931  kl 0.000954  kirpma 0.0251  20.2 dk
+[lr 3e-4]   adim 28700000/40000000  ort_odul 596.5  ev 0.956  kl 0.0015  kirpma 0.0574  20.2 dk
+[lr 1e-4]   adim 28500000/40000000  ort_odul 628.7  ev 0.96  kl 0.000847  kirpma 0.0259  20.2 dk
+[lr 3e-4]   adim 28800000/40000000  ort_odul 581.8  ev 0.912  kl 0.00132  kirpma 0.0539  20.3 dk
+[lr 1e-4]   adim 28600000/40000000  ort_odul 646.2  ev 0.96  kl 0.00067  kirpma 0.0159  20.3 dk
+[lr 3e-4]   adim 28900000/40000000  ort_odul 596.1  ev 0.957  kl 0.00189  kirpma 0.0766  20.4 dk
+[lr 1e-4]   adim 28700000/40000000  ort_odul 648.7  ev 0.948  kl 0.000893  kirpma 0.0344  20.4 dk
+[lr 3e-4]   adim 29000000/40000000  ort_odul 597.6  ev 0.983  kl 0.00129  kirpma 0.0539  20.4 dk
+[lr 1e-4]   adim 28800000/40000000  ort_odul 638.2  ev 0.968  kl 0.000823  kirpma 0.0223  20.4 dk
+[lr 3e-4]   adim 29100000/40000000  ort_odul 632.9  ev 0.956  kl 0.00118  kirpma 0.0501  20.5 dk
+[lr 1e-4]   adim 28900000/40000000  ort_odul 664.5  ev 0.936  kl 0.000723  kirpma 0.0298  20.5 dk
+[lr 3e-4]   adim 29200000/40000000  ort_odul 660.8  ev 0.957  kl 0.00121  kirpma 0.0507  20.6 dk
+[lr 1e-4]   adim 29000000/40000000  ort_odul 678.2  ev 0.958  kl 0.0011  kirpma 0.0383  20.6 dk
+[lr 3e-4]   adim 29300000/40000000  ort_odul 686.2  ev 0.943  kl 0.00099  kirpma 0.0434  20.6 dk
+[lr 1e-4]   adim 29100000/40000000  ort_odul 691.4  ev 0.936  kl 0.000697  kirpma 0.0197  20.7 dk
+[lr 3e-4]   adim 29400000/40000000  ort_odul 666.5  ev 0.946  kl 0.0015  kirpma 0.0613  20.7 dk
+[lr 1e-4]   adim 29200000/40000000  ort_odul 673.2  ev 0.96  kl 0.000765  kirpma 0.0294  20.7 dk
+[lr 3e-4]   adim 29500000/40000000  ort_odul 651.0  ev 0.942  kl 0.00116  kirpma 0.0538  20.8 dk
+[lr 1e-4]   adim 29300000/40000000  ort_odul 655.0  ev 0.975  kl 0.000942  kirpma 0.0313  20.8 dk
+[lr 3e-4]   adim 29600000/40000000  ort_odul 632.9  ev 0.963  kl 0.00123  kirpma 0.0498  20.8 dk
+[lr 1e-4]   adim 29400000/40000000  ort_odul 637.5  ev 0.951  kl 0.000763  kirpma 0.02  20.9 dk
+[lr 3e-4]   adim 29700000/40000000  ort_odul 611.3  ev 0.953  kl 0.00139  kirpma 0.0602  20.9 dk
+[lr 1e-4]   adim 29500000/40000000  ort_odul 637.7  ev 0.928  kl 0.000904  kirpma 0.0266  20.9 dk
+[lr 3e-4]   adim 29800000/40000000  ort_odul 617.5  ev 0.94  kl 0.00167  kirpma 0.0631  21.0 dk
+[lr 1e-4]   adim 29600000/40000000  ort_odul 639.1  ev 0.969  kl 0.000893  kirpma 0.0286  21.0 dk
+[lr 3e-4]   adim 29900000/40000000  ort_odul 624.1  ev 0.96  kl 0.00115  kirpma 0.047  21.0 dk
+[lr 1e-4]   adim 29700000/40000000  ort_odul 670.9  ev 0.949  kl 0.000926  kirpma 0.0373  21.1 dk
+[lr 3e-4]   adim 30000000/40000000  ort_odul 640.0  ev 0.97  kl 0.00129  kirpma 0.0513  21.1 dk
+[lr 3e-4]   dogrulama adim 30000000: R 737.0 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 29800000/40000000  ort_odul 668.5  ev 0.959  kl 0.000963  kirpma 0.0293  21.1 dk
+[lr 3e-4]   adim 30100000/40000000  ort_odul 631.6  ev 0.94  kl 0.00177  kirpma 0.0606  21.2 dk
+[lr 1e-4]   adim 29900000/40000000  ort_odul 682.4  ev 0.956  kl 0.00122  kirpma 0.0483  21.2 dk
+[lr 3e-4]   adim 30200000/40000000  ort_odul 652.0  ev 0.962  kl 0.0015  kirpma 0.0593  21.3 dk
+[lr 1e-4]   adim 30000000/40000000  ort_odul 665.0  ev 0.959  kl 0.000798  kirpma 0.0241  21.3 dk
+[lr 1e-4]   dogrulama adim 30000000: R 767.0 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 30300000/40000000  ort_odul 651.0  ev 0.929  kl 0.00134  kirpma 0.0533  21.3 dk
+[lr 1e-4]   adim 30100000/40000000  ort_odul 643.4  ev 0.959  kl 0.00107  kirpma 0.0352  21.4 dk
+[lr 3e-4]   adim 30400000/40000000  ort_odul 647.4  ev 0.945  kl 0.00166  kirpma 0.0661  21.4 dk
+[lr 1e-4]   adim 30200000/40000000  ort_odul 635.4  ev 0.96  kl 0.000982  kirpma 0.035  21.5 dk
+[lr 3e-4]   adim 30500000/40000000  ort_odul 641.2  ev 0.949  kl 0.0016  kirpma 0.058  21.5 dk
+[lr 1e-4]   adim 30300000/40000000  ort_odul 662.6  ev 0.958  kl 0.000786  kirpma 0.0236  21.5 dk
+[lr 3e-4]   adim 30600000/40000000  ort_odul 644.3  ev 0.944  kl 0.00141  kirpma 0.053  21.6 dk
+[lr 1e-4]   adim 30400000/40000000  ort_odul 661.7  ev 0.931  kl 0.00104  kirpma 0.0368  21.6 dk
+[lr 3e-4]   adim 30700000/40000000  ort_odul 616.9  ev 0.966  kl 0.00134  kirpma 0.0566  21.6 dk
+[lr 1e-4]   adim 30500000/40000000  ort_odul 672.3  ev 0.971  kl 0.000826  kirpma 0.0253  21.7 dk
+[lr 3e-4]   adim 30800000/40000000  ort_odul 617.7  ev 0.944  kl 0.00135  kirpma 0.0547  21.7 dk
+[lr 1e-4]   adim 30600000/40000000  ort_odul 686.0  ev 0.956  kl 0.00104  kirpma 0.0368  21.7 dk
+[lr 3e-4]   adim 30900000/40000000  ort_odul 651.6  ev 0.968  kl 0.00171  kirpma 0.0702  21.8 dk
+[lr 1e-4]   adim 30700000/40000000  ort_odul 702.6  ev 0.975  kl 0.000757  kirpma 0.0202  21.8 dk
+[lr 3e-4]   adim 31000000/40000000  ort_odul 653.8  ev 0.956  kl 0.00124  kirpma 0.0491  21.8 dk
+[lr 1e-4]   adim 30800000/40000000  ort_odul 676.2  ev 0.961  kl 0.000662  kirpma 0.02  21.9 dk
+[lr 3e-4]   adim 31100000/40000000  ort_odul 653.1  ev 0.942  kl 0.00157  kirpma 0.0536  21.9 dk
+[lr 1e-4]   adim 30900000/40000000  ort_odul 668.2  ev 0.952  kl 0.000916  kirpma 0.0253  21.9 dk
+[lr 3e-4]   adim 31200000/40000000  ort_odul 648.0  ev 0.981  kl 0.00142  kirpma 0.0519  22.0 dk
+[lr 1e-4]   adim 31000000/40000000  ort_odul 660.4  ev 0.973  kl 0.000885  kirpma 0.0263  22.0 dk
+[lr 3e-4]   adim 31300000/40000000  ort_odul 633.1  ev 0.972  kl 0.00155  kirpma 0.0554  22.0 dk
+[lr 1e-4]   adim 31100000/40000000  ort_odul 668.2  ev 0.947  kl 0.000754  kirpma 0.0205  22.1 dk
+[lr 3e-4]   adim 31400000/40000000  ort_odul 577.1  ev 0.961  kl 0.00166  kirpma 0.0633  22.1 dk
+[lr 1e-4]   adim 31200000/40000000  ort_odul 641.6  ev 0.963  kl 0.000767  kirpma 0.0205  22.1 dk
+[lr 3e-4]   adim 31500000/40000000  ort_odul 581.8  ev 0.94  kl 0.0018  kirpma 0.0611  22.2 dk
+[lr 1e-4]   adim 31300000/40000000  ort_odul 637.1  ev 0.948  kl 0.000761  kirpma 0.0241  22.2 dk
+[lr 3e-4]   adim 31600000/40000000  ort_odul 590.1  ev 0.938  kl 0.00153  kirpma 0.0574  22.2 dk
+[lr 1e-4]   adim 31400000/40000000  ort_odul 652.1  ev 0.96  kl 0.000899  kirpma 0.0252  22.3 dk
+[lr 3e-4]   adim 31700000/40000000  ort_odul 587.2  ev 0.943  kl 0.00129  kirpma 0.0465  22.3 dk
+[lr 1e-4]   adim 31500000/40000000  ort_odul 660.0  ev 0.965  kl 0.000855  kirpma 0.0247  22.4 dk
+[lr 3e-4]   adim 31800000/40000000  ort_odul 592.0  ev 0.953  kl 0.00155  kirpma 0.0627  22.4 dk
+[lr 1e-4]   adim 31600000/40000000  ort_odul 657.3  ev 0.98  kl 0.000731  kirpma 0.0193  22.4 dk
+[lr 3e-4]   adim 31900000/40000000  ort_odul 611.0  ev 0.923  kl 0.00137  kirpma 0.0545  22.5 dk
+[lr 1e-4]   adim 31700000/40000000  ort_odul 687.9  ev 0.958  kl 0.00105  kirpma 0.039  22.5 dk
+[lr 3e-4]   adim 32000000/40000000  ort_odul 627.6  ev 0.968  kl 0.00151  kirpma 0.0648  22.5 dk
+[lr 1e-4]   adim 31800000/40000000  ort_odul 695.1  ev 0.966  kl 0.000815  kirpma 0.0367  22.6 dk
+[lr 3e-4]   adim 32100000/40000000  ort_odul 629.2  ev 0.936  kl 0.00135  kirpma 0.0536  22.6 dk
+[lr 1e-4]   adim 31900000/40000000  ort_odul 693.5  ev 0.952  kl 0.000884  kirpma 0.0251  22.6 dk
+[lr 3e-4]   adim 32200000/40000000  ort_odul 617.2  ev 0.954  kl 0.00146  kirpma 0.0655  22.7 dk
+[lr 1e-4]   adim 32000000/40000000  ort_odul 677.2  ev 0.952  kl 0.00138  kirpma 0.0502  22.7 dk
+[lr 3e-4]   adim 32300000/40000000  ort_odul 627.8  ev 0.948  kl 0.00137  kirpma 0.0591  22.7 dk
+[lr 1e-4]   adim 32100000/40000000  ort_odul 669.8  ev 0.958  kl 0.000823  kirpma 0.0237  22.8 dk
+[lr 3e-4]   adim 32400000/40000000  ort_odul 632.7  ev 0.963  kl 0.00135  kirpma 0.0568  22.8 dk
+[lr 1e-4]   adim 32200000/40000000  ort_odul 634.3  ev 0.971  kl 0.000656  kirpma 0.0234  22.8 dk
+[lr 3e-4]   adim 32500000/40000000  ort_odul 620.0  ev 0.938  kl 0.00143  kirpma 0.0609  22.9 dk
+[lr 3e-4]   dogrulama adim 32500000: R 644.1 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 32300000/40000000  ort_odul 631.6  ev 0.968  kl 0.000906  kirpma 0.03  22.9 dk
+[lr 3e-4]   adim 32600000/40000000  ort_odul 606.4  ev 0.956  kl 0.00147  kirpma 0.0575  23.0 dk
+[lr 1e-4]   adim 32400000/40000000  ort_odul 622.6  ev 0.932  kl 0.00102  kirpma 0.0277  23.0 dk
+[lr 3e-4]   adim 32700000/40000000  ort_odul 599.9  ev 0.954  kl 0.00156  kirpma 0.0601  23.0 dk
+[lr 1e-4]   adim 32500000/40000000  ort_odul 632.6  ev 0.966  kl 0.000995  kirpma 0.043  23.1 dk
+[lr 1e-4]   dogrulama adim 32500000: R 734.5 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 32800000/40000000  ort_odul 588.7  ev 0.967  kl 0.00133  kirpma 0.0548  23.1 dk
+[lr 1e-4]   adim 32600000/40000000  ort_odul 647.5  ev 0.952  kl 0.000957  kirpma 0.026  23.1 dk
+[lr 3e-4]   adim 32900000/40000000  ort_odul 583.5  ev 0.939  kl 0.00153  kirpma 0.061  23.2 dk
+[lr 1e-4]   adim 32700000/40000000  ort_odul 677.4  ev 0.921  kl 0.000955  kirpma 0.0276  23.2 dk
+[lr 3e-4]   adim 33000000/40000000  ort_odul 563.8  ev 0.964  kl 0.00146  kirpma 0.0615  23.3 dk
+[lr 1e-4]   adim 32800000/40000000  ort_odul 663.5  ev 0.953  kl 0.00104  kirpma 0.0361  23.3 dk
+[lr 3e-4]   adim 33100000/40000000  ort_odul 569.0  ev 0.967  kl 0.00147  kirpma 0.0566  23.3 dk
+[lr 1e-4]   adim 32900000/40000000  ort_odul 639.1  ev 0.943  kl 0.000584  kirpma 0.0245  23.4 dk
+[lr 3e-4]   adim 33200000/40000000  ort_odul 594.8  ev 0.973  kl 0.0011  kirpma 0.0487  23.4 dk
+[lr 1e-4]   adim 33000000/40000000  ort_odul 657.4  ev 0.955  kl 0.00052  kirpma 0.0204  23.4 dk
+[lr 3e-4]   adim 33300000/40000000  ort_odul 588.3  ev 0.971  kl 0.0016  kirpma 0.0671  23.5 dk
+[lr 1e-4]   adim 33100000/40000000  ort_odul 673.4  ev 0.971  kl 0.000742  kirpma 0.0288  23.5 dk
+[lr 3e-4]   adim 33400000/40000000  ort_odul 599.5  ev 0.954  kl 0.00153  kirpma 0.0612  23.5 dk
+[lr 1e-4]   adim 33200000/40000000  ort_odul 669.0  ev 0.947  kl 0.000737  kirpma 0.023  23.6 dk
+[lr 3e-4]   adim 33500000/40000000  ort_odul 607.8  ev 0.963  kl 0.0013  kirpma 0.0543  23.6 dk
+[lr 1e-4]   adim 33300000/40000000  ort_odul 695.4  ev 0.927  kl 0.001  kirpma 0.0296  23.6 dk
+[lr 3e-4]   adim 33600000/40000000  ort_odul 601.9  ev 0.96  kl 0.00163  kirpma 0.0639  23.7 dk
+[lr 1e-4]   adim 33400000/40000000  ort_odul 721.3  ev 0.952  kl 0.000574  kirpma 0.0259  23.7 dk
+[lr 3e-4]   adim 33700000/40000000  ort_odul 603.1  ev 0.962  kl 0.00124  kirpma 0.0557  23.7 dk
+[lr 1e-4]   adim 33500000/40000000  ort_odul 684.0  ev 0.954  kl 0.000932  kirpma 0.0318  23.8 dk
+[lr 3e-4]   adim 33800000/40000000  ort_odul 613.3  ev 0.951  kl 0.00134  kirpma 0.0568  23.8 dk
+[lr 1e-4]   adim 33600000/40000000  ort_odul 671.7  ev 0.969  kl 0.000735  kirpma 0.026  23.9 dk
+[lr 3e-4]   adim 33900000/40000000  ort_odul 603.8  ev 0.962  kl 0.00171  kirpma 0.0609  23.9 dk
+[lr 1e-4]   adim 33700000/40000000  ort_odul 675.9  ev 0.962  kl 0.00123  kirpma 0.0371  23.9 dk
+[lr 3e-4]   adim 34000000/40000000  ort_odul 631.0  ev 0.962  kl 0.00168  kirpma 0.0693  24.0 dk
+[lr 1e-4]   adim 33800000/40000000  ort_odul 667.7  ev 0.973  kl 0.000722  kirpma 0.0245  24.0 dk
+[lr 3e-4]   adim 34100000/40000000  ort_odul 660.9  ev 0.945  kl 0.00168  kirpma 0.0704  24.0 dk
+[lr 1e-4]   adim 33900000/40000000  ort_odul 661.8  ev 0.951  kl 0.00101  kirpma 0.0264  24.1 dk
+[lr 3e-4]   adim 34200000/40000000  ort_odul 639.3  ev 0.932  kl 0.00123  kirpma 0.048  24.1 dk
+[lr 1e-4]   adim 34000000/40000000  ort_odul 677.7  ev 0.936  kl 0.000653  kirpma 0.023  24.1 dk
+[lr 3e-4]   adim 34300000/40000000  ort_odul 672.2  ev 0.949  kl 0.00152  kirpma 0.0595  24.2 dk
+[lr 1e-4]   adim 34100000/40000000  ort_odul 690.0  ev 0.952  kl 0.000755  kirpma 0.0253  24.2 dk
+[lr 3e-4]   adim 34400000/40000000  ort_odul 672.2  ev 0.968  kl 0.00138  kirpma 0.0574  24.2 dk
+[lr 1e-4]   adim 34200000/40000000  ort_odul 694.8  ev 0.972  kl 0.000984  kirpma 0.0259  24.3 dk
+[lr 3e-4]   adim 34500000/40000000  ort_odul 669.4  ev 0.959  kl 0.00147  kirpma 0.0604  24.3 dk
+[lr 1e-4]   adim 34300000/40000000  ort_odul 695.7  ev 0.961  kl 0.000666  kirpma 0.0167  24.4 dk
+[lr 3e-4]   adim 34600000/40000000  ort_odul 648.4  ev 0.959  kl 0.00161  kirpma 0.0592  24.4 dk
+[lr 1e-4]   adim 34400000/40000000  ort_odul 712.3  ev 0.937  kl 0.000883  kirpma 0.0244  24.4 dk
+[lr 3e-4]   adim 34700000/40000000  ort_odul 670.7  ev 0.943  kl 0.0015  kirpma 0.051  24.4 dk
+[lr 1e-4]   adim 34500000/40000000  ort_odul 708.3  ev 0.95  kl 0.00104  kirpma 0.0322  24.5 dk
+[lr 3e-4]   adim 34800000/40000000  ort_odul 670.6  ev 0.962  kl 0.00133  kirpma 0.0524  24.5 dk
+[lr 1e-4]   adim 34600000/40000000  ort_odul 692.9  ev 0.947  kl 0.000798  kirpma 0.0216  24.6 dk
+[lr 3e-4]   adim 34900000/40000000  ort_odul 650.2  ev 0.933  kl 0.00115  kirpma 0.0494  24.6 dk
+[lr 1e-4]   adim 34700000/40000000  ort_odul 678.2  ev 0.961  kl 0.00088  kirpma 0.0272  24.6 dk
+[lr 3e-4]   adim 35000000/40000000  ort_odul 642.6  ev 0.921  kl 0.00151  kirpma 0.0606  24.7 dk
+[lr 3e-4]   dogrulama adim 35000000: R 704.6 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 34800000/40000000  ort_odul 666.2  ev 0.938  kl 0.000984  kirpma 0.0307  24.7 dk
+[lr 3e-4]   adim 35100000/40000000  ort_odul 639.0  ev 0.961  kl 0.00143  kirpma 0.053  24.7 dk
+[lr 1e-4]   adim 34900000/40000000  ort_odul 635.7  ev 0.944  kl 0.000957  kirpma 0.0324  24.8 dk
+[lr 3e-4]   adim 35200000/40000000  ort_odul 629.7  ev 0.941  kl 0.00139  kirpma 0.0558  24.8 dk
+[lr 1e-4]   adim 35000000/40000000  ort_odul 641.0  ev 0.957  kl 0.000965  kirpma 0.0333  24.9 dk
+[lr 1e-4]   dogrulama adim 35000000: R 737.7 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 35300000/40000000  ort_odul 627.5  ev 0.952  kl 0.0015  kirpma 0.0549  24.9 dk
+[lr 1e-4]   adim 35100000/40000000  ort_odul 639.5  ev 0.976  kl 0.00176  kirpma 0.0704  24.9 dk
+[lr 3e-4]   adim 35400000/40000000  ort_odul 616.9  ev 0.944  kl 0.00138  kirpma 0.0596  25.0 dk
+[lr 1e-4]   adim 35200000/40000000  ort_odul 628.8  ev 0.948  kl 0.00101  kirpma 0.0371  25.0 dk
+[lr 3e-4]   adim 35500000/40000000  ort_odul 618.5  ev 0.948  kl 0.0014  kirpma 0.0566  25.0 dk
+[lr 1e-4]   adim 35300000/40000000  ort_odul 627.2  ev 0.98  kl 0.00138  kirpma 0.0288  25.1 dk
+[lr 3e-4]   adim 35600000/40000000  ort_odul 628.4  ev 0.946  kl 0.00139  kirpma 0.0567  25.1 dk
+[lr 1e-4]   adim 35400000/40000000  ort_odul 645.7  ev 0.948  kl 0.000929  kirpma 0.0262  25.2 dk
+[lr 3e-4]   adim 35700000/40000000  ort_odul 641.3  ev 0.952  kl 0.00176  kirpma 0.0716  25.2 dk
+[lr 1e-4]   adim 35500000/40000000  ort_odul 663.4  ev 0.949  kl 0.00111  kirpma 0.0336  25.2 dk
+[lr 3e-4]   adim 35800000/40000000  ort_odul 623.2  ev 0.957  kl 0.00169  kirpma 0.0609  25.2 dk
+[lr 1e-4]   adim 35600000/40000000  ort_odul 674.4  ev 0.959  kl 0.000916  kirpma 0.0284  25.3 dk
+[lr 3e-4]   adim 35900000/40000000  ort_odul 648.2  ev 0.958  kl 0.00145  kirpma 0.061  25.3 dk
+[lr 1e-4]   adim 35700000/40000000  ort_odul 694.6  ev 0.941  kl 0.00115  kirpma 0.0268  25.4 dk
+[lr 3e-4]   adim 36000000/40000000  ort_odul 645.9  ev 0.952  kl 0.00155  kirpma 0.0661  25.4 dk
+[lr 1e-4]   adim 35800000/40000000  ort_odul 707.7  ev 0.966  kl 0.000769  kirpma 0.0276  25.4 dk
+[lr 3e-4]   adim 36100000/40000000  ort_odul 639.4  ev 0.969  kl 0.00161  kirpma 0.0688  25.5 dk
+[lr 1e-4]   adim 35900000/40000000  ort_odul 712.5  ev 0.978  kl 0.00089  kirpma 0.0243  25.5 dk
+[lr 3e-4]   adim 36200000/40000000  ort_odul 651.5  ev 0.942  kl 0.00153  kirpma 0.0563  25.5 dk
+[lr 1e-4]   adim 36000000/40000000  ort_odul 687.0  ev 0.968  kl 0.000982  kirpma 0.0278  25.6 dk
+[lr 3e-4]   adim 36300000/40000000  ort_odul 638.1  ev 0.966  kl 0.00149  kirpma 0.0567  25.6 dk
+[lr 1e-4]   adim 36100000/40000000  ort_odul 648.1  ev 0.975  kl 0.0012  kirpma 0.044  25.6 dk
+[lr 3e-4]   adim 36400000/40000000  ort_odul 599.0  ev 0.954  kl 0.00169  kirpma 0.0669  25.7 dk
+[lr 1e-4]   adim 36200000/40000000  ort_odul 654.1  ev 0.956  kl 0.00139  kirpma 0.0761  25.7 dk
+[lr 3e-4]   adim 36500000/40000000  ort_odul 607.5  ev 0.952  kl 0.00149  kirpma 0.059  25.7 dk
+[lr 1e-4]   adim 36300000/40000000  ort_odul 641.4  ev 0.96  kl 0.00151  kirpma 0.0296  25.8 dk
+[lr 3e-4]   adim 36600000/40000000  ort_odul 613.6  ev 0.948  kl 0.00124  kirpma 0.0463  25.8 dk
+[lr 1e-4]   adim 36400000/40000000  ort_odul 662.9  ev 0.949  kl 0.00156  kirpma 0.0482  25.8 dk
+[lr 3e-4]   adim 36700000/40000000  ort_odul 594.0  ev 0.961  kl 0.00172  kirpma 0.0637  25.9 dk
+[lr 1e-4]   adim 36500000/40000000  ort_odul 690.7  ev 0.949  kl 0.000629  kirpma 0.0257  25.9 dk
+[lr 3e-4]   adim 36800000/40000000  ort_odul 619.9  ev 0.955  kl 0.0014  kirpma 0.0532  25.9 dk
+[lr 1e-4]   adim 36600000/40000000  ort_odul 708.8  ev 0.962  kl 0.00121  kirpma 0.0349  26.0 dk
+[lr 3e-4]   adim 36900000/40000000  ort_odul 644.9  ev 0.964  kl 0.00164  kirpma 0.0617  26.0 dk
+[lr 1e-4]   adim 36700000/40000000  ort_odul 715.6  ev 0.964  kl 0.000634  kirpma 0.0207  26.1 dk
+[lr 3e-4]   adim 37000000/40000000  ort_odul 635.3  ev 0.947  kl 0.00128  kirpma 0.0508  26.1 dk
+[lr 1e-4]   adim 36800000/40000000  ort_odul 688.6  ev 0.953  kl 0.00113  kirpma 0.0429  26.1 dk
+[lr 3e-4]   adim 37100000/40000000  ort_odul 626.6  ev 0.954  kl 0.00136  kirpma 0.0606  26.1 dk
+[lr 1e-4]   adim 36900000/40000000  ort_odul 673.1  ev 0.931  kl 0.000848  kirpma 0.0279  26.2 dk
+[lr 3e-4]   adim 37200000/40000000  ort_odul 641.8  ev 0.964  kl 0.00127  kirpma 0.0591  26.2 dk
+[lr 1e-4]   adim 37000000/40000000  ort_odul 659.3  ev 0.954  kl 0.00102  kirpma 0.0255  26.3 dk
+[lr 3e-4]   adim 37300000/40000000  ort_odul 625.8  ev 0.93  kl 0.00156  kirpma 0.0535  26.3 dk
+[lr 1e-4]   adim 37100000/40000000  ort_odul 647.2  ev 0.963  kl 0.000894  kirpma 0.0325  26.3 dk
+[lr 3e-4]   adim 37400000/40000000  ort_odul 631.5  ev 0.946  kl 0.00115  kirpma 0.0528  26.4 dk
+[lr 1e-4]   adim 37200000/40000000  ort_odul 641.9  ev 0.949  kl 0.000785  kirpma 0.0257  26.4 dk
+[lr 3e-4]   adim 37500000/40000000  ort_odul 661.1  ev 0.954  kl 0.00142  kirpma 0.051  26.4 dk
+[lr 3e-4]   dogrulama adim 37500000: R 758.2 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 37300000/40000000  ort_odul 654.7  ev 0.962  kl 0.000974  kirpma 0.0419  26.5 dk
+[lr 3e-4]   adim 37600000/40000000  ort_odul 673.1  ev 0.958  kl 0.00124  kirpma 0.0555  26.5 dk
+[lr 1e-4]   adim 37400000/40000000  ort_odul 661.1  ev 0.969  kl 0.001  kirpma 0.0347  26.5 dk
+[lr 3e-4]   adim 37700000/40000000  ort_odul 669.6  ev 0.929  kl 0.0011  kirpma 0.044  26.6 dk
+[lr 1e-4]   adim 37500000/40000000  ort_odul 640.6  ev 0.962  kl 0.00111  kirpma 0.0282  26.6 dk
+[lr 1e-4]   dogrulama adim 37500000: R 768.7 (en iyi 837.3, adim 12500000)
+[lr 3e-4]   adim 37800000/40000000  ort_odul 678.3  ev 0.948  kl 0.00158  kirpma 0.0549  26.7 dk
+[lr 1e-4]   adim 37600000/40000000  ort_odul 668.9  ev 0.963  kl 0.000914  kirpma 0.0278  26.7 dk
+[lr 3e-4]   adim 37900000/40000000  ort_odul 689.9  ev 0.942  kl 0.00154  kirpma 0.0608  26.7 dk
+[lr 1e-4]   adim 37700000/40000000  ort_odul 649.7  ev 0.973  kl 0.000972  kirpma 0.0263  26.8 dk
+[lr 3e-4]   adim 38000000/40000000  ort_odul 651.6  ev 0.969  kl 0.00141  kirpma 0.0604  26.8 dk
+[lr 1e-4]   adim 37800000/40000000  ort_odul 642.9  ev 0.961  kl 0.000974  kirpma 0.0327  26.8 dk
+[lr 3e-4]   adim 38100000/40000000  ort_odul 651.5  ev 0.967  kl 0.00128  kirpma 0.0487  26.9 dk
+[lr 1e-4]   adim 37900000/40000000  ort_odul 633.6  ev 0.932  kl 0.00127  kirpma 0.0458  26.9 dk
+[lr 3e-4]   adim 38200000/40000000  ort_odul 646.1  ev 0.959  kl 0.0014  kirpma 0.0506  26.9 dk
+[lr 1e-4]   adim 38000000/40000000  ort_odul 649.2  ev 0.965  kl 0.000859  kirpma 0.0313  27.0 dk
+[lr 3e-4]   adim 38300000/40000000  ort_odul 637.0  ev 0.962  kl 0.00124  kirpma 0.0482  27.0 dk
+[lr 1e-4]   adim 38100000/40000000  ort_odul 638.6  ev 0.964  kl 0.000643  kirpma 0.0216  27.1 dk
+[lr 3e-4]   adim 38400000/40000000  ort_odul 660.8  ev 0.981  kl 0.00127  kirpma 0.0534  27.1 dk
+[lr 1e-4]   adim 38200000/40000000  ort_odul 638.3  ev 0.967  kl 0.000854  kirpma 0.0333  27.1 dk
+[lr 3e-4]   adim 38500000/40000000  ort_odul 689.0  ev 0.96  kl 0.00137  kirpma 0.0574  27.1 dk
+[lr 1e-4]   adim 38300000/40000000  ort_odul 662.1  ev 0.954  kl 0.000868  kirpma 0.0227  27.2 dk
+[lr 3e-4]   adim 38600000/40000000  ort_odul 675.6  ev 0.953  kl 0.00142  kirpma 0.0541  27.2 dk
+[lr 1e-4]   adim 38400000/40000000  ort_odul 649.2  ev 0.929  kl 0.000865  kirpma 0.0262  27.3 dk
+[lr 3e-4]   adim 38700000/40000000  ort_odul 704.9  ev 0.977  kl 0.00152  kirpma 0.0627  27.3 dk
+[lr 1e-4]   adim 38500000/40000000  ort_odul 639.9  ev 0.962  kl 0.00104  kirpma 0.0311  27.3 dk
+[lr 3e-4]   adim 38800000/40000000  ort_odul 696.0  ev 0.949  kl 0.00151  kirpma 0.0564  27.3 dk
+[lr 1e-4]   adim 38600000/40000000  ort_odul 639.0  ev 0.96  kl 0.000776  kirpma 0.0227  27.4 dk
+[lr 3e-4]   adim 38900000/40000000  ort_odul 689.6  ev 0.967  kl 0.00152  kirpma 0.0666  27.4 dk
+[lr 1e-4]   adim 38700000/40000000  ort_odul 654.8  ev 0.974  kl 0.000893  kirpma 0.0292  27.5 dk
+[lr 3e-4]   adim 39000000/40000000  ort_odul 684.7  ev 0.964  kl 0.00157  kirpma 0.0674  27.5 dk
+[lr 1e-4]   adim 38800000/40000000  ort_odul 636.2  ev 0.961  kl 0.000758  kirpma 0.0207  27.5 dk
+[lr 3e-4]   adim 39100000/40000000  ort_odul 670.0  ev 0.934  kl 0.0019  kirpma 0.0747  27.6 dk
+[lr 1e-4]   adim 38900000/40000000  ort_odul 648.6  ev 0.97  kl 0.000739  kirpma 0.0283  27.6 dk
+[lr 3e-4]   adim 39200000/40000000  ort_odul 644.8  ev 0.968  kl 0.00146  kirpma 0.0627  27.6 dk
+[lr 3e-4]   adim 39300000/40000000  ort_odul 617.8  ev 0.967  kl 0.0016  kirpma 0.0709  27.7 dk
+[lr 1e-4]   adim 39000000/40000000  ort_odul 642.9  ev 0.957  kl 0.000744  kirpma 0.021  27.7 dk
+[lr 3e-4]   adim 39400000/40000000  ort_odul 627.7  ev 0.967  kl 0.00142  kirpma 0.06  27.8 dk
+[lr 1e-4]   adim 39100000/40000000  ort_odul 650.7  ev 0.96  kl 0.00112  kirpma 0.0356  27.8 dk
+[lr 3e-4]   adim 39500000/40000000  ort_odul 641.8  ev 0.937  kl 0.00139  kirpma 0.0587  27.8 dk
+[lr 1e-4]   adim 39200000/40000000  ort_odul 665.0  ev 0.974  kl 0.00103  kirpma 0.0277  27.8 dk
+[lr 3e-4]   adim 39600000/40000000  ort_odul 643.9  ev 0.958  kl 0.00152  kirpma 0.0618  27.9 dk
+[lr 1e-4]   adim 39300000/40000000  ort_odul 679.0  ev 0.948  kl 0.000843  kirpma 0.0262  27.9 dk
+[lr 3e-4]   adim 39700000/40000000  ort_odul 664.1  ev 0.976  kl 0.00151  kirpma 0.0594  28.0 dk
+[lr 1e-4]   adim 39400000/40000000  ort_odul 678.2  ev 0.972  kl 0.000834  kirpma 0.0229  28.0 dk
+[lr 3e-4]   adim 39800000/40000000  ort_odul 682.4  ev 0.931  kl 0.00169  kirpma 0.0667  28.0 dk
+[lr 1e-4]   adim 39500000/40000000  ort_odul 682.2  ev 0.936  kl 0.00084  kirpma 0.031  28.0 dk
+[lr 3e-4]   adim 39900000/40000000  ort_odul 668.0  ev 0.94  kl 0.00127  kirpma 0.0591  28.1 dk
+[lr 1e-4]   adim 39600000/40000000  ort_odul 665.9  ev 0.946  kl 0.000721  kirpma 0.0255  28.1 dk
+[lr 3e-4]   adim 40000000/40000000  ort_odul 642.7  ev 0.962  kl 0.00158  kirpma 0.0682  28.2 dk
+[lr 1e-4]   adim 39700000/40000000  ort_odul 649.3  ev 0.956  kl 0.00104  kirpma 0.0276  28.2 dk
+[lr 3e-4]   dogrulama adim 40000000: R 681.4 (en iyi 776.9, adim 15000000)
+[lr 3e-4]   dogrulama adim 40017920: R 697.8 (en iyi 776.9, adim 15000000)
+[lr 1e-4]   adim 39800000/40000000  ort_odul 599.2  ev 0.969  kl 0.000981  kirpma 0.0327  28.3 dk
+[lr 1e-4]   adim 39900000/40000000  ort_odul 592.6  ev 0.948  kl 0.00111  kirpma 0.0248  28.3 dk
+[lr 1e-4]   adim 40000000/40000000  ort_odul 589.4  ev 0.971  kl 0.000783  kirpma 0.0275  28.4 dk
+[lr 1e-4]   dogrulama adim 40000000: R 768.3 (en iyi 837.3, adim 12500000)
+[lr 1e-4]   dogrulama adim 40017920: R 776.8 (en iyi 837.3, adim 12500000)
+[lr 3e-4] {
+[lr 3e-4]   "task": "PendubotT6R5-v0",
+[lr 3e-4]   "seed": 0,
+[lr 3e-4]   "commit": "c058488",
+[lr 3e-4]   "R_usta": 583.6349558276586,
+[lr 3e-4]   "R_usta_std": 248.3812278007262,
+[lr 3e-4]   "R_rastgele": 11.165278525693736,
+[lr 3e-4]   "R_rastgele_std": 11.37817005655292,
+[lr 3e-4]   "test_seeds": "20000-20099",
+[lr 3e-4]   "sure_dk": 30.4,
+[lr 3e-4]   "deneme": 2,
+[lr 3e-4]   "lr": 0.0003,
+[lr 3e-4]   "isinma": 2000000,
+[lr 3e-4]   "durdu": false,
+[lr 3e-4]   "dogrulama_tohum": "30000-30019",
+[lr 3e-4]   "dogrulama_en_iyi": 776.8524328970618,
+[lr 3e-4]   "en_iyi_adim": 15000000
+[lr 3e-4] }
+[lr 1e-4] {
+[lr 1e-4]   "task": "PendubotT6R5-v0",
+[lr 1e-4]   "seed": 0,
+[lr 1e-4]   "commit": "c058488",
+[lr 1e-4]   "R_usta": 628.5725036757316,
+[lr 1e-4]   "R_usta_std": 254.90044907282467,
+[lr 1e-4]   "R_rastgele": 11.165278525693736,
+[lr 1e-4]   "R_rastgele_std": 11.37817005655292,
+[lr 1e-4]   "test_seeds": "20000-20099",
+[lr 1e-4]   "sure_dk": 30.6,
+[lr 1e-4]   "deneme": 2,
+[lr 1e-4]   "lr": 0.0001,
+[lr 1e-4]   "isinma": 2000000,
+[lr 1e-4]   "durdu": false,
+[lr 1e-4]   "dogrulama_tohum": "30000-30019",
+[lr 1e-4]   "dogrulama_en_iyi": 837.2780443129293,
+[lr 1e-4]   "en_iyi_adim": 12500000
+[lr 1e-4] }
+Pendubot 500 Hz gurbuz usta, 2. deneme: ogrenme hizi varyantlari (dogrulama = belirlenimci politika,
+20 bozulmali bolum, tohum 30000-30019; secim test tohumlarini kullanmaz)
+  lr 1e-4: durdu False, dogrulama baslangic 711.5, son 776.8, en iyi 837.3 (adim 12500000), 30.6 dk
+     0M:712 2.5M:695 5M:692 7.5M:711 10M:768 12.5M:837 15M:747 17.5M:648 20M:758 22.5M:640 25M:783 27.5M:652 30M:767 32.5M:735 35M:738 37.5M:769 40M:768 40.0179M:777
+  lr 3e-4: durdu False, dogrulama baslangic 711.5, son 697.8, en iyi 776.9 (adim 15000000), 30.4 dk
+     0M:712 2.5M:771 5M:684 7.5M:711 10M:697 12.5M:674 15M:777 17.5M:683 20M:647 22.5M:721 25M:638 27.5M:616 30M:737 32.5M:644 35M:705 37.5M:758 40M:681 40.0179M:698
+SECIM: lr 1e-4 (dogrulama en iyi 837.3, adim 12500000)
+=== B. durum toplama ===
+  boyut 5: aralik [-21.299, 21.605], farkli esik 16/16, sabit bit 0
+  ustanin eylem dagilimi: [0.051092 0.016864 0.040904 0.118952 0.371492 0.270796 0.025596 0.046444
+ 0.05786 ]
+=== C. ogrenciler ===
+K-64_b0 s1: "test_norm": 0.9252, "sure_dk": 1.4
+K-64_b8_m s0: "test_norm": 0.8698, "sure_dk": 1.6
+K-64_b8_m s2: "test_norm": 0.8693, "sure_dk": 1.8
+K-64x64_b8_m s2: "test_norm": 0.9675, "sure_dk": 1.9
+K-64x32_b8_m s2: "test_norm": 0.9677, "sure_dk": 2.0
+K-64x32_b8_m s1: "test_norm": 0.9641, "sure_dk": 2.1
+K-64x32_b8_m s0: "test_norm": 0.9804, "sure_dk": 2.4
+K-64_b0 s0: "test_norm": 0.9696, "sure_dk": 2.6
+K-64_b8_m s3: "test_norm": 0.8427, "sure_dk": 1.7
+K-64x32_b8_m s3: "test_norm": 0.9943, "sure_dk": 1.8
+K-64x64_b8_m s0: "test_norm": 0.9764, "sure_dk": 3.6
+K-64_b0 s2: "test_norm": 0.8741, "sure_dk": 3.7
+K-64_b8_m s4: "test_norm": 0.879, "sure_dk": 1.9
+K-64_b8_m s1: "test_norm": 0.8084, "sure_dk": 3.9
+K-64x32_b8_m s4: "test_norm": 0.9639, "sure_dk": 1.7
+K-64x64_b8_m s3: "test_norm": 0.9911, "sure_dk": 2.1
+K-64_b0 s4: "test_norm": 0.9558, "sure_dk": 1.4
+K-64x64_b8_m s4: "test_norm": 0.9709, "sure_dk": 1.9
+K-64_b0 s3: "test_norm": 0.9056, "sure_dk": 2.4
+K-64x64_b8_m s1: "test_norm": 0.968, "sure_dk": 4.4
+=== D. dayaniklilik testi ===
+K-64_b8_m_s4         500 Hz  genel 0.492  nominal E  (9.0 s, toplam 9 s)
+K-64_b8_m_s0         500 Hz  genel 0.449  nominal E  (9.1 s, toplam 9 s)
+K-64_b8_m_s2         500 Hz  genel 0.128  nominal H  (9.1 s, toplam 9 s)
+K-64_b8_m_s3         500 Hz  genel 0.578  nominal E  (9.1 s, toplam 9 s)
+K-64_b8_m_s1         500 Hz  genel 0.236  nominal H  (9.2 s, toplam 9 s)
+K-64x64_b8_m_s0      500 Hz  genel 0.470  nominal H  (15.8 s, toplam 16 s)
+K-64_b0_s0           500 Hz  genel 0.642  nominal E  (8.0 s, toplam 17 s)
+K-64x32_b8_m_s4      500 Hz  genel 0.451  nominal H  (18.1 s, toplam 18 s)
+usta                 500 Hz  genel 0.506  nominal H  (19.1 s, toplam 19 s)
+K-64x64_b8_m_s1      500 Hz  genel 0.580  nominal E  (10.8 s, toplam 20 s)
+K-64x64_b8_m_s3      500 Hz  genel 0.329  nominal E  (10.8 s, toplam 20 s)
+K-64x64_b8_m_s2      500 Hz  genel 0.428  nominal H  (10.9 s, toplam 20 s)
+K-64x32_b8_m_s3      500 Hz  genel 0.676  nominal H  (20.1 s, toplam 20 s)
+K-64x64_b8_m_s4      500 Hz  genel 0.481  nominal H  (11.1 s, toplam 20 s)
+K-64x32_b8_m_s1      500 Hz  genel 0.609  nominal H  (20.6 s, toplam 21 s)
+K-64x32_b8_m_s0      500 Hz  genel 0.327  nominal H  (21.0 s, toplam 21 s)
+K-64x32_b8_m_s2      500 Hz  genel 0.595  nominal E  (21.0 s, toplam 21 s)
+K-64_b0_s1           500 Hz  genel 0.498  nominal H  (7.9 s, toplam 24 s)
+K-64_b8_m_s1         100 Hz  genel 0.457  nominal E  (4.5 s, toplam 24 s)
+K-64_b8_m_s3         100 Hz  genel 0.728  nominal E  (4.5 s, toplam 25 s)
+K-64_b8_m_s0         100 Hz  genel 0.679  nominal E  (4.9 s, toplam 25 s)
+K-64_b0_s2           500 Hz  genel 0.381  nominal H  (7.8 s, toplam 25 s)
+usta                 100 Hz  genel 0.793  nominal E  (5.8 s, toplam 26 s)
+K-64_b0_s3           500 Hz  genel 0.606  nominal H  (10.0 s, toplam 28 s)
+K-64_b8_m_s2         100 Hz  genel 0.244  nominal H  (8.1 s, toplam 28 s)
+K-64x32_b8_m_s2      100 Hz  genel 0.692  nominal E  (4.9 s, toplam 29 s)
+K-64x32_b8_m_s3      100 Hz  genel 0.604  nominal E  (4.9 s, toplam 29 s)
+K-64_b8_m_s4         100 Hz  genel 0.581  nominal E  (8.7 s, toplam 29 s)
+K-64x32_b8_m_s4      100 Hz  genel 0.562  nominal H  (5.3 s, toplam 30 s)
+K-64x32_b8_m_s0      100 Hz  genel 0.647  nominal E  (9.4 s, toplam 30 s)
+K-64x32_b8_m_s1      100 Hz  genel 0.756  nominal E  (9.4 s, toplam 30 s)
+K-64x64_b8_m_s1      100 Hz  genel 0.661  nominal E  (5.6 s, toplam 31 s)
+K-64x64_b8_m_s2      100 Hz  genel 0.605  nominal E  (5.7 s, toplam 31 s)
+K-64x64_b8_m_s0      100 Hz  genel 0.702  nominal E  (7.3 s, toplam 32 s)
+K-64_b0_s4           500 Hz  genel 0.540  nominal E  (14.2 s, toplam 33 s)
+K-64x64_b8_m_s3      100 Hz  genel 0.544  nominal E  (5.4 s, toplam 33 s)
+K-64_b0_s0           100 Hz  genel 0.777  nominal E  (5.1 s, toplam 34 s)
+K-64_b0_s1           100 Hz  genel 0.770  nominal E  (4.7 s, toplam 34 s)
+K-64_b0_s3           100 Hz  genel 0.788  nominal E  (4.7 s, toplam 35 s)
+K-64x64_b8_m_s4      100 Hz  genel 0.641  nominal H  (6.7 s, toplam 35 s)
+K-64_b0_s2           100 Hz  genel 0.708  nominal E  (6.6 s, toplam 36 s)
+K-64_b0_s4           100 Hz  genel 0.757  nominal E  (6.0 s, toplam 36 s)
+Her hucre tohum ortalamasi (usta: tek); genel = 6 olcutun ortalamasi; nominal = bozulmasiz x0 = 0 bolumu basarili
+Kontrol 100 Hz (egitim ve kart hizi)
+ag             tohum  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+Kontrol 500 Hz (paket gibi her benzetim adiminda cagri)
+ag             tohum  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+=== E. ozet ===
+Pendubot gurbuz egitim: 100 Hz'de egitilen (pendubot_t6r) ile 500 Hz'de egitilen (pendubot_t6r5) aglar
+Yarisma dayaniklilik testi (train/pendubot_saglam.py), genel = 6 olcut ortalamasi; ogrenciler tohum ortalamasi,
+usta tek; nominal = bozulmasiz x0 = 0 bolumu basarili olan tohum sayisi
+
+Test hizi 100 Hz
+ag              egitim  n  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+usta            100 Hz  1     1/1      0.676     0.476     1.000     1.000     0.619     0.780   0.759  0.759
+usta            500 Hz  1     1/1      0.767     0.429     1.000     1.000     0.762     0.800   0.793  0.793
+K-64_b8_m       100 Hz  5     3/5      0.365     0.295     0.581     0.524     0.514     0.516   0.466  0.300
+K-64_b8_m       500 Hz  5     4/5      0.460     0.314     0.781     0.667     0.552     0.452   0.538  0.244
+K-64x32_b8_m    100 Hz  5     4/5      0.543     0.486     0.981     0.800     0.600     0.652   0.677  0.649
+K-64x32_b8_m    500 Hz  5     4/5      0.550     0.400     0.895     0.800     0.648     0.620   0.652  0.562
+K-64x64_b8_m    100 Hz  5     5/5      0.590     0.486     0.981     0.876     0.533     0.680   0.691  0.614
+K-64x64_b8_m    500 Hz  5     4/5      0.582     0.438     0.943     0.714     0.552     0.556   0.631  0.544
+K-64_b0         100 Hz  5     5/5      0.646     0.419     1.000     0.981     0.600     0.768   0.736  0.720
+K-64_b0         500 Hz  5     5/5      0.687     0.419     1.000     1.000     0.743     0.712   0.760  0.708
+
+Test hizi 500 Hz
+ag              egitim  n  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+usta            100 Hz  1     1/1      0.214     0.571     0.571     0.429     0.619     0.300   0.451  0.451
+usta            500 Hz  1     0/1      0.281     0.524     0.762     0.286     0.762     0.420   0.506  0.506
+K-64_b8_m       100 Hz  5     0/5      0.065     0.086     0.019     0.048     0.533     0.092   0.140  0.097
+K-64_b8_m       500 Hz  5     3/5      0.244     0.343     0.505     0.400     0.552     0.216   0.377  0.128
+K-64x32_b8_m    100 Hz  5     1/5      0.167     0.476     0.219     0.248     0.638     0.164   0.319  0.182
+K-64x32_b8_m    500 Hz  5     1/5      0.382     0.524     0.638     0.619     0.648     0.380   0.532  0.327
+K-64x64_b8_m    100 Hz  5     2/5      0.202     0.448     0.190     0.295     0.533     0.204   0.312  0.217
+K-64x64_b8_m    500 Hz  5     2/5      0.327     0.486     0.562     0.467     0.629     0.276   0.458  0.329
+K-64_b0         100 Hz  5     0/5      0.110     0.457     0.057     0.095     0.571     0.056   0.224  0.207
+K-64_b0         500 Hz  5     2/5      0.301     0.486     0.810     0.390     0.838     0.376   0.533  0.381
+
+Ogrenciler, 500 Hz bozulmali ortamda test puani (100 test tohumu, 500 Hz gurbuz ustaya gore normalize)
+  K-64_b8_m      0.854 (en kotu 0.808), 0.90 gecen 0/5, egitim 2.2 dk
+  K-64x32_b8_m   0.974 (en kotu 0.964), 0.90 gecen 5/5, egitim 2.0 dk
+  K-64x64_b8_m   0.975 (en kotu 0.968), 0.90 gecen 5/5, egitim 2.8 dk
+  K-64_b0        0.926 (en kotu 0.874), 0.90 gecen 4/5, egitim 2.3 dk
+500 Hz gurbuz usta: R 628.6 (rastgele 11.2; odul x 1/5, 100 Hz ile ayni olcek), 30.6 dk
+  secilen ogrenme hizi 1e-4, dogrulama en iyi 837.3 (adim 12500000; adim 0 = 100 Hz usta), ayrinti results/pendubot_500_secim.txt
+

@@ -1,0 +1,11 @@
+# Sürümler
+- OS: Linux Mint 21.3 (GPU makinesi)
+- GPU: RTX 4090, sürücü 560.35.05
+- CUDA Toolkit: 12.6 (/usr/local/cuda-12.6), gcc 11.4.0
+- Python: 3.11.17 (conda ortamı fpga-rl)
+- PyTorch: 2.14.1+cu126
+- difflogic: 0.1.0, GitHub kaynağından yamalı kurulum (docs/difflogic-torch2.patch: x.type() -> scalar_type(), yeni PyTorch için)
+- Vivado/Vitis: 2024.1, Windows 11 (ayrı donanım bilgisayarı, eğitim makinesi değil), yalnızca Zynq-7000 cihaz desteği
+- ARM derleyicisi: arm-xilinx-eabi-gcc 12.2.0 (Vitis 2024.1 ile gelen)
+- BSP: standalone v9.1 (SDT akışı)
+- Kart: Digilent Arty Z7-10 (xc7z010clg400-1), Vivado board part digilentinc.com:arty-z7-10:part0:1.1

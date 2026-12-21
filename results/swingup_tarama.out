@@ -1,0 +1,608 @@
+SWING-UP TARAMASI basladi 2026-11-23 15:26:51
+=== 1. usta ===
+~/anaconda/envs/fpga-rl/lib/python3.11/site-packages/gymnasium/envs/registration.py:732: UserWarning: [33mWARN: The environment is being initialised with render_mode='rgb_array' that is not in the possible render_modes ([]).[0m
+  logger.warn(
+Swing-up ustasi egitiliyor: 2000000 adim, 100k adimda bir satir
+  adim 100000/2000000  ort_odul 246.2  0.2 dk
+  adim 200000/2000000  ort_odul 293.8  0.4 dk
+  adim 300000/2000000  ort_odul 315.0  0.5 dk
+  adim 400000/2000000  ort_odul 346.8  0.7 dk
+  adim 500000/2000000  ort_odul 432.7  0.9 dk
+  adim 600000/2000000  ort_odul 431.4  1.1 dk
+  adim 700000/2000000  ort_odul 441.9  1.2 dk
+  adim 800000/2000000  ort_odul 410.4  1.4 dk
+  adim 900000/2000000  ort_odul 446.2  1.6 dk
+  adim 1000000/2000000  ort_odul 443.8  1.8 dk
+  adim 1100000/2000000  ort_odul 446.1  2.0 dk
+  adim 1200000/2000000  ort_odul 439.5  2.1 dk
+  adim 1300000/2000000  ort_odul 439.2  2.3 dk
+  adim 1400000/2000000  ort_odul 446.2  2.5 dk
+  adim 1500000/2000000  ort_odul 443.5  2.7 dk
+  adim 1600000/2000000  ort_odul 439.9  2.9 dk
+  adim 1700000/2000000  ort_odul 425.6  3.0 dk
+  adim 1800000/2000000  ort_odul 441.2  3.2 dk
+  adim 1900000/2000000  ort_odul 445.5  3.4 dk
+  adim 2000000/2000000  ort_odul 436.9  3.6 dk
+{
+  "task": "CartPoleSwingUp-v0",
+  "seed": 0,
+  "commit": "54d707e",
+  "R_usta": 445.59005623306433,
+  "R_usta_std": 0.22719923286113416,
+  "R_rastgele": 14.875682136290388,
+  "R_rastgele_std": 23.95096045457993,
+  "test_seeds": "20000-20099",
+  "sure_dk": 3.7
+}
+usta: R_usta 445.6 (std 0.2), R_rastgele 14.9
+=== 2. usta durumlari ve esikler ===
+CartPoleSwingUp-v0: 50000 durum, 100 bolum, 80 bit
+  boyut 0: aralik [-2.274, 0.050], farkli esik 16/16, sabit bit 0
+  boyut 1: aralik [-4.470, 1.705], farkli esik 16/16, sabit bit 0
+  boyut 2: aralik [-1.000, 1.000], farkli esik 16/16, sabit bit 0
+  boyut 3: aralik [-1.000, 1.000], farkli esik 16/16, sabit bit 0
+  boyut 4: aralik [-3.791, 8.395], farkli esik 16/16, sabit bit 0
+  ustanin eylem dagilimi: [0.5 0.5]
+=== klasik --hidden  --bits 8 --seed 0 ===
+  "net_id": "K-lin_b8_s0",
+  "test_norm": 0.0094,
+  "sure_dk": 0.2
+=== klasik --hidden  --bits 8 --seed 1 ===
+  "net_id": "K-lin_b8_s1",
+  "test_norm": 0.0084,
+  "sure_dk": 0.2
+=== klasik --hidden  --bits 8 --seed 2 ===
+  "net_id": "K-lin_b8_s2",
+  "test_norm": 0.0077,
+  "sure_dk": 0.2
+=== klasik --hidden  --bits 8 --seed 3 ===
+  "net_id": "K-lin_b8_s3",
+  "test_norm": 0.0059,
+  "sure_dk": 0.2
+=== klasik --hidden  --bits 8 --seed 4 ===
+  "net_id": "K-lin_b8_s4",
+  "test_norm": 0.0081,
+  "sure_dk": 0.2
+=== klasik --hidden 8 --bits 8 --seed 0 ===
+  "net_id": "K-8_b8_s0",
+  "test_norm": 0.4701,
+  "sure_dk": 0.3
+=== klasik --hidden 8 --bits 8 --seed 1 ===
+  "net_id": "K-8_b8_s1",
+  "test_norm": 0.9372,
+  "sure_dk": 0.3
+=== klasik --hidden 8 --bits 8 --seed 2 ===
+  "net_id": "K-8_b8_s2",
+  "test_norm": 0.6293,
+  "sure_dk": 0.3
+=== klasik --hidden 8 --bits 8 --seed 3 ===
+  "net_id": "K-8_b8_s3",
+  "test_norm": 0.2125,
+  "sure_dk": 0.3
+=== klasik --hidden 8 --bits 8 --seed 4 ===
+  "net_id": "K-8_b8_s4",
+  "test_norm": 0.3164,
+  "sure_dk": 0.3
+=== klasik --hidden 16 --bits 8 --seed 0 ===
+  "net_id": "K-16_b8_s0",
+  "test_norm": 0.9993,
+  "sure_dk": 0.3
+=== klasik --hidden 16 --bits 8 --seed 1 ===
+  "net_id": "K-16_b8_s1",
+  "test_norm": 1.0,
+  "sure_dk": 0.3
+=== klasik --hidden 16 --bits 8 --seed 2 ===
+  "net_id": "K-16_b8_s2",
+  "test_norm": 0.9999,
+  "sure_dk": 0.3
+=== klasik --hidden 16 --bits 8 --seed 3 ===
+  "net_id": "K-16_b8_s3",
+  "test_norm": 1.0,
+  "sure_dk": 0.3
+=== klasik --hidden 16 --bits 8 --seed 4 ===
+  "net_id": "K-16_b8_s4",
+  "test_norm": 0.9998,
+  "sure_dk": 0.3
+=== klasik --hidden 32 --bits 8 --seed 0 ===
+  "net_id": "K-32_b8_s0",
+  "test_norm": 1.0003,
+  "sure_dk": 0.3
+=== klasik --hidden 32 --bits 8 --seed 1 ===
+  "net_id": "K-32_b8_s1",
+  "test_norm": 1.0004,
+  "sure_dk": 0.3
+=== klasik --hidden 32 --bits 8 --seed 2 ===
+  "net_id": "K-32_b8_s2",
+  "test_norm": 1.0002,
+  "sure_dk": 0.3
+=== klasik --hidden 32 --bits 8 --seed 3 ===
+  "net_id": "K-32_b8_s3",
+  "test_norm": 1.0001,
+  "sure_dk": 0.3
+=== klasik --hidden 32 --bits 8 --seed 4 ===
+  "net_id": "K-32_b8_s4",
+  "test_norm": 1.0004,
+  "sure_dk": 0.3
+=== klasik --hidden 16,16 --bits 8 --seed 0 ===
+  "net_id": "K-16x16_b8_s0",
+  "test_norm": 0.9999,
+  "sure_dk": 0.4
+=== klasik --hidden 16,16 --bits 8 --seed 1 ===
+  "net_id": "K-16x16_b8_s1",
+  "test_norm": 1.0001,
+  "sure_dk": 0.4
+=== klasik --hidden 16,16 --bits 8 --seed 2 ===
+  "net_id": "K-16x16_b8_s2",
+  "test_norm": 1.0002,
+  "sure_dk": 0.4
+=== klasik --hidden 16,16 --bits 8 --seed 3 ===
+  "net_id": "K-16x16_b8_s3",
+  "test_norm": 1.0001,
+  "sure_dk": 0.4
+=== klasik --hidden 16,16 --bits 8 --seed 4 ===
+  "net_id": "K-16x16_b8_s4",
+  "test_norm": 0.9998,
+  "sure_dk": 0.4
+=== klasik --hidden  --bits 4 --seed 0 ===
+  "net_id": "K-lin_b4_s0",
+  "test_norm": 0.0092,
+  "sure_dk": 0.2
+=== klasik --hidden  --bits 4 --seed 1 ===
+  "net_id": "K-lin_b4_s1",
+  "test_norm": 0.0824,
+  "sure_dk": 0.2
+=== klasik --hidden  --bits 4 --seed 2 ===
+  "net_id": "K-lin_b4_s2",
+  "test_norm": 0.0082,
+  "sure_dk": 0.2
+=== klasik --hidden  --bits 4 --seed 3 ===
+  "net_id": "K-lin_b4_s3",
+  "test_norm": 0.0049,
+  "sure_dk": 0.2
+=== klasik --hidden  --bits 4 --seed 4 ===
+  "net_id": "K-lin_b4_s4",
+  "test_norm": 0.0081,
+  "sure_dk": 0.2
+=== klasik --hidden 8 --bits 4 --seed 0 ===
+  "net_id": "K-8_b4_s0",
+  "test_norm": 0.3475,
+  "sure_dk": 0.3
+=== klasik --hidden 8 --bits 4 --seed 1 ===
+  "net_id": "K-8_b4_s1",
+  "test_norm": 0.5921,
+  "sure_dk": 0.3
+=== klasik --hidden 8 --bits 4 --seed 2 ===
+  "net_id": "K-8_b4_s2",
+  "test_norm": 0.3936,
+  "sure_dk": 0.3
+=== klasik --hidden 8 --bits 4 --seed 3 ===
+  "net_id": "K-8_b4_s3",
+  "test_norm": 0.3441,
+  "sure_dk": 0.3
+=== klasik --hidden 8 --bits 4 --seed 4 ===
+  "net_id": "K-8_b4_s4",
+  "test_norm": 0.4197,
+  "sure_dk": 0.3
+=== klasik --hidden 16 --bits 4 --seed 0 ===
+  "net_id": "K-16_b4_s0",
+  "test_norm": 0.1507,
+  "sure_dk": 0.3
+=== klasik --hidden 16 --bits 4 --seed 1 ===
+  "net_id": "K-16_b4_s1",
+  "test_norm": 0.3507,
+  "sure_dk": 0.3
+=== klasik --hidden 16 --bits 4 --seed 2 ===
+  "net_id": "K-16_b4_s2",
+  "test_norm": 0.6088,
+  "sure_dk": 0.3
+=== klasik --hidden 16 --bits 4 --seed 3 ===
+  "net_id": "K-16_b4_s3",
+  "test_norm": 0.1817,
+  "sure_dk": 0.3
+=== klasik --hidden 16 --bits 4 --seed 4 ===
+  "net_id": "K-16_b4_s4",
+  "test_norm": 0.4784,
+  "sure_dk": 0.3
+=== klasik --hidden 32 --bits 4 --seed 0 ===
+  "net_id": "K-32_b4_s0",
+  "test_norm": 0.4273,
+  "sure_dk": 0.3
+=== klasik --hidden 32 --bits 4 --seed 1 ===
+  "net_id": "K-32_b4_s1",
+  "test_norm": 0.5857,
+  "sure_dk": 0.3
+=== klasik --hidden 32 --bits 4 --seed 2 ===
+  "net_id": "K-32_b4_s2",
+  "test_norm": 0.5425,
+  "sure_dk": 0.3
+=== klasik --hidden 32 --bits 4 --seed 3 ===
+  "net_id": "K-32_b4_s3",
+  "test_norm": 0.5696,
+  "sure_dk": 0.3
+=== klasik --hidden 32 --bits 4 --seed 4 ===
+  "net_id": "K-32_b4_s4",
+  "test_norm": 0.3687,
+  "sure_dk": 0.3
+=== klasik --hidden 16,16 --bits 4 --seed 0 ===
+  "net_id": "K-16x16_b4_s0",
+  "test_norm": 0.3464,
+  "sure_dk": 0.4
+=== klasik --hidden 16,16 --bits 4 --seed 1 ===
+  "net_id": "K-16x16_b4_s1",
+  "test_norm": 0.4626,
+  "sure_dk": 0.4
+=== klasik --hidden 16,16 --bits 4 --seed 2 ===
+  "net_id": "K-16x16_b4_s2",
+  "test_norm": 0.5661,
+  "sure_dk": 0.4
+=== klasik --hidden 16,16 --bits 4 --seed 3 ===
+  "net_id": "K-16x16_b4_s3",
+  "test_norm": 0.5436,
+  "sure_dk": 0.4
+=== klasik --hidden 16,16 --bits 4 --seed 4 ===
+  "net_id": "K-16x16_b4_s4",
+  "test_norm": 0.5711,
+  "sure_dk": 0.4
+=== klasik --hidden  --bits 0 --seed 0 ===
+  "net_id": "K-lin_b0_s0",
+  "test_norm": 0.0766,
+  "sure_dk": 0.1
+=== klasik --hidden  --bits 0 --seed 1 ===
+  "net_id": "K-lin_b0_s1",
+  "test_norm": 0.1222,
+  "sure_dk": 0.1
+=== klasik --hidden  --bits 0 --seed 2 ===
+  "net_id": "K-lin_b0_s2",
+  "test_norm": 0.0303,
+  "sure_dk": 0.1
+=== klasik --hidden  --bits 0 --seed 3 ===
+  "net_id": "K-lin_b0_s3",
+  "test_norm": 0.0366,
+  "sure_dk": 0.1
+=== klasik --hidden  --bits 0 --seed 4 ===
+  "net_id": "K-lin_b0_s4",
+  "test_norm": 0.1967,
+  "sure_dk": 0.1
+=== klasik --hidden 8 --bits 0 --seed 0 ===
+  "net_id": "K-8_b0_s0",
+  "test_norm": 0.9995,
+  "sure_dk": 0.2
+=== klasik --hidden 8 --bits 0 --seed 1 ===
+  "net_id": "K-8_b0_s1",
+  "test_norm": 1.0,
+  "sure_dk": 0.2
+=== klasik --hidden 8 --bits 0 --seed 2 ===
+  "net_id": "K-8_b0_s2",
+  "test_norm": 1.0001,
+  "sure_dk": 0.2
+=== klasik --hidden 8 --bits 0 --seed 3 ===
+  "net_id": "K-8_b0_s3",
+  "test_norm": 0.9011,
+  "sure_dk": 0.2
+=== klasik --hidden 8 --bits 0 --seed 4 ===
+  "net_id": "K-8_b0_s4",
+  "test_norm": 0.9829,
+  "sure_dk": 0.2
+=== klasik --hidden 16 --bits 0 --seed 0 ===
+  "net_id": "K-16_b0_s0",
+  "test_norm": 1.0,
+  "sure_dk": 0.2
+=== klasik --hidden 16 --bits 0 --seed 1 ===
+  "net_id": "K-16_b0_s1",
+  "test_norm": 1.0003,
+  "sure_dk": 0.2
+=== klasik --hidden 16 --bits 0 --seed 2 ===
+  "net_id": "K-16_b0_s2",
+  "test_norm": 1.0001,
+  "sure_dk": 0.2
+=== klasik --hidden 16 --bits 0 --seed 3 ===
+  "net_id": "K-16_b0_s3",
+  "test_norm": 1.0,
+  "sure_dk": 0.2
+=== klasik --hidden 16 --bits 0 --seed 4 ===
+  "net_id": "K-16_b0_s4",
+  "test_norm": 1.0001,
+  "sure_dk": 0.2
+=== klasik --hidden 32 --bits 0 --seed 0 ===
+  "net_id": "K-32_b0_s0",
+  "test_norm": 1.0,
+  "sure_dk": 0.2
+=== klasik --hidden 32 --bits 0 --seed 1 ===
+  "net_id": "K-32_b0_s1",
+  "test_norm": 1.0,
+  "sure_dk": 0.2
+=== klasik --hidden 32 --bits 0 --seed 2 ===
+  "net_id": "K-32_b0_s2",
+  "test_norm": 1.0002,
+  "sure_dk": 0.2
+=== klasik --hidden 32 --bits 0 --seed 3 ===
+  "net_id": "K-32_b0_s3",
+  "test_norm": 1.0,
+  "sure_dk": 0.2
+=== klasik --hidden 32 --bits 0 --seed 4 ===
+  "net_id": "K-32_b0_s4",
+  "test_norm": 1.0,
+  "sure_dk": 0.2
+=== klasik --hidden 16,16 --bits 0 --seed 0 ===
+  "net_id": "K-16x16_b0_s0",
+  "test_norm": 0.9999,
+  "sure_dk": 0.2
+=== klasik --hidden 16,16 --bits 0 --seed 1 ===
+  "net_id": "K-16x16_b0_s1",
+  "test_norm": 1.0001,
+  "sure_dk": 0.2
+=== klasik --hidden 16,16 --bits 0 --seed 2 ===
+  "net_id": "K-16x16_b0_s2",
+  "test_norm": 1.0003,
+  "sure_dk": 0.2
+=== klasik --hidden 16,16 --bits 0 --seed 3 ===
+  "net_id": "K-16x16_b0_s3",
+  "test_norm": 1.0001,
+  "sure_dk": 0.2
+=== klasik --hidden 16,16 --bits 0 --seed 4 ===
+  "net_id": "K-16x16_b0_s4",
+  "test_norm": 1.0,
+  "sure_dk": 0.2
+3. KLASIK BITTI
+=== kapi 2x64 tau 2 tohum 0 ===
+  "net_id": "G-2x64_k16_tau2_s0",
+  "test_norm": -0.003,
+  "sure_dk": 0.3
+=== kapi 2x64 tau 2 tohum 1 ===
+  "net_id": "G-2x64_k16_tau2_s1",
+  "test_norm": 0.1115,
+  "sure_dk": 0.3
+=== kapi 2x64 tau 2 tohum 2 ===
+  "net_id": "G-2x64_k16_tau2_s2",
+  "test_norm": -0.0142,
+  "sure_dk": 0.3
+=== kapi 2x64 tau 4 tohum 0 ===
+  "net_id": "G-2x64_k16_tau4_s0",
+  "test_norm": -0.0142,
+  "sure_dk": 0.3
+=== kapi 2x64 tau 4 tohum 1 ===
+  "net_id": "G-2x64_k16_tau4_s1",
+  "test_norm": -0.0147,
+  "sure_dk": 0.3
+=== kapi 2x64 tau 4 tohum 2 ===
+  "net_id": "G-2x64_k16_tau4_s2",
+  "test_norm": -0.0142,
+  "sure_dk": 0.4
+=== kapi 2x64 tau 8 tohum 0 ===
+  "net_id": "G-2x64_k16_tau8_s0",
+  "test_norm": -0.0151,
+  "sure_dk": 0.3
+=== kapi 2x64 tau 8 tohum 1 ===
+  "net_id": "G-2x64_k16_tau8_s1",
+  "test_norm": -0.015,
+  "sure_dk": 0.3
+=== kapi 2x64 tau 8 tohum 2 ===
+  "net_id": "G-2x64_k16_tau8_s2",
+  "test_norm": -0.0151,
+  "sure_dk": 0.3
+=== kapi 2x128 tau 2 tohum 0 ===
+  "net_id": "G-2x128_k16_tau2_s0",
+  "test_norm": 0.5263,
+  "sure_dk": 0.4
+=== kapi 2x128 tau 2 tohum 1 ===
+  "net_id": "G-2x128_k16_tau2_s1",
+  "test_norm": 0.2984,
+  "sure_dk": 0.3
+=== kapi 2x128 tau 2 tohum 2 ===
+  "net_id": "G-2x128_k16_tau2_s2",
+  "test_norm": 0.5337,
+  "sure_dk": 0.4
+=== kapi 2x128 tau 4 tohum 0 ===
+  "net_id": "G-2x128_k16_tau4_s0",
+  "test_norm": 0.5491,
+  "sure_dk": 0.3
+=== kapi 2x128 tau 4 tohum 1 ===
+  "net_id": "G-2x128_k16_tau4_s1",
+  "test_norm": 0.2703,
+  "sure_dk": 0.3
+=== kapi 2x128 tau 4 tohum 2 ===
+  "net_id": "G-2x128_k16_tau4_s2",
+  "test_norm": 0.4344,
+  "sure_dk": 0.3
+=== kapi 2x128 tau 8 tohum 0 ===
+  "net_id": "G-2x128_k16_tau8_s0",
+  "test_norm": -0.0141,
+  "sure_dk": 0.4
+=== kapi 2x128 tau 8 tohum 1 ===
+  "net_id": "G-2x128_k16_tau8_s1",
+  "test_norm": -0.0147,
+  "sure_dk": 0.4
+=== kapi 2x128 tau 8 tohum 2 ===
+  "net_id": "G-2x128_k16_tau8_s2",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 4 tohum 0 ===
+  "net_id": "G-2x256_k16_tau4_s0",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 4 tohum 1 ===
+  "net_id": "G-2x256_k16_tau4_s1",
+  "test_norm": 0.358,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 4 tohum 2 ===
+  "net_id": "G-2x256_k16_tau4_s2",
+  "test_norm": 0.371,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 8 tohum 0 ===
+  "net_id": "G-2x256_k16_tau8_s0",
+  "test_norm": 0.4971,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 8 tohum 1 ===
+  "net_id": "G-2x256_k16_tau8_s1",
+  "test_norm": 0.0447,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 8 tohum 2 ===
+  "net_id": "G-2x256_k16_tau8_s2",
+  "test_norm": 0.4609,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 16 tohum 0 ===
+  "net_id": "G-2x256_k16_tau16_s0",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 16 tohum 1 ===
+  "net_id": "G-2x256_k16_tau16_s1",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 16 tohum 2 ===
+  "net_id": "G-2x256_k16_tau16_s2",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 4 tohum 0 ===
+  "net_id": "G-2x512_k16_tau4_s0",
+  "test_norm": 0.4797,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 4 tohum 1 ===
+  "net_id": "G-2x512_k16_tau4_s1",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 4 tohum 2 ===
+  "net_id": "G-2x512_k16_tau4_s2",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 8 tohum 0 ===
+  "net_id": "G-2x512_k16_tau8_s0",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 8 tohum 1 ===
+  "net_id": "G-2x512_k16_tau8_s1",
+  "test_norm": 0.4597,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 8 tohum 2 ===
+  "net_id": "G-2x512_k16_tau8_s2",
+  "test_norm": 0.3465,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 16 tohum 0 ===
+  "net_id": "G-2x512_k16_tau16_s0",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 16 tohum 1 ===
+  "net_id": "G-2x512_k16_tau16_s1",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 16 tohum 2 ===
+  "net_id": "G-2x512_k16_tau16_s2",
+  "test_norm": 0.1788,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 8 tohum 0 ===
+  "net_id": "G-2x1024_k16_tau8_s0",
+  "test_norm": 0.044,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 8 tohum 1 ===
+  "net_id": "G-2x1024_k16_tau8_s1",
+  "test_norm": 0.356,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 8 tohum 2 ===
+  "net_id": "G-2x1024_k16_tau8_s2",
+  "test_norm": 0.0516,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 16 tohum 0 ===
+  "net_id": "G-2x1024_k16_tau16_s0",
+  "test_norm": 0.4975,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 16 tohum 1 ===
+  "net_id": "G-2x1024_k16_tau16_s1",
+  "test_norm": 0.3079,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 16 tohum 2 ===
+  "net_id": "G-2x1024_k16_tau16_s2",
+  "test_norm": 0.511,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 32 tohum 0 ===
+  "net_id": "G-2x1024_k16_tau32_s0",
+  "test_norm": 0.3469,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 32 tohum 1 ===
+  "net_id": "G-2x1024_k16_tau32_s1",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 32 tohum 2 ===
+  "net_id": "G-2x1024_k16_tau32_s2",
+  "test_norm": -0.0141,
+  "sure_dk": 0.3
+Secilen tau (secim kumesi):
+64 2
+128 2
+256 8
+512 8
+1024 16
+=== kapi 2x64 tau 2 tohum 3 ===
+  "net_id": "G-2x64_k16_tau2_s3",
+  "test_norm": -0.0107,
+  "sure_dk": 0.3
+=== kapi 2x64 tau 2 tohum 4 ===
+  "net_id": "G-2x64_k16_tau2_s4",
+  "test_norm": 0.0228,
+  "sure_dk": 0.3
+=== kapi 2x128 tau 2 tohum 3 ===
+  "net_id": "G-2x128_k16_tau2_s3",
+  "test_norm": 0.5094,
+  "sure_dk": 0.3
+=== kapi 2x128 tau 2 tohum 4 ===
+  "net_id": "G-2x128_k16_tau2_s4",
+  "test_norm": 0.1503,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 8 tohum 3 ===
+  "net_id": "G-2x256_k16_tau8_s3",
+  "test_norm": 0.3784,
+  "sure_dk": 0.3
+=== kapi 2x256 tau 8 tohum 4 ===
+  "net_id": "G-2x256_k16_tau8_s4",
+  "test_norm": 0.2262,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 8 tohum 3 ===
+  "net_id": "G-2x512_k16_tau8_s3",
+  "test_norm": 0.1299,
+  "sure_dk": 0.3
+=== kapi 2x512 tau 8 tohum 4 ===
+  "net_id": "G-2x512_k16_tau8_s4",
+  "test_norm": 0.1651,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 16 tohum 3 ===
+  "net_id": "G-2x1024_k16_tau16_s3",
+  "test_norm": 0.4888,
+  "sure_dk": 0.3
+=== kapi 2x1024 tau 16 tohum 4 ===
+  "net_id": "G-2x1024_k16_tau16_s4",
+  "test_norm": 0.4911,
+  "sure_dk": 0.4
+Swing-up (CartPoleSwingUp-v0), usta R 445.6, rastgele 14.9; test tohumlari 20000-20099
+
+Klasik ogrenciler (5 tohum):
+ag        bit  MAC   test ort   min    0.90'i gecen
+lin       8    10    0.0079   0.0059  0/5
+lin       4    10    0.0226   0.0049  0/5
+lin       float10    0.0925   0.0303  0/5
+8         8    56    0.5131   0.2125  1/5
+8         4    56    0.4194   0.3441  0/5
+8         float56    0.9767   0.9011  5/5
+16        8    112   0.9998   0.9993  5/5
+16        4    112   0.3541   0.1507  0/5
+16        float112   1.0001   1.0000  5/5
+32        8    224   1.0003   1.0001  5/5
+32        4    224   0.4988   0.3687  0/5
+32        float224   1.0000   1.0000  5/5
+16x16     8    368   1.0000   0.9998  5/5
+16x16     4    368   0.4980   0.3464  0/5
+16x16     float368   1.0001   0.9999  5/5
+
+Kapi aglari (K=16, W=3, tau secim kumesiyle):
+ag       tau  tohum  test ort   min    0.90'i gecen  kullanilan kapi (ort)
+2x64        2  5      0.0213   -0.0142  0/5           125
+2x128       2  5      0.4036   0.1503  0/5           254
+2x256       8  5      0.3215   0.0447  0/5           504
+2x512       8  5      0.2174   -0.0141  0/5           1005
+2x1024     16  5      0.4593   0.3079  0/5           2019
+
+Yeten en kucuk kapi agi: yok (2x1024'e kadar)
+SONUC: GECTI
+The following paths are ignored by one of your .gitignore files:
+data/experts
+data/states
+hint: Use -f if you really want to add them.
+hint: Turn this message off by running
+hint: "git config advice.addIgnoredFile false"

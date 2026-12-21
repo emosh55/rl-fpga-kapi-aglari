@@ -1,0 +1,10 @@
+# gen/check_hil_newlib.py, GPU makinesi, 2026-11-23 ~11:25 (TR), commit 2204cdc
+libm: newlib
+  k_sin.c: 2482 bayt, sha256 fb43493e9b0b882f...
+  k_cos.c: 3079 bayt, sha256 f0e70a8ac9e9fffc...
+kartin farkli bildirdigi bolumler (son ek, bolum): [('', 81), ('_lin4', 8), ('_lin4', 66)]
+data/nets/cartpole_G-2x128_k16_tau8_s0.json: Python (numpy) ile ayni son durum 99/100; kartin farkli bildirdigi 1 bolumden onaltiligi birebir tutan 1 [81]; karttaki 100 bolumun hepsi tutuyor: EVET
+data/nets/cartpole_G-2x32_k16_tau3_s0.json: Python (numpy) ile ayni son durum 100/100; kartin farkli bildirdigi 0 bolumden onaltiligi birebir tutan 0 []; karttaki 100 bolumun hepsi tutuyor: EVET
+cartpole_K-lin_b0_s0 (float): Python (numpy) ile ayni son durum 100/100; kartin farkli bildirdigi 0 bolumden onaltiligi birebir tutan 0 []; karttaki 100 bolumun hepsi tutuyor: EVET
+cartpole_K-lin_b4_s0 (4 bit): Python (numpy) ile ayni son durum 98/100; kartin farkli bildirdigi 2 bolumden onaltiligi birebir tutan 2 [8, 66]; karttaki 100 bolumun hepsi tutuyor: EVET
+SONUC: newlib cos/sin ile kartin 3 farkli son durumundan 3 tanesi birebir uretildi; 400 bolumun hepsi kartla ayni: EVET -> fark libm kaynakli, DOGRULANDI

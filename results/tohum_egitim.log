@@ -1,0 +1,505 @@
+nohup: ignoring input
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.361, 'secim_ayrik': 370.98, 'secim_yumusak': 359.79, 'secim_ayrik_norm': np.float64(0.7302)}
+{'tur': 1, 'veri': 57097, 'kayip': 0.4008, 'secim_ayrik': 284.12, 'secim_yumusak': 183.13, 'secim_ayrik_norm': np.float64(0.5486)}
+{'tur': 2, 'veri': 63725, 'kayip': 0.3872, 'secim_ayrik': 108.23, 'secim_yumusak': 157.13, 'secim_ayrik_norm': np.float64(0.1808)}
+{'tur': 3, 'veri': 65940, 'kayip': 0.3959, 'secim_ayrik': 120.45, 'secim_yumusak': 182.88, 'secim_ayrik_norm': np.float64(0.2064)}
+{'tur': 4, 'veri': 67621, 'kayip': 0.3791, 'secim_ayrik': 268.22, 'secim_yumusak': 199.43, 'secim_ayrik_norm': np.float64(0.5153)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x32_k16_tau4_s1",
+  "commit": "77f547c",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 32,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 360.43,
+  "test_R_std": 160.95876832282232,
+  "test_norm": 0.7082,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.7302,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.3482, 'secim_ayrik': 407.63, 'secim_yumusak': 477.78, 'secim_ayrik_norm': np.float64(0.8069)}
+{'tur': 1, 'veri': 57784, 'kayip': 0.3547, 'secim_ayrik': 357.08, 'secim_yumusak': 312.39, 'secim_ayrik_norm': np.float64(0.7012)}
+{'tur': 2, 'veri': 65043, 'kayip': 0.3724, 'secim_ayrik': 335.18, 'secim_yumusak': 235.6, 'secim_ayrik_norm': np.float64(0.6554)}
+{'tur': 3, 'veri': 71289, 'kayip': 0.4042, 'secim_ayrik': 210.15, 'secim_yumusak': 173.93, 'secim_ayrik_norm': np.float64(0.3939)}
+{'tur': 4, 'veri': 75366, 'kayip': 0.3901, 'secim_ayrik': 269.9, 'secim_yumusak': 188.34, 'secim_ayrik_norm': np.float64(0.5189)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x64_k16_tau6_s1",
+  "commit": "77f547c",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 6.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 361.96,
+  "test_R_std": 148.61614447966275,
+  "test_norm": 0.7114,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.8069,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.312, 'secim_ayrik': 488.76, 'secim_yumusak': 489.19, 'secim_ayrik_norm': np.float64(0.9765)}
+{'tur': 1, 'veri': 59491, 'kayip': 0.3116, 'secim_ayrik': 403.25, 'secim_yumusak': 466.8, 'secim_ayrik_norm': np.float64(0.7977)}
+{'tur': 2, 'veri': 66002, 'kayip': 0.3182, 'secim_ayrik': 434.28, 'secim_yumusak': 416.93, 'secim_ayrik_norm': np.float64(0.8626)}
+{'tur': 3, 'veri': 73461, 'kayip': 0.3739, 'secim_ayrik': 455.12, 'secim_yumusak': 457.65, 'secim_ayrik_norm': np.float64(0.9062)}
+{'tur': 4, 'veri': 81375, 'kayip': 0.3263, 'secim_ayrik': 367.96, 'secim_yumusak': 417.11, 'secim_ayrik_norm': np.float64(0.7239)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x512_k16_tau16_s1",
+  "commit": "77f547c",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 16.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 482.96,
+  "test_R_std": 44.55264750831313,
+  "test_norm": 0.9644,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9765,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.3074, 'secim_ayrik': 500.0, 'secim_yumusak': 492.28, 'secim_ayrik_norm': np.float64(1.0)}
+{'tur': 1, 'veri': 60000, 'kayip': 0.3052, 'secim_ayrik': 457.09, 'secim_yumusak': 440.86, 'secim_ayrik_norm': np.float64(0.9103)}
+{'tur': 2, 'veri': 68811, 'kayip': 0.3079, 'secim_ayrik': 404.98, 'secim_yumusak': 444.34, 'secim_ayrik_norm': np.float64(0.8013)}
+{'tur': 3, 'veri': 77682, 'kayip': 0.2752, 'secim_ayrik': 450.04, 'secim_yumusak': 460.91, 'secim_ayrik_norm': np.float64(0.8955)}
+{'tur': 4, 'veri': 86047, 'kayip': 0.3435, 'secim_ayrik': 398.97, 'secim_yumusak': 389.22, 'secim_ayrik_norm': np.float64(0.7887)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x1024_k16_tau23_s1",
+  "commit": "77f547c",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 23.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 497.02,
+  "test_R_std": 15.224309508151759,
+  "test_norm": 0.9938,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 1.0,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2597, 'secim_ayrik': -83.81, 'secim_yumusak': -85.2, 'secim_ayrik_norm': np.float64(0.9669)}
+{'tur': 1, 'veri': 51546, 'kayip': 0.2625, 'secim_ayrik': -84.38, 'secim_yumusak': -86.86, 'secim_ayrik_norm': np.float64(0.9656)}
+{'tur': 2, 'veri': 53179, 'kayip': 0.2671, 'secim_ayrik': -81.01, 'secim_yumusak': -84.7, 'secim_ayrik_norm': np.float64(0.9735)}
+{'tur': 3, 'veri': 54728, 'kayip': 0.2634, 'secim_ayrik': -81.01, 'secim_yumusak': -86.86, 'secim_ayrik_norm': np.float64(0.9735)}
+{'tur': 4, 'veri': 56403, 'kayip': 0.2425, 'secim_ayrik': -81.01, 'secim_yumusak': -84.7, 'secim_ayrik_norm': np.float64(0.9735)}
+{
+  "task": "Acrobot-v1",
+  "net_id": "G-2x64_k16_tau5_s1",
+  "commit": "77f547c",
+  "args": {
+    "task": "Acrobot-v1",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 5.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": -79.14,
+  "test_R_std": 21.07511328557927,
+  "test_norm": 0.9778,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9669,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.0932, 'secim_ayrik': -75.7, 'secim_yumusak': -78.13, 'secim_ayrik_norm': np.float64(0.9858)}
+{'tur': 1, 'veri': 51635, 'kayip': 0.098, 'secim_ayrik': -79.86, 'secim_yumusak': -76.52, 'secim_ayrik_norm': np.float64(0.9761)}
+{'tur': 2, 'veri': 53249, 'kayip': 0.0992, 'secim_ayrik': -75.2, 'secim_yumusak': -76.33, 'secim_ayrik_norm': np.float64(0.987)}
+{'tur': 3, 'veri': 54753, 'kayip': 0.0805, 'secim_ayrik': -75.76, 'secim_yumusak': -76.33, 'secim_ayrik_norm': np.float64(0.9857)}
+{'tur': 4, 'veri': 56408, 'kayip': 0.1065, 'secim_ayrik': -76.76, 'secim_yumusak': -76.79, 'secim_ayrik_norm': np.float64(0.9833)}
+{
+  "task": "Acrobot-v1",
+  "net_id": "G-2x512_k16_tau13_s1",
+  "commit": "77f547c",
+  "args": {
+    "task": "Acrobot-v1",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 13.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": -74.48,
+  "test_R_std": 17.50627316135562,
+  "test_norm": 0.9887,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9858,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.0737, 'secim_ayrik': -77.07, 'secim_yumusak': -73.91, 'secim_ayrik_norm': np.float64(0.9826)}
+{'tur': 1, 'veri': 51605, 'kayip': 0.085, 'secim_ayrik': -77.28, 'secim_yumusak': -73.57, 'secim_ayrik_norm': np.float64(0.9821)}
+{'tur': 2, 'veri': 53197, 'kayip': 0.0747, 'secim_ayrik': -73.37, 'secim_yumusak': -73.28, 'secim_ayrik_norm': np.float64(0.9912)}
+{'tur': 3, 'veri': 54696, 'kayip': 0.0969, 'secim_ayrik': -73.53, 'secim_yumusak': -73.28, 'secim_ayrik_norm': np.float64(0.9909)}
+{'tur': 4, 'veri': 56195, 'kayip': 0.0745, 'secim_ayrik': -72.93, 'secim_yumusak': -73.28, 'secim_ayrik_norm': np.float64(0.9923)}
+{
+  "task": "Acrobot-v1",
+  "net_id": "G-2x1024_k16_tau18_s1",
+  "commit": "77f547c",
+  "args": {
+    "task": "Acrobot-v1",
+    "expert_seed": 0,
+    "seed": 1,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 18.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 4,
+  "test_R": -70.73,
+  "test_R_std": 9.847695161813244,
+  "test_norm": 0.9974,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9826,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.4029, 'secim_ayrik': 349.27, 'secim_yumusak': 364.86, 'secim_ayrik_norm': np.float64(0.6848)}
+{'tur': 1, 'veri': 56526, 'kayip': 0.3928, 'secim_ayrik': 329.3, 'secim_yumusak': 191.98, 'secim_ayrik_norm': np.float64(0.6431)}
+{'tur': 2, 'veri': 63530, 'kayip': 0.4187, 'secim_ayrik': 213.94, 'secim_yumusak': 157.11, 'secim_ayrik_norm': np.float64(0.4018)}
+{'tur': 3, 'veri': 67457, 'kayip': 0.4246, 'secim_ayrik': 267.6, 'secim_yumusak': 167.33, 'secim_ayrik_norm': np.float64(0.5141)}
+{'tur': 4, 'veri': 70886, 'kayip': 0.4245, 'secim_ayrik': 225.55, 'secim_yumusak': 183.8, 'secim_ayrik_norm': np.float64(0.4261)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x32_k16_tau4_s2",
+  "commit": "77f547c",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 32,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 344.31,
+  "test_R_std": 157.20316122775648,
+  "test_norm": 0.6745,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.6848,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.3831, 'secim_ayrik': 393.56, 'secim_yumusak': 410.33, 'secim_ayrik_norm': np.float64(0.7774)}
+{'tur': 1, 'veri': 58249, 'kayip': 0.3853, 'secim_ayrik': 291.05, 'secim_yumusak': 302.84, 'secim_ayrik_norm': np.float64(0.5631)}
+{'tur': 2, 'veri': 64200, 'kayip': 0.3805, 'secim_ayrik': 237.89, 'secim_yumusak': 218.76, 'secim_ayrik_norm': np.float64(0.4519)}
+{'tur': 3, 'veri': 68643, 'kayip': 0.4408, 'secim_ayrik': 209.21, 'secim_yumusak': 209.01, 'secim_ayrik_norm': np.float64(0.392)}
+{'tur': 4, 'veri': 72489, 'kayip': 0.4049, 'secim_ayrik': 274.09, 'secim_yumusak': 246.89, 'secim_ayrik_norm': np.float64(0.5276)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x64_k16_tau6_s2",
+  "commit": "77f547c",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 6.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 379.24,
+  "test_R_std": 138.06448638226993,
+  "test_norm": 0.7475,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.7774,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.342, 'secim_ayrik': 487.73, 'secim_yumusak': 488.16, 'secim_ayrik_norm': np.float64(0.9743)}
+{'tur': 1, 'veri': 59739, 'kayip': 0.3332, 'secim_ayrik': 459.2, 'secim_yumusak': 455.84, 'secim_ayrik_norm': np.float64(0.9147)}
+{'tur': 2, 'veri': 68731, 'kayip': 0.2869, 'secim_ayrik': 444.06, 'secim_yumusak': 434.46, 'secim_ayrik_norm': np.float64(0.883)}
+{'tur': 3, 'veri': 77787, 'kayip': 0.3652, 'secim_ayrik': 424.02, 'secim_yumusak': 469.25, 'secim_ayrik_norm': np.float64(0.8411)}
+{'tur': 4, 'veri': 85332, 'kayip': 0.3511, 'secim_ayrik': 471.2, 'secim_yumusak': 478.71, 'secim_ayrik_norm': np.float64(0.9398)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x512_k16_tau16_s2",
+  "commit": "77f547c",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 16.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 482.32,
+  "test_R_std": 43.19395328052296,
+  "test_norm": 0.963,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9743,
+  "sure_dk": 0.4
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.3383, 'secim_ayrik': 499.6, 'secim_yumusak': 485.13, 'secim_ayrik_norm': np.float64(0.9992)}
+{'tur': 1, 'veri': 60000, 'kayip': 0.2907, 'secim_ayrik': 473.63, 'secim_yumusak': 453.71, 'secim_ayrik_norm': np.float64(0.9449)}
+{'tur': 2, 'veri': 69506, 'kayip': 0.2976, 'secim_ayrik': 358.23, 'secim_yumusak': 363.23, 'secim_ayrik_norm': np.float64(0.7036)}
+{'tur': 3, 'veri': 76048, 'kayip': 0.3331, 'secim_ayrik': 473.16, 'secim_yumusak': 468.32, 'secim_ayrik_norm': np.float64(0.9439)}
+{'tur': 4, 'veri': 84753, 'kayip': 0.3614, 'secim_ayrik': 437.08, 'secim_yumusak': 453.38, 'secim_ayrik_norm': np.float64(0.8684)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x1024_k16_tau23_s2",
+  "commit": "77f547c",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 23.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 500.0,
+  "test_R_std": 0.0,
+  "test_norm": 1.0,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9992,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.296, 'secim_ayrik': -83.62, 'secim_yumusak': -85.67, 'secim_ayrik_norm': np.float64(0.9674)}
+{'tur': 1, 'veri': 51559, 'kayip': 0.2647, 'secim_ayrik': -84.38, 'secim_yumusak': -84.7, 'secim_ayrik_norm': np.float64(0.9656)}
+{'tur': 2, 'veri': 53192, 'kayip': 0.2643, 'secim_ayrik': -84.38, 'secim_yumusak': -86.86, 'secim_ayrik_norm': np.float64(0.9656)}
+{'tur': 3, 'veri': 54703, 'kayip': 0.2512, 'secim_ayrik': -84.38, 'secim_yumusak': -86.86, 'secim_ayrik_norm': np.float64(0.9656)}
+{'tur': 4, 'veri': 56443, 'kayip': 0.2588, 'secim_ayrik': -84.38, 'secim_yumusak': -86.86, 'secim_ayrik_norm': np.float64(0.9656)}
+{
+  "task": "Acrobot-v1",
+  "net_id": "G-2x64_k16_tau5_s2",
+  "commit": "77f547c",
+  "args": {
+    "task": "Acrobot-v1",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 5.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": -84.48,
+  "test_R_std": 46.16437587577677,
+  "test_norm": 0.9654,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9674,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.1209, 'secim_ayrik': -76.44, 'secim_yumusak': -76.65, 'secim_ayrik_norm': np.float64(0.9841)}
+{'tur': 1, 'veri': 51587, 'kayip': 0.0892, 'secim_ayrik': -76.69, 'secim_yumusak': -76.64, 'secim_ayrik_norm': np.float64(0.9835)}
+{'tur': 2, 'veri': 53213, 'kayip': 0.1028, 'secim_ayrik': -77.96, 'secim_yumusak': -77.94, 'secim_ayrik_norm': np.float64(0.9806)}
+{'tur': 3, 'veri': 54771, 'kayip': 0.0927, 'secim_ayrik': -80.04, 'secim_yumusak': -77.23, 'secim_ayrik_norm': np.float64(0.9757)}
+{'tur': 4, 'veri': 56337, 'kayip': 0.1001, 'secim_ayrik': -77.64, 'secim_yumusak': -77.59, 'secim_ayrik_norm': np.float64(0.9813)}
+{
+  "task": "Acrobot-v1",
+  "net_id": "G-2x512_k16_tau13_s2",
+  "commit": "77f547c",
+  "args": {
+    "task": "Acrobot-v1",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 13.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": -74.05,
+  "test_R_std": 14.796874670010558,
+  "test_norm": 0.9897,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9841,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.0986, 'secim_ayrik': -75.71, 'secim_yumusak': -74.19, 'secim_ayrik_norm': np.float64(0.9858)}
+{'tur': 1, 'veri': 51525, 'kayip': 0.0824, 'secim_ayrik': -73.42, 'secim_yumusak': -74.18, 'secim_ayrik_norm': np.float64(0.9911)}
+{'tur': 2, 'veri': 52933, 'kayip': 0.0953, 'secim_ayrik': -72.45, 'secim_yumusak': -73.38, 'secim_ayrik_norm': np.float64(0.9934)}
+{'tur': 3, 'veri': 54400, 'kayip': 0.0827, 'secim_ayrik': -73.87, 'secim_yumusak': -73.28, 'secim_ayrik_norm': np.float64(0.9901)}
+{'tur': 4, 'veri': 55932, 'kayip': 0.0767, 'secim_ayrik': -73.5, 'secim_yumusak': -73.89, 'secim_ayrik_norm': np.float64(0.9909)}
+{
+  "task": "Acrobot-v1",
+  "net_id": "G-2x1024_k16_tau18_s2",
+  "commit": "77f547c",
+  "args": {
+    "task": "Acrobot-v1",
+    "expert_seed": 0,
+    "seed": 2,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 18.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": -71.21,
+  "test_R_std": 10.054148397552126,
+  "test_norm": 0.9963,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9858,
+  "sure_dk": 0.3
+}

@@ -1,0 +1,19 @@
+Pendubot 6 Nm dayaniklilik (train/pendubot_saglam.py): RealAIGym robustness_v2 olcutleri ve puani; aglar pendubot_t6r (rastgele bozulmali ortamda egitildi, train/pendubot_dr.py)
+Her hucre tohum ortalamasi (usta: tek); genel = 6 olcutun ortalamasi; nominal = bozulmasiz x0 = 0 bolumu basarili
+
+Kontrol 100 Hz (egitim ve kart hizi)
+ag             tohum  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+usta               1     1/1      0.676     0.476     1.000     1.000     0.619     0.780   0.759  0.759
+K-64_b8_m          5     3/5      0.365     0.295     0.581     0.524     0.514     0.516   0.466  0.300
+K-32x32_b8_m       5     3/5      0.509     0.429     0.848     0.648     0.495     0.632   0.593  0.480
+K-64x64_b8_m       5     5/5      0.590     0.486     0.981     0.876     0.533     0.680   0.691  0.614
+K-64_b0            5     5/5      0.646     0.419     1.000     0.981     0.600     0.768   0.736  0.720
+
+Kontrol 500 Hz (paket gibi her benzetim adiminda cagri)
+ag             tohum  nominal     model olcum_gur tork_guru tork_tepk   gecikme     darbe   genel    min
+usta               1     1/1      0.214     0.571     0.571     0.429     0.619     0.300   0.451  0.451
+K-64_b8_m          5     0/5      0.065     0.086     0.019     0.048     0.533     0.092   0.140  0.097
+K-32x32_b8_m       5     0/5      0.149     0.362     0.095     0.210     0.619     0.184   0.270  0.180
+K-64x64_b8_m       5     2/5      0.202     0.448     0.190     0.295     0.533     0.204   0.312  0.217
+K-64_b0            5     0/5      0.110     0.457     0.057     0.095     0.571     0.056   0.224  0.207
+

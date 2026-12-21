@@ -1,0 +1,19 @@
+{
+ "m1": 0.5234602302310271,
+ "m2": 0.6255677234174437,
+ "l1": 0.2,
+ "l2": 0.3,
+ "r1": 0.2,
+ "r2": 0.25569305436052964,
+ "I1": 0.031887199591513114,
+ "I2": 0.05086984812807257,
+ "b1": 0.0,
+ "b2": 0.0,
+ "cf1": 0.0,
+ "cf2": 0.0,
+ "g": 9.81,
+ "Ir": 0.0,
+ "gr": 6.0,
+ "tmax": 10.0,
+ "kaynak": "double_pendulum 1e8544e: data/system_identification/identified_parameters/design_C.1/model_1.1/model_parameters.yml"
+}

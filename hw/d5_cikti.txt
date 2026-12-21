@@ -1,0 +1,122 @@
+== 1. translation_table.S (standalone BSP): every .rept row + its .word
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\ARMv8\32bit\platform\ZynqMP\translation_table.S
+81: .rept	DDR_REG			/* DDR Cacheable */
+      .word	SECT + 0x15de6		/* S=b1 TEX=b101 AP=b11, Domain=b1111, C=b0, B=b1 */
+86: .rept	UNDEF_REG		/* unassigned/reserved */
+      /* Generates a translation fault if accessed */
+92: .rept	0x0200			/* 0x80000000 - 0x9fffffff (FPGA slave0) */
+      .word	SECT + 0xc02		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+97: .rept	0x0200			/* 0xA0000000 - 0xbfffffff (FPGA slave1) */
+      .word	SECT + 0xc02		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+102: .rept	0x0200			/* 0xc0000000 - 0xdfffffff (OSPI IOU)*/
+      .word	SECT + 0xc06		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+107: .rept	0x0100			/* 0xe0000000 - 0xefffffff (Lower PCIe)*/
+      .word	SECT + 0xc06		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+112: .rept	0x80			/* 0xf0000000 - 0xf7ffffff (unassigned/reserved).
+      * Generates a translation fault if accessed */
+118: .rept	0x10			/* 0xf8000000 - 0xf8ffffff (STM Coresight) */
+      .word	SECT + 0xc06		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+123: .rept	0x1			/* 0xf9000000 - 0xf90fffff (RPU_A53_GIC) */
+      .word	SECT + 0xc06		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+128: .rept	0x3f			/* 0xf9100000 - 0xfcffffff (reserved).*/
+      .word	SECT + 0x0		/* S=b0 TEX=b000 AP=b00, Domain=b0, C=b0, B=b0 */
+133: .rept	0x10			/* 0xfd000000 - 0xfdffffff (FPS Slaves) */
+      .word	SECT + 0xc06		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+138: .rept	0x1C			/* 0xfe0000000 - 0xfeffffff (LPS Slaves) */
+      .word	SECT + 0xc06		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+143: .rept	0x2			/* 0xffc000000 - 0xffdfffff (CSU and PMU) */
+      .word	SECT + 0xc06		/* S=b0 TEX=b000 AP=b11, Domain=b0, C=b0, B=b1 */
+148: .rept	0x02			/* 0xffe00000 - 0xffffffff (TCM and OCM Cacheable) */
+      .word	SECT + 0x15de6		/* S=b1 TEX=b101 AP=b11, Domain=b1111, C=b0, B=b1 */
+== 2. xparameters (standalone BSP): FREQ lines
+C:\fpga\vitis_ws\arty_ps\export\arty_ps\sw\standalone_ps7_cortexa9_0\include\xparameters.h
+#define XPAR_QSPI_CLOCK_FREQ 0xbebc200
+#define XPAR_XQSPIPS_0_CLOCK_FREQ 0xbebc200
+#define XPAR_SDHCI0_SDIO_CLK_FREQ_HZ 0x2faf080
+#define XPAR_XSDPS_0_SDIO_CLK_FREQ_HZ 0x2faf080
+#define XPAR_UART0_CLOCK_FREQ 0x5f5e100
+#define XPAR_XUARTPS_0_CLOCK_FREQ 0x5f5e100
+#define XPAR_CPU_CORE_CLOCK_FREQ_HZ 650000000
+C:\fpga\vitis_ws\arty_ps\export\arty_ps\sw\standalone_ps7_cortexa9_0\include\xparameters_ps.h
+#define XPAR_CPU_CORTEXA9_CORE_CLOCK_FREQ_HZ	XPAR_CPU_CORTEXA9_0_CPU_CLK_FREQ_HZ
+#define XPAR_XUARTPS_0_CLOCK_HZ		XPAR_XUARTPS_0_UART_CLK_FREQ_HZ
+#define XPAR_XUARTPS_1_CLOCK_HZ		XPAR_XUARTPS_1_UART_CLK_FREQ_HZ
+#define XPAR_XTTCPS_0_CLOCK_HZ		XPAR_XTTCPS_0_TTC_CLK_FREQ_HZ
+#define XPAR_XTTCPS_1_CLOCK_HZ		XPAR_XTTCPS_1_TTC_CLK_FREQ_HZ
+#define XPAR_XTTCPS_2_CLOCK_HZ		XPAR_XTTCPS_2_TTC_CLK_FREQ_HZ
+#define XPAR_XTTCPS_3_CLOCK_HZ		XPAR_XTTCPS_3_TTC_CLK_FREQ_HZ
+#define XPAR_XTTCPS_4_CLOCK_HZ		XPAR_XTTCPS_4_TTC_CLK_FREQ_HZ
+#define XPAR_XTTCPS_5_CLOCK_HZ		XPAR_XTTCPS_5_TTC_CLK_FREQ_HZ
+#define XPAR_XIICPS_0_CLOCK_HZ		XPAR_XIICPS_0_I2C_CLK_FREQ_HZ
+#define XPAR_XIICPS_1_CLOCK_HZ		XPAR_XIICPS_1_I2C_CLK_FREQ_HZ
+#define XPAR_XQSPIPS_0_CLOCK_HZ		XPAR_XQSPIPS_0_QSPI_CLK_FREQ_HZ
+#ifdef XPAR_CPU_CORTEXA9_0_CPU_CLK_FREQ_HZ
+#define XPAR_CPU_CORTEXA9_CORE_CLOCK_FREQ_HZ	XPAR_CPU_CORTEXA9_0_CPU_CLK_FREQ_HZ
+#ifdef XPAR_CPU_CORTEXA9_1_CPU_CLK_FREQ_HZ
+#define XPAR_CPU_CORTEXA9_CORE_CLOCK_FREQ_HZ	XPAR_CPU_CORTEXA9_1_CPU_CLK_FREQ_HZ
+== 3. boot.S (standalone BSP): cache / MMU / AMP lines
+C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp\libsrc\standalone\src\arm\ARMv8\32bit\gcc\boot.S
+19: * 2. Invalidate instruction cache, data cache and TLBs
+23: * 5. Configure MMU with short descriptor translation table format and program
+25: * 6. Enable data cache, instruction cache and MMU
+35: * 5.4	pkp	09/11/15 Enable I-Cache and D-Cache in the initialization
+47: .globl MMUTable
+62: .set TblBase ,		MMUTable
+65: .set CRValMmuCac,	0b01000000000001	/* Enable IDC, and MMU */
+97: /* Invalidate caches and TLBs */
+100: mcr	p15, 0, r0, c7, c5, 0		/* invalidate icache */
+102: bl	invalidate_dcache		/* invalidate dcache */
+104: /* Disable MMU, if enabled */
+170: /* enable MMU and cache */
+171: ldr	r0,=TblBase			/* Load MMU translation table base */
+172: orr	r0, r0, #0x5B			/* Outer-cacheable, WB */
+176: mvn	r0,#0				/* Load MMU domains -- all ones=manager */
+179: /* Enable mmu, icahce and dcache */
+182: orr r0, r0, #(0x1 << 12)		/* enable I-cache */
+183: orr r0, r0, #(0x1 << 2)			/* enable D-Cache */
+184: orr r0, r0, #0x1			/* enable MMU */
+185: dsb					/* dsb	allow the MMU to start up */
+186: mcr	p15,0,r0,c1,c0,0		/* Enable cache and MMU */
+222: * invalidate_dcache - invalidate the entire d-cache by set/way
+225: * the whole D-cache. Need to invalidate each line.
+229: invalidate_dcache:
+232: mov	r3, r3, lsr #23			/* cache level value (naturally aligned) */
+236: add	r2, r10, r10, lsr #1		/* work out 3xcachelevel */
+237: mov	r1, r0, lsr r2			/* bottom 3 bits are the Cache type for this level */
+240: blt	skip				/* no cache or only instruction cache at this level */
+241: mcr	p15, 2, r10, c0, c0, 0		/* write the Cache Size selection register */
+242: isb					/* isb to sync the change to the CacheSizeID reg */
+243: mrc	p15, 1, r1, c0, c0, 0		/* reads current Cache Size ID register */
+254: orr	r11, r10, r9, lsl r5		/* factor in the way number and cache number into r11 */
+262: add	r10, r10, #2			/* increment the cache number */
+267: mov	r10, #0				/* switch back to cache level 0 */
+268: mcr	p15, 2, r10, c0, c0, 0		/* select current cache level in cssr */
+== 4. compiler and flags
+arm-xilinx-eabi-gcc.exe (GCC) 12.2.0
+C:\fpga\vitis_ws\hello\build\compile_commands.json
+C:\Xilinx\Vitis\2024.1\gnu\aarch32\nt\gcc-arm-none-eabi\bin\arm-none-eabi-gcc.exe -isystem C:/fpga/vitis_ws/arty_ps/export/arty_ps/sw/standalone_ps7_cortexa9_0/include -isystem C:/Xilinx/Vitis/2024.1/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/12.2.0/include -isystem C:/Xilinx/Vitis/2024.1/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/12.2.0/include-fixed -isystem C:/Xilinx/Vitis/2024.1/gnu/aarch32/nt/gcc-arm-none-eabi/aarch32-xilinx-eabi/usr/include  -O2 -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=C:/fpga/vitis_ws/arty_ps/export/arty_ps/sw/standalone_ps7_cortexa9_0/Xilinx.spec -IC:/fpga/vitis_ws/arty_ps/export/arty_ps/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      -O0  -g3     -U__clang__ -o CMakeFiles\hello.elf.dir\helloworld.c.obj -c C:\fpga\vitis_ws\hello\src\helloworld.c
+C:\Xilinx\Vitis\2024.1\gnu\aarch32\nt\gcc-arm-none-eabi\bin\arm-none-eabi-gcc.exe -isystem C:/fpga/vitis_ws/arty_ps/export/arty_ps/sw/standalone_ps7_cortexa9_0/include -isystem C:/Xilinx/Vitis/2024.1/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/12.2.0/include -isystem C:/Xilinx/Vitis/2024.1/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/12.2.0/include-fixed -isystem C:/Xilinx/Vitis/2024.1/gnu/aarch32/nt/gcc-arm-none-eabi/aarch32-xilinx-eabi/usr/include  -O2 -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=C:/fpga/vitis_ws/arty_ps/export/arty_ps/sw/standalone_ps7_cortexa9_0/Xilinx.spec -IC:/fpga/vitis_ws/arty_ps/export/arty_ps/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      -O0  -g3     -U__clang__ -o CMakeFiles\hello.elf.dir\platform.c.obj -c C:\fpga\vitis_ws\hello\src\platform.c
+C:\fpga\vitis_ws\hello\src\UserConfig.cmake
+set(USER_COMPILE_OPTIMIZATION_LEVEL -O0)
+set(USER_COMPILE_OPTIMIZATION_OTHER_FLAGS )
+set(USER_COMPILE_DEBUG_LEVEL -g3)
+set(USER_COMPILE_DEBUG_OTHER_FLAGS )
+set(USER_COMPILE_OTHER_FLAGS )
+set(USER_LINK_OTHER_FLAGS
+" ${USER_COMPILE_OPTIMIZATION_LEVEL}"
+" ${USER_COMPILE_OPTIMIZATION_OTHER_FLAGS}"
+" ${USER_COMPILE_DEBUG_LEVEL}"
+" ${USER_COMPILE_DEBUG_OTHER_FLAGS}"
+" ${USER_COMPILE_OTHER_FLAGS}"
+" ${USER_LINK_OTHER_FLAGS}"
+== 5. BSP / OS version
+bsp.yaml:3: path: C:\fpga\vitis_ws\arty_ps\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp
+bsp.yaml:5: os: standalone
+bsp.yaml:7: standalone:
+bsp.yaml:8: path: C:\Xilinx\Vitis\2024.1\data\embeddedsw\lib\bsp\standalone_v9_1
+bsp.yaml:10: standalone:
+bsp.yaml:11: standalone_clocking:
+bsp.yaml:12: name: standalone_clocking
+bsp.yaml:21: standalone_enable_sw_intrusive_profiling:
+bsp.yaml:22: name: standalone_enable_sw_intrusive_profiling
+bsp.yaml:31: standalone_microblaze_exceptions:

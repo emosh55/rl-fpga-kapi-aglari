@@ -1,0 +1,5 @@
+LunarLander-v3 lunarlander 64 4
+LunarLander-v3 lunarlander 128 4
+LunarLander-v3 lunarlander 256 8
+LunarLander-v3 lunarlander 512 8
+LunarLander-v3 lunarlander 1024 16

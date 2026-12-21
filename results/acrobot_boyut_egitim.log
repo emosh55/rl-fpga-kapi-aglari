@@ -1,0 +1,108 @@
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.2655, 'secim_ayrik': -83.81, 'secim_yumusak': -85.34, 'secim_ayrik_norm': np.float64(0.9669)}
+{'tur': 1, 'veri': 51546, 'kayip': 0.2778, 'secim_ayrik': -84.38, 'secim_yumusak': -86.86, 'secim_ayrik_norm': np.float64(0.9656)}
+{'tur': 2, 'veri': 53179, 'kayip': 0.2688, 'secim_ayrik': -84.38, 'secim_yumusak': -86.86, 'secim_ayrik_norm': np.float64(0.9656)}
+{'tur': 3, 'veri': 54690, 'kayip': 0.2595, 'secim_ayrik': -84.38, 'secim_yumusak': -84.7, 'secim_ayrik_norm': np.float64(0.9656)}
+{'tur': 4, 'veri': 56430, 'kayip': 0.2869, 'secim_ayrik': -84.38, 'secim_yumusak': -84.7, 'secim_ayrik_norm': np.float64(0.9656)}
+{
+  "task": "Acrobot-v1",
+  "net_id": "G-2x64_k16_tau5_s0",
+  "commit": "78ef6ec",
+  "args": {
+    "task": "Acrobot-v1",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 5.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": -83.22,
+  "test_R_std": 45.68513543812691,
+  "test_norm": 0.9683,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9669,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.0906, 'secim_ayrik': -76.21, 'secim_yumusak': -75.97, 'secim_ayrik_norm': np.float64(0.9846)}
+{'tur': 1, 'veri': 51650, 'kayip': 0.0963, 'secim_ayrik': -75.37, 'secim_yumusak': -76.23, 'secim_ayrik_norm': np.float64(0.9866)}
+{'tur': 2, 'veri': 53673, 'kayip': 0.1043, 'secim_ayrik': -74.99, 'secim_yumusak': -75.66, 'secim_ayrik_norm': np.float64(0.9875)}
+{'tur': 3, 'veri': 55178, 'kayip': 0.1026, 'secim_ayrik': -76.32, 'secim_yumusak': -75.26, 'secim_ayrik_norm': np.float64(0.9844)}
+{'tur': 4, 'veri': 56722, 'kayip': 0.0782, 'secim_ayrik': -78.72, 'secim_yumusak': -75.22, 'secim_ayrik_norm': np.float64(0.9788)}
+{
+  "task": "Acrobot-v1",
+  "net_id": "G-2x512_k16_tau13_s0",
+  "commit": "78ef6ec",
+  "args": {
+    "task": "Acrobot-v1",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 13.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": -73.01,
+  "test_R_std": 9.782121446802835,
+  "test_norm": 0.9921,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9846,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.0725, 'secim_ayrik': -77.18, 'secim_yumusak': -74.18, 'secim_ayrik_norm': np.float64(0.9824)}
+{'tur': 1, 'veri': 51672, 'kayip': 0.074, 'secim_ayrik': -76.27, 'secim_yumusak': -73.52, 'secim_ayrik_norm': np.float64(0.9845)}
+{'tur': 2, 'veri': 53207, 'kayip': 0.0695, 'secim_ayrik': -73.87, 'secim_yumusak': -73.27, 'secim_ayrik_norm': np.float64(0.9901)}
+{'tur': 3, 'veri': 54706, 'kayip': 0.0769, 'secim_ayrik': -77.92, 'secim_yumusak': -73.48, 'secim_ayrik_norm': np.float64(0.9806)}
+{'tur': 4, 'veri': 56278, 'kayip': 0.0773, 'secim_ayrik': -76.33, 'secim_yumusak': -73.26, 'secim_ayrik_norm': np.float64(0.9843)}
+{
+  "task": "Acrobot-v1",
+  "net_id": "G-2x1024_k16_tau18_s0",
+  "commit": "78ef6ec",
+  "args": {
+    "task": "Acrobot-v1",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 18.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 2,
+  "test_R": -71.54,
+  "test_R_std": 10.363802391014602,
+  "test_norm": 0.9955,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9824,
+  "sure_dk": 0.4
+}

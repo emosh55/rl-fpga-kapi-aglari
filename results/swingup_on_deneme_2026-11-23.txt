@@ -1,0 +1,50 @@
+# Swing-up on denemesi (bulut, CPU, 2026-11-23). Ortam train/swingup.py (CartPoleSwingUp-v0), tek tohum (0), float politikalar.
+# Test tohumlari 20000-20099, secim 10000-10099. norm = (R - R_rastgele) / (R_uzman - R_rastgele).
+# 1) train/swingup_ppo.py 2000000 (12.7 dk)
+adim 100000 ort_odul 272.2 5.6 dk
+adim 200000 ort_odul 427.8 8.4 dk
+adim 300000 ort_odul 424.2 8.7 dk
+adim 400000 ort_odul 439.8 9.0 dk
+adim 500000 ort_odul 447.2 9.2 dk
+adim 600000 ort_odul 448.1 9.5 dk
+adim 700000 ort_odul 447.7 9.7 dk
+adim 800000 ort_odul 448.1 9.9 dk
+adim 900000 ort_odul 448.0 10.1 dk
+adim 1000000 ort_odul 444.8 10.4 dk
+adim 1100000 ort_odul 447.7 10.6 dk
+adim 1200000 ort_odul 451.9 10.8 dk
+adim 1300000 ort_odul 448.9 11.1 dk
+adim 1400000 ort_odul 453.3 11.3 dk
+adim 1500000 ort_odul 453.4 11.5 dk
+adim 1600000 ort_odul 453.2 11.8 dk
+adim 1700000 ort_odul 448.7 12.0 dk
+adim 1800000 ort_odul 453.5 12.2 dk
+adim 1900000 ort_odul 403.8 12.4 dk
+adim 2000000 ort_odul 446.0 12.7 dk
+TEST R_usta 454.7361306440378 0.5254826827260208 min 453.3964603662117
+# 2) train/swingup_ars.py 0 400 (dogrusal, dogrudan ARS, 8.4 dk)
+it 0 secim R 199.0 (en iyi 199.0) 0.0 dk
+it 25 secim R 290.4 (en iyi 290.4) 0.5 dk
+it 50 secim R 294.9 (en iyi 294.9) 1.0 dk
+it 75 secim R 295.1 (en iyi 295.1) 1.5 dk
+it 100 secim R 294.9 (en iyi 295.1) 2.0 dk
+it 125 secim R 303.3 (en iyi 303.3) 2.6 dk
+it 150 secim R 303.7 (en iyi 303.7) 3.2 dk
+it 175 secim R 302.1 (en iyi 303.7) 3.7 dk
+it 200 secim R 302.6 (en iyi 303.7) 4.2 dk
+it 225 secim R 301.6 (en iyi 303.7) 4.8 dk
+it 250 secim R 303.7 (en iyi 303.7) 5.3 dk
+it 275 secim R 302.5 (en iyi 303.7) 5.9 dk
+it 300 secim R 303.9 (en iyi 303.9) 6.4 dk
+it 325 secim R 302.9 (en iyi 303.9) 6.9 dk
+it 350 secim R 301.9 (en iyi 303.9) 7.4 dk
+it 375 secim R 303.4 (en iyi 303.9) 7.9 dk
+it 399 secim R 300.8 (en iyi 303.9) 8.4 dk
+# 3) train/swingup_dagger.py (BC + 8 tur DAgger, uzman = 1. adimin PPO'su)
+uzman test R 454.7 (son 200 adimda dik orani 1.00); rastgele R 7.5
+dogrusal: MAC 10, secim R 87.8 (tur 6), test R 89.0 norm 0.182, dik orani 0.00, uzmana uyum 0.792 (0.1 dk)
+MLP 8: MAC 56, secim R 454.8 (tur 7), test R 454.7 norm 1.000, dik orani 1.00, uzmana uyum 0.958 (0.1 dk)
+MLP 16: MAC 112, secim R 454.6 (tur 4), test R 454.5 norm 0.999, dik orani 1.00, uzmana uyum 0.929 (0.2 dk)
+MLP 16x16: MAC 368, secim R 454.8 (tur 6), test R 454.6 norm 1.000, dik orani 1.00, uzmana uyum 0.992 (0.3 dk)
+MLP 32x32: MAC 1248, secim R 454.9 (tur 2), test R 454.8 norm 1.000, dik orani 1.00, uzmana uyum 0.988 (0.4 dk)
+MLP 64x64: MAC 4544, secim R 454.9 (tur 7), test R 454.8 norm 1.000, dik orani 1.00, uzmana uyum 0.988 (0.4 dk)

@@ -1,0 +1,14 @@
+# Arty Z7-10, sw/timer_overhead.c, -O2 -g3, JTAG run from Vitis 2024.1, UART COM5 115200
+# (first two lines are the earlier Hello World run)
+Hello World
+Successfully ran Hello World application
+D5 run-time state
+core=0  MMU=1 D-cache=1 I-cache=1 branch-pred=1  L2=1
+MMU descriptors: 0x00100000=0x00115de6  0x40000000=0x40000c02  0x80000000=0x80000c02
+global timer ctrl=0x00000000 (enable=0 prescaler=0)
+global timer was off, enabled it
+
+D4 timer overhead, N=10000 pairs
+CPU=650000000 Hz  counts_per_second=325000000 (3.077 ns/tick)
+ticks: min=13 med=13 p99=15 max=15
+ns:    min=40.0 med=40.0 p99=46.2 max=46.2

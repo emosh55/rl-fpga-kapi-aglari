@@ -1,0 +1,11 @@
+{
+  "task": "CartPoleSwingUp-v0",
+  "seed": 0,
+  "commit": "54d707e",
+  "R_usta": 445.59005623306433,
+  "R_usta_std": 0.22719923286113416,
+  "R_rastgele": 14.875682136290388,
+  "R_rastgele_std": 23.95096045457993,
+  "test_seeds": "20000-20099",
+  "sure_dk": 3.7
+}

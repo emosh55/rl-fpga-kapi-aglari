@@ -1,0 +1,14 @@
+oge,deger,birim,kaynak
+toplam_LUT,2530,LUT,report_utilization system_wrapper (routed)
+toplam_FF,2275,FF,report_utilization system_wrapper
+pbk_LUT,2157,LUT,system_pbk_0 (cekirdek + AXI kabugu)
+pbk_FF,1816,FF,system_pbk_0
+pbk_SRL,16,SRL,system_pbk_0
+axi_periph_LUT,356,LUT,system_ps7_axi_periph_0
+DSP,80,DSP48E1,32 k1.p + 36 k2.p + 12 top.t1
+BRAM,0,RAMB,
+WNS,1.561,ns,100 MHz FCLK0
+WHS,0.028,ns,
+guc,1.521,W,report_power vektorsuz (PS taban 1.371)
+Tj,42.5,C,
+DRC_hata,0,,guvenlik_kontrol.tcl

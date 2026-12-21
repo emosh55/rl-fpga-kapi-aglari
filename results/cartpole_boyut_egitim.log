@@ -1,0 +1,163 @@
+Traceback (most recent call last):
+  File "~/fpga-rl/train/pilot.py", line 167, in <module>
+    main()
+  File "~/fpga-rl/train/pilot.py", line 128, in main
+    net = build_net(T.size, a.layers, a.width, n_act, a.tau, a.device)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/fpga-rl/train/pilot.py", line 17, in build_net
+    mods = [LogicLayer(dims[i], dims[i + 1], device=device, implementation=impl) for i in range(layers)]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/fpga-rl/train/pilot.py", line 17, in <listcomp>
+    mods = [LogicLayer(dims[i], dims[i + 1], device=device, implementation=impl) for i in range(layers)]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/anaconda/envs/fpga-rl/lib/python3.11/site-packages/difflogic/difflogic.py", line 54, in __init__
+    self.indices = self.get_connections(self.connections, device)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/anaconda/envs/fpga-rl/lib/python3.11/site-packages/difflogic/difflogic.py", line 155, in get_connections
+    assert self.out_dim * 2 >= self.in_dim, 'The number of neurons ({}) must not be smaller than half of the ' \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: The number of neurons (16) must not be smaller than half of the number of inputs (64) because otherwise not all inputs could be used or considered.
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.3828, 'secim_ayrik': 349.27, 'secim_yumusak': 353.69, 'secim_ayrik_norm': np.float64(0.6848)}
+{'tur': 1, 'veri': 56526, 'kayip': 0.4106, 'secim_ayrik': 443.18, 'secim_yumusak': 206.76, 'secim_ayrik_norm': np.float64(0.8812)}
+{'tur': 2, 'veri': 65559, 'kayip': 0.4039, 'secim_ayrik': 153.45, 'secim_yumusak': 109.35, 'secim_ayrik_norm': np.float64(0.2754)}
+{'tur': 3, 'veri': 68526, 'kayip': 0.4127, 'secim_ayrik': 219.18, 'secim_yumusak': 160.13, 'secim_ayrik_norm': np.float64(0.4128)}
+{'tur': 4, 'veri': 72302, 'kayip': 0.4029, 'secim_ayrik': 247.86, 'secim_yumusak': 218.48, 'secim_ayrik_norm': np.float64(0.4728)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x32_k16_tau4_s0",
+  "commit": "78ef6ec",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 32,
+    "k": 16,
+    "tau": 4.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 1,
+  "test_R": 429.92,
+  "test_R_std": 110.7626904693092,
+  "test_norm": 0.8535,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.6848,
+  "sure_dk": 0.4
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.3689, 'secim_ayrik': 395.18, 'secim_yumusak': 476.28, 'secim_ayrik_norm': np.float64(0.7808)}
+{'tur': 1, 'veri': 57541, 'kayip': 0.3987, 'secim_ayrik': 423.08, 'secim_yumusak': 335.61, 'secim_ayrik_norm': np.float64(0.8392)}
+{'tur': 2, 'veri': 66003, 'kayip': 0.3929, 'secim_ayrik': 181.97, 'secim_yumusak': 238.24, 'secim_ayrik_norm': np.float64(0.335)}
+{'tur': 3, 'veri': 68933, 'kayip': 0.3881, 'secim_ayrik': 308.75, 'secim_yumusak': 251.92, 'secim_ayrik_norm': np.float64(0.6001)}
+{'tur': 4, 'veri': 74185, 'kayip': 0.4247, 'secim_ayrik': 285.61, 'secim_yumusak': 260.84, 'secim_ayrik_norm': np.float64(0.5517)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x64_k16_tau6_s0",
+  "commit": "78ef6ec",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 64,
+    "k": 16,
+    "tau": 6.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 1,
+  "test_R": 431.25,
+  "test_R_std": 79.9944216805147,
+  "test_norm": 0.8562,
+  "esik_090_gecti": false,
+  "bc_secim_norm": 0.7808,
+  "sure_dk": 0.3
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.324, 'secim_ayrik': 475.57, 'secim_yumusak': 487.89, 'secim_ayrik_norm': np.float64(0.9489)}
+{'tur': 1, 'veri': 59097, 'kayip': 0.3396, 'secim_ayrik': 439.01, 'secim_yumusak': 460.41, 'secim_ayrik_norm': np.float64(0.8725)}
+{'tur': 2, 'veri': 67349, 'kayip': 0.2833, 'secim_ayrik': 434.76, 'secim_yumusak': 420.07, 'secim_ayrik_norm': np.float64(0.8636)}
+{'tur': 3, 'veri': 75542, 'kayip': 0.3432, 'secim_ayrik': 392.64, 'secim_yumusak': 412.1, 'secim_ayrik_norm': np.float64(0.7755)}
+{'tur': 4, 'veri': 82673, 'kayip': 0.3389, 'secim_ayrik': 448.93, 'secim_yumusak': 457.83, 'secim_ayrik_norm': np.float64(0.8932)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x512_k16_tau16_s0",
+  "commit": "78ef6ec",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 512,
+    "k": 16,
+    "tau": 16.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 469.62,
+  "test_R_std": 67.75688599692285,
+  "test_norm": 0.9365,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.9489,
+  "sure_dk": 0.4
+}
+~/fpga-rl/train/pilot.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(loss)
+{'tur': 0, 'veri': 50000, 'kayip': 0.3181, 'secim_ayrik': 498.1, 'secim_yumusak': 484.65, 'secim_ayrik_norm': np.float64(0.996)}
+{'tur': 1, 'veri': 60000, 'kayip': 0.3004, 'secim_ayrik': 412.86, 'secim_yumusak': 432.14, 'secim_ayrik_norm': np.float64(0.8178)}
+{'tur': 2, 'veri': 67526, 'kayip': 0.3361, 'secim_ayrik': 346.46, 'secim_yumusak': 408.91, 'secim_ayrik_norm': np.float64(0.6789)}
+{'tur': 3, 'veri': 73498, 'kayip': 0.3419, 'secim_ayrik': 457.11, 'secim_yumusak': 467.88, 'secim_ayrik_norm': np.float64(0.9103)}
+{'tur': 4, 'veri': 82234, 'kayip': 0.3319, 'secim_ayrik': 425.91, 'secim_yumusak': 438.95, 'secim_ayrik_norm': np.float64(0.8451)}
+{
+  "task": "CartPole-v1",
+  "net_id": "G-2x1024_k16_tau23_s0",
+  "commit": "78ef6ec",
+  "args": {
+    "task": "CartPole-v1",
+    "expert_seed": 0,
+    "seed": 0,
+    "layers": 2,
+    "width": 1024,
+    "k": 16,
+    "tau": 23.0,
+    "rounds": 4,
+    "dagger_eps": 20,
+    "steps": 5000,
+    "lr": 0.01,
+    "batch": 256,
+    "device": "cuda",
+    "n_sel": 100
+  },
+  "secilen_tur": 0,
+  "test_R": 496.75,
+  "test_R_std": 16.930076786594913,
+  "test_norm": 0.9932,
+  "esik_090_gecti": true,
+  "bc_secim_norm": 0.996,
+  "sure_dk": 0.4
+}

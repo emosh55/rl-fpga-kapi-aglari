@@ -1,0 +1,15 @@
+/* Otomatik uretildi: gen/gen_c.py (commit 54d707e). Elle degistirmeyin.
+ * Ag: CartPoleSwingUp-v0 G-2x512_k16_tau8_s2  giris 5x16 bit = 3 kelime, katmanlar [512, 512], eylem 2 */
+#ifndef SWINGUP_G_2X512_K16_TAU8_S2_POLICY_H
+#define SWINGUP_G_2X512_K16_TAU8_S2_POLICY_H
+#include <stdint.h>
+#define POLICY_D 5
+#define POLICY_K 16
+#define POLICY_W 3
+#define POLICY_A 2
+#define POLICY_NET_ID "G-2x512_k16_tau8_s2"
+extern const float policy_thresholds[POLICY_D * POLICY_K];
+void policy_scores(const uint32_t in[POLICY_W], int s[POLICY_A]);
+int policy(const uint32_t in[POLICY_W]);
+int policy_from_obs(const float x[POLICY_D]);
+#endif

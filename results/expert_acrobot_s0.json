@@ -1,0 +1,11 @@
+{
+  "task": "Acrobot-v1",
+  "seed": 0,
+  "commit": "b1aa9ab",
+  "R_usta": -69.61,
+  "R_usta_std": 8.52865171055777,
+  "R_rastgele": -499.0,
+  "R_rastgele_std": 9.9498743710662,
+  "test_seeds": "20000-20099",
+  "sure_dk": 2.1
+}

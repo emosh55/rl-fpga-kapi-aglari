@@ -1,6 +1,6 @@
 # Gömülü RL Kontrolünde ARM–FPGA Ödünleşimi
 
-Afyon Kocatepe Üniversitesi Bilgisayar Mühendisliği Bölümü bitirme projesi (Aralık 2026).
+Afyon Kocatepe Üniversitesi Bilgisayar Mühendisliği Bölümü Derin Öğrenme Ders Projesi (Aralık 2026).
 Hazırlayanlar: Mert KAYADELEN, Muhammed Emre GÖKDEMİR.
 
 Bu depo, tezdeki bütün sayıları üreten kodu, eğitilmiş ağları, kart programlarını, ham ölçümleri ve ölçümlerden
